@@ -210,6 +210,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const muteBtn = document.getElementById('mute-btn');
     const qualitySelect = document.getElementById('quality-select');
     const broadcastQualityText = document.getElementById('broadcast-quality-text');
+    const whatsappShareBtn = document.getElementById('whatsapp-share-btn');
+    const shareStationBtn = document.getElementById('share-station-btn');
     const mobileMenuBtn = document.getElementById('mobile-menu-btn');
     const navLinks = document.getElementById('nav-links');
     const studioEyebrow = document.getElementById('studio-eyebrow');
@@ -502,6 +504,51 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (playBtn) playBtn.addEventListener('click', togglePlayback);
     if (navPlayBtn) navPlayBtn.addEventListener('click', togglePlayback);
+
+    function buildShareMessage() {
+        const dj = trackDj && trackDj.style.display !== 'none' && trackDjName ? trackDjName.textContent.trim() : '';
+        const title = trackTitle ? trackTitle.textContent.trim() : '';
+        const artist = trackArtist ? trackArtist.textContent.trim() : '';
+        const nowText = dj
+            ? `${dj} (${artist}${title ? ' — ' + title : ''})`
+            : (title && title !== 'Loading Live Stream...' ? `${artist} - ${title}` : '24/7 Roots, Rocksteady & Lovers Rock');
+        return `Listen live to Cool & Deadly Reggae FM — Now Playing: ${nowText} 📻 https://coolanddeadlyreggae.com`;
+    }
+
+    if (whatsappShareBtn) {
+        whatsappShareBtn.addEventListener('click', () => {
+            const url = `https://wa.me/?text=${encodeURIComponent(buildShareMessage())}`;
+            window.open(url, '_blank', 'noopener');
+        });
+    }
+
+    if (shareStationBtn) {
+        shareStationBtn.addEventListener('click', async () => {
+            const text = buildShareMessage();
+            if (navigator.share) {
+                try {
+                    await navigator.share({
+                        title: 'Cool & Deadly Reggae FM',
+                        text,
+                        url: 'https://coolanddeadlyreggae.com'
+                    });
+                    return;
+                } catch (e) {
+                    // user dismissed native share or unsupported — fall back to clipboard
+                }
+            }
+            try {
+                await navigator.clipboard.writeText('https://coolanddeadlyreggae.com');
+                const orig = shareStationBtn.textContent;
+                shareStationBtn.textContent = 'Link Copied ✓';
+                setTimeout(() => {
+                    shareStationBtn.textContent = orig;
+                }, 2200);
+            } catch (e) {
+                window.prompt('Copy station link:', 'https://coolanddeadlyreggae.com');
+            }
+        });
+    }
 
     function highlightActiveSelector(djId) {
         selectorCards.forEach((card) => {

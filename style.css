@@ -386,6 +386,30 @@ section[id], main[id] {
     background: rgba(242, 183, 5, 0.08);
 }
 
+.mini-store-link.is-whatsapp {
+    background: rgba(37, 211, 102, 0.16);
+    border-color: rgba(37, 211, 102, 0.45);
+    color: #b8ffd2;
+}
+
+.mini-store-link.is-whatsapp:hover {
+    background: #25d366;
+    border-color: #25d366;
+    color: #06140c;
+}
+
+.mini-store-link.is-share {
+    background: rgba(242, 183, 5, 0.12);
+    border-color: rgba(242, 183, 5, 0.35);
+    color: var(--gold);
+}
+
+.mini-store-link.is-share:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: #060e09;
+}
+
 .studio-main {
     display: grid;
     grid-template-columns: clamp(230px, 15.5vw, 340px) minmax(0, 1fr);
