@@ -315,6 +315,7 @@ document.addEventListener('DOMContentLoaded', () => {
             audio.src = streamUrl + '?' + Date.now(); // Cache busting
             audio.play().then(() => {
                 setPlayingUI(true);
+                updateNowPlaying();
             }).catch((e) => {
                 console.error('Playback failed:', e);
                 setPlayingUI(false);
@@ -528,7 +529,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     async function updateNowPlaying() {
         try {
-            const response = await fetch(apiUrl);
+            const response = await fetch(`${apiUrl}?_=${Date.now()}`, { cache: 'no-store' });
             const data = await response.json();
 
             if (data && data.now_playing && data.now_playing.song) {
@@ -728,7 +729,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     loadDjManifest().then(updateNowPlaying);
-    setInterval(updateNowPlaying, 15000);
+    setInterval(updateNowPlaying, 5000);
     setInterval(loadDjManifest, 15 * 60 * 1000);
 });
 }
