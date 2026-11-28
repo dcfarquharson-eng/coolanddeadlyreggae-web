@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-11-28T14:10:46.621822-05:00",
+  "updated_at": "2026-11-28T18:05:05.478655-05:00",
   "videos": [
+    {
+      "id": "NsPN70i9A98",
+      "title": "Masicka’s 1Syde Artistes Take Centre Stage at Magnum XL Block Party | #Shorts",
+      "published": "2026-11-28T23:01:01+00:00",
+      "url": "https://www.youtube.com/shorts/NsPN70i9A98",
+      "thumbnail": "https://i.ytimg.com/vi/NsPN70i9A98/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "07pnz7XtRdo",
       "title": "🎶 Gregory Isaacs: The Cool Ruler & 'Night Nurse' 🎶 | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-11-26T18:00:46+00:00",
       "url": "https://www.youtube.com/shorts/gvN2V-Xj1pw",
       "thumbnail": "https://i.ytimg.com/vi/gvN2V-Xj1pw/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "Z6-T5yEjgHQ",
-      "title": "Skillibeng keeps his focus on Cya Stop The G | #Shorts",
-      "published": "2026-11-26T13:01:09+00:00",
-      "url": "https://www.youtube.com/shorts/Z6-T5yEjgHQ",
-      "thumbnail": "https://i.ytimg.com/vi/Z6-T5yEjgHQ/hqdefault.jpg",
       "is_short": true
     }
   ]
