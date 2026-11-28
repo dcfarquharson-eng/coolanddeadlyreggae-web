@@ -208,6 +208,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const eqBars = document.getElementById('eq-bars');
     const volumeSlider = document.getElementById('volume-slider');
     const muteBtn = document.getElementById('mute-btn');
+    const qualitySelect = document.getElementById('quality-select');
+    const broadcastQualityText = document.getElementById('broadcast-quality-text');
     const mobileMenuBtn = document.getElementById('mobile-menu-btn');
     const navLinks = document.getElementById('nav-links');
     const studioEyebrow = document.getElementById('studio-eyebrow');
@@ -222,6 +224,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const selectorCards = document.querySelectorAll('.selector-card[data-dj-id]');
 
     let isPlaying = false;
+    let hlsInstance = null;
+    let hlsFatalCount = 0;
+    let selectedQuality = (qualitySelect && qualitySelect.value) || 'auto';
     let liveDjs = DEFAULT_LIVE_DJS.slice();
     let artRotationConfig = { enabled: true, djSeconds: 10, logoSeconds: 5 };
     let activeDjRotationKey = null;
@@ -232,13 +237,174 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Stream & API Configuration
     const streamUrl = 'https://a13.asurahosting.com/listen/coolanddeadlyreggae.com/radio.mp3';
+    const hlsUrl = 'https://a13.asurahosting.com/hls/coolanddeadlyreggae.com/live.m3u8';
     const apiUrl = 'https://a13.asurahosting.com/api/nowplaying/96';
     const djManifestUrl = 'assets/djs/djs.json';
     const fallbackImage = 'assets/djs/station-logo.png';
     const rotatingStationLogo = 'assets/djs/station-logo.png';
     if (audio) {
-        audio.src = streamUrl;
         audio.volume = volumeSlider ? Number(volumeSlider.value) || 0.9 : 0.9;
+    }
+
+    function setQualityBadge(text) {
+        if (!broadcastQualityText) return;
+        broadcastQualityText.innerHTML = `<strong>ON AIR</strong> &middot; ${text}`;
+    }
+
+    function destroyHls() {
+        if (hlsInstance) {
+            try {
+                hlsInstance.destroy();
+            } catch (e) {
+                // ignore cleanup errors
+            }
+            hlsInstance = null;
+        }
+    }
+
+    function findHlsLevelForKbps(hls, targetKbps) {
+        if (!hls || !Array.isArray(hls.levels) || !hls.levels.length) return -1;
+        let bestIdx = -1;
+        let bestDiff = Infinity;
+        hls.levels.forEach((lvl, idx) => {
+            const kbps = Math.round((lvl.bitrate || 0) / 1000);
+            const diff = Math.abs(kbps - targetKbps);
+            if (diff < bestDiff) {
+                bestDiff = diff;
+                bestIdx = idx;
+            }
+        });
+        return bestIdx;
+    }
+
+    function applySelectedHlsLevel(hls) {
+        if (!hls || !Array.isArray(hls.levels) || !hls.levels.length) return;
+        if (selectedQuality === 'auto') {
+            hls.nextLevel = -1;
+            hls.currentLevel = -1;
+            setQualityBadge('ADAPTIVE HD STREAM');
+        } else {
+            const targetKbps = Number(selectedQuality);
+            const idx = findHlsLevelForKbps(hls, targetKbps);
+            if (idx >= 0) {
+                hls.nextLevel = idx;
+                setQualityBadge(`${targetKbps}K AAC STREAM`);
+            }
+        }
+    }
+
+    function startMp3Fallback(isAutoplay) {
+        destroyHls();
+        if (!audio) return;
+        setQualityBadge('320 KBPS MP3');
+        audio.src = streamUrl + '?' + Date.now();
+        audio.play().then(() => {
+            setPlayingUI(true);
+            if (!isAutoplay) updateNowPlaying();
+        }).catch((e) => {
+            setPlayingUI(false);
+            if (!isAutoplay) {
+                console.error('MP3 playback failed:', e);
+                if (playerStatusLabel) {
+                    playerStatusLabel.textContent = 'Stream unavailable — click to retry';
+                }
+            }
+        });
+    }
+
+    function startPlayback({ isAutoplay = false } = {}) {
+        if (!audio) return;
+        destroyHls();
+        hlsFatalCount = 0;
+
+        if (selectedQuality === 'mp3') {
+            startMp3Fallback(isAutoplay);
+            return;
+        }
+
+        const HlsLib = typeof window !== 'undefined' ? window.Hls : null;
+        if (HlsLib && HlsLib.isSupported()) {
+            const hls = new HlsLib({
+                enableWorker: true,
+                lowLatencyMode: false,
+                backBufferLength: 16,
+                startLevel: -1
+            });
+            hlsInstance = hls;
+
+            hls.on(HlsLib.Events.MANIFEST_PARSED, () => {
+                applySelectedHlsLevel(hls);
+                audio.play().then(() => {
+                    setPlayingUI(true);
+                    if (!isAutoplay) updateNowPlaying();
+                }).catch((e) => {
+                    destroyHls();
+                    setPlayingUI(false);
+                    if (!isAutoplay) {
+                        console.error('HLS playback failed:', e);
+                        startMp3Fallback(false);
+                    }
+                });
+            });
+
+            hls.on(HlsLib.Events.LEVEL_SWITCHED, (_evt, data) => {
+                const lvl = hls.levels && hls.levels[data.level];
+                if (!lvl) return;
+                const rawKbps = Math.round((lvl.bitrate || 0) / 1000);
+                // Map Icecast/HLS container overhead (~105k/211k/281k) to clean nominal labels (96k/192k/256k)
+                const labelKbps = rawKbps >= 235 ? 256 : (rawKbps >= 150 ? 192 : 96);
+                const prefix = selectedQuality === 'auto' ? 'ADAPTIVE' : 'LOCKED';
+                setQualityBadge(`${prefix} ${labelKbps}K AAC`);
+            });
+
+            hls.on(HlsLib.Events.ERROR, (_evt, data) => {
+                if (!data || !data.fatal) return;
+                hlsFatalCount += 1;
+                if (hlsFatalCount <= 2) {
+                    if (data.type === HlsLib.ErrorTypes.NETWORK_ERROR) {
+                        hls.startLoad();
+                        return;
+                    }
+                    if (data.type === HlsLib.ErrorTypes.MEDIA_ERROR) {
+                        hls.recoverMediaError();
+                        return;
+                    }
+                }
+                console.warn('HLS fatal error — falling back to 320kbps MP3:', data.details);
+                startMp3Fallback(isAutoplay);
+            });
+
+            hls.loadSource(hlsUrl);
+            hls.attachMedia(audio);
+        } else if (audio.canPlayType('application/vnd.apple.mpegurl')) {
+            // Native Adaptive HLS (Safari / iOS)
+            setQualityBadge('ADAPTIVE HD STREAM');
+            audio.src = hlsUrl;
+            const onNativeError = () => {
+                audio.removeEventListener('error', onNativeError);
+                if (isPlaying) startMp3Fallback(false);
+            };
+            audio.addEventListener('error', onNativeError, { once: true });
+            audio.play().then(() => {
+                setPlayingUI(true);
+                if (!isAutoplay) updateNowPlaying();
+            }).catch(() => {
+                setPlayingUI(false);
+                if (!isAutoplay) startMp3Fallback(false);
+            });
+        } else {
+            startMp3Fallback(isAutoplay);
+        }
+    }
+
+    function stopPlayback() {
+        if (audio) {
+            audio.pause();
+            audio.removeAttribute('src');
+            audio.load();
+        }
+        destroyHls();
+        setPlayingUI(false);
     }
 
     // Preload rotating station logo so transitions are instant
@@ -306,23 +472,31 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    if (qualitySelect) {
+        qualitySelect.addEventListener('change', () => {
+            const nextVal = qualitySelect.value || 'auto';
+            const prevVal = selectedQuality;
+            selectedQuality = nextVal;
+            if (!isPlaying) {
+                if (nextVal === 'mp3') setQualityBadge('320 KBPS MP3');
+                else if (nextVal === 'auto') setQualityBadge('ADAPTIVE HD STREAM');
+                else setQualityBadge(`${nextVal}K AAC STREAM`);
+                return;
+            }
+            if (nextVal === 'mp3' || prevVal === 'mp3' || !hlsInstance) {
+                startPlayback({ isAutoplay: false });
+            } else {
+                applySelectedHlsLevel(hlsInstance);
+            }
+        });
+    }
+
     function togglePlayback() {
         if (!audio) return;
         if (isPlaying) {
-            audio.pause();
-            setPlayingUI(false);
+            stopPlayback();
         } else {
-            audio.src = streamUrl + '?' + Date.now(); // Cache busting
-            audio.play().then(() => {
-                setPlayingUI(true);
-                updateNowPlaying();
-            }).catch((e) => {
-                console.error('Playback failed:', e);
-                setPlayingUI(false);
-                if (playerStatusLabel) {
-                    playerStatusLabel.textContent = 'Stream unavailable — click to retry';
-                }
-            });
+            startPlayback({ isAutoplay: false });
         }
     }
 
@@ -470,11 +644,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Attempt Autoplay on Load (silently falls back to Click Play if blocked by browser policy)
     if (audio) {
-        audio.play().then(() => {
-            setPlayingUI(true);
-        }).catch(() => {
-            setPlayingUI(false);
-        });
+        startPlayback({ isAutoplay: true });
     }
 
     // --- Metadata & Album Art Logic ---
