@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-11-29T13:05:04.470083-05:00",
+  "updated_at": "2026-11-29T18:05:05.632686-05:00",
   "videos": [
+    {
+      "id": "mbrnhswKxxU",
+      "title": "Masicka Teases Something Big for ‘Next Friday’: “The Reign Continues” | #Shorts",
+      "published": "2026-11-29T23:00:58+00:00",
+      "url": "https://www.youtube.com/shorts/mbrnhswKxxU",
+      "thumbnail": "https://i.ytimg.com/vi/mbrnhswKxxU/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "O8IlFCUCVz8",
+      "title": "🎶 Reggae: UNESCO Heritage: Recognised 29 November 2018 🎶 | #Shorts",
+      "published": "2026-11-29T19:00:47+00:00",
+      "url": "https://www.youtube.com/shorts/O8IlFCUCVz8",
+      "thumbnail": "https://i.ytimg.com/vi/O8IlFCUCVz8/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "HULalOaRdEo",
       "title": "Gramps Morgan Counts Down to Ghana Jam Fest With Morgan Heritage, Rocky Dawuni and Sa | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-11-27T18:01:02+00:00",
       "url": "https://www.youtube.com/shorts/tVtWTSoxKKQ",
       "thumbnail": "https://i.ytimg.com/vi/tVtWTSoxKKQ/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "VdjLW6Ggad0",
-      "title": "Valiant Says Dancehall Lost Its Feeling, and His Next Project “Motivation To Myself”  | #Shorts",
-      "published": "2026-11-27T13:01:04+00:00",
-      "url": "https://www.youtube.com/shorts/VdjLW6Ggad0",
-      "thumbnail": "https://i.ytimg.com/vi/VdjLW6Ggad0/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "IE89X_PFypU",
-      "title": "Part 5: The Black Ark Alchemy: How Lee 'Scratch' Perry Built Reggae's Sonic Temple #Shorts",
-      "published": "2026-11-27T00:10:27+00:00",
-      "url": "https://www.youtube.com/shorts/IE89X_PFypU",
-      "thumbnail": "https://i.ytimg.com/vi/IE89X_PFypU/hqdefault.jpg",
       "is_short": true
     }
   ]
