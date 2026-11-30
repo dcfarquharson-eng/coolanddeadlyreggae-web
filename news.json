@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-11-30T13:05:03.436656-05:00",
+  "updated_at": "2026-11-30T18:05:03.444975-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261130_180040-buju-banton-featured-in-new-air-jordan-cam",
+      "type": "news",
+      "title": "Buju Banton featured in new Air Jordan campaign",
+      "body": "Massive news hitting the airwaves, family! The one and only Gargamel, Buju Banton, has officially landed a feature in a brand new Air Jordan campaign! This is more than just a collaboration; it's a powerful statement, showcasing the iconic reggae and dancehall legend on a global platform with one of the most recognized brands in the world. Buju's influence continues to transcend music, proving his undeniable impact on culture worldwide.\n\nThis monumental move solidifies the ever-growing reach and undeniable cool of reggae and dancehall culture. To see a figure as revered and impactful as Buju Banton representing the movement on such a grand scale is truly inspiring. It's a testament to the power of our music and our artists, bringing authentic Jamaican vibes to the forefront of international fashion and lifestyle. Forward ever!",
+      "source_name": "Jamaica Observer",
+      "source_url": "https://www.jamaicaobserver.com/2026/11/30/buju-banton-featured-new-air-jordan-campaign/",
+      "publish_at": "2026-11-30T18:00:40.738848-05:00",
+      "date_key": "2026-11-30",
+      "image": "assets/news/20261130_180040_buju-banton-featured-in-new-air-jordan-cam.jpg",
+      "youtube_id": "rMHVDENbyIE",
+      "facebook_post_id": "1257426107463774_122123776119494932"
+    },
     {
       "id": "news-20261130_130041-konshens-drops-new-single-dropit-and-two-f",
       "type": "news",
