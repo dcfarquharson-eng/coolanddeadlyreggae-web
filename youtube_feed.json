@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-11-29T18:05:05.632686-05:00",
+  "updated_at": "2026-11-30T08:05:05.085805-05:00",
   "videos": [
+    {
+      "id": "vUdsM9vTAHk",
+      "title": "‘PASSION & PRIDE’ | #Shorts",
+      "published": "2026-11-30T13:01:32+00:00",
+      "url": "https://www.youtube.com/shorts/vUdsM9vTAHk",
+      "thumbnail": "https://i.ytimg.com/vi/vUdsM9vTAHk/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "uWUgszu3Mco",
+      "title": "🎶 Join the Reggae Family: Stream Free on the Cool & Deadly App 🎶 | #Shorts",
+      "published": "2026-11-29T23:30:48+00:00",
+      "url": "https://www.youtube.com/shorts/uWUgszu3Mco",
+      "thumbnail": "https://i.ytimg.com/vi/uWUgszu3Mco/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "mbrnhswKxxU",
       "title": "Masicka Teases Something Big for ‘Next Friday’: “The Reign Continues” | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-11-27T23:01:00+00:00",
       "url": "https://www.youtube.com/shorts/tIMQkEWLiGM",
       "thumbnail": "https://i.ytimg.com/vi/tIMQkEWLiGM/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "b1dpLDDiPa4",
-      "title": "🎶 Dennis Brown: The Crown Prince of Reggae 🎶 | #Shorts",
-      "published": "2026-11-27T19:00:45+00:00",
-      "url": "https://www.youtube.com/shorts/b1dpLDDiPa4",
-      "thumbnail": "https://i.ytimg.com/vi/b1dpLDDiPa4/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "tVtWTSoxKKQ",
-      "title": "Sean Paul and King Jammy’s Sleng Teng Cut ‘Stand On Business’ Hits 7-Inch Vinyl | #Shorts",
-      "published": "2026-11-27T18:01:02+00:00",
-      "url": "https://www.youtube.com/shorts/tVtWTSoxKKQ",
-      "thumbnail": "https://i.ytimg.com/vi/tVtWTSoxKKQ/hqdefault.jpg",
       "is_short": true
     }
   ]
