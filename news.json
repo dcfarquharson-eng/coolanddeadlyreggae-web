@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-01T08:05:03.684773-05:00",
+  "updated_at": "2026-12-01T13:05:03.713663-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261201_130042-mr-vegas-calls-for-independent-audit-of-hu",
+      "type": "news",
+      "title": "Mr. Vegas Calls for Independent Audit of Hurricane Relief Donations",
+      "body": "The veteran Dancehall icon, Mr. Vegas, known for his impactful tunes and unwavering voice, is once again stepping up for the people! Taking to social media, he's loudly questioning the reported J$3.5 million collected by the People's National Party for hurricane relief. \"I do not believe that the BIG People's National Party collected a meager 3.5 million JAMAICAN DOLLARS,\" he declared, calling for an urgent independent audit. This isn't just about numbers; it's about transparency and accountability, a crucial message resonating from one of our culture's most outspoken figures.\n\nFrom \"Heads High\" to \"Tek Weh Yuhself,\" Mr. Vegas has always been a powerful force, using his platform to uplift and challenge. His current demand for an audit, born from a deep disbelief that such a major political entity could raise so little (roughly US$20,000), highlights the vital role artists play in our society. While not making specific accusations, his call for clarity underscores the community's expectation for integrity, reminding us that the culture demands truth and proper stewardship, especially when it comes to aid for those in need.",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/01/news/mr-vegas-calls-for-independent-audit-of-hurricane-relief-donations.html",
+      "publish_at": "2026-12-01T13:00:42.379387-05:00",
+      "date_key": "2026-12-01",
+      "image": "assets/news/20261201_130042_mr-vegas-calls-for-independent-audit-of-hu.jpg",
+      "youtube_id": "3NWYq-kpEMU",
+      "facebook_post_id": "1257426107463774_122123966079494932"
+    },
     {
       "id": "news-20261201_080053-jimmy-cliff-s-children-turn-to-crowdfundin",
       "type": "news",

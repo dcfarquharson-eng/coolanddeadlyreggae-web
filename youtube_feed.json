@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-01T08:05:05.809498-05:00",
+  "updated_at": "2026-12-01T13:05:05.527721-05:00",
   "videos": [
+    {
+      "id": "3NWYq-kpEMU",
+      "title": "Mr. Vegas Calls for Independent Audit of Hurricane Relief Donations | #Shorts",
+      "published": "2026-12-01T18:01:00+00:00",
+      "url": "https://www.youtube.com/shorts/3NWYq-kpEMU",
+      "thumbnail": "https://i.ytimg.com/vi/3NWYq-kpEMU/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "UakovMy-klU",
       "title": "Jimmy Cliff’s children turn to crowdfunding in dispute over reggae legend’s estate | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-11-28T23:01:01+00:00",
       "url": "https://www.youtube.com/shorts/NsPN70i9A98",
       "thumbnail": "https://i.ytimg.com/vi/NsPN70i9A98/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "07pnz7XtRdo",
-      "title": "🎶 Gregory Isaacs: The Cool Ruler & 'Night Nurse' 🎶 | #Shorts",
-      "published": "2026-11-28T19:00:50+00:00",
-      "url": "https://www.youtube.com/shorts/07pnz7XtRdo",
-      "thumbnail": "https://i.ytimg.com/vi/07pnz7XtRdo/hqdefault.jpg",
       "is_short": true
     }
   ]
