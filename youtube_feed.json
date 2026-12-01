@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-01T13:05:05.527721-05:00",
+  "updated_at": "2026-12-01T18:05:05.153410-05:00",
   "videos": [
+    {
+      "id": "TDfpOY8nLWM",
+      "title": "Vybz Kartel Says He’s Putting In “Hard Work” on “The Sun” Ahead of December 18 | #Shorts",
+      "published": "2026-12-01T23:01:17+00:00",
+      "url": "https://www.youtube.com/shorts/TDfpOY8nLWM",
+      "thumbnail": "https://i.ytimg.com/vi/TDfpOY8nLWM/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "3NWYq-kpEMU",
       "title": "Mr. Vegas Calls for Independent Audit of Hurricane Relief Donations | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-11-28T23:30:48+00:00",
       "url": "https://www.youtube.com/shorts/PiP4SzhnhT4",
       "thumbnail": "https://i.ytimg.com/vi/PiP4SzhnhT4/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "NsPN70i9A98",
-      "title": "Masicka’s 1Syde Artistes Take Centre Stage at Magnum XL Block Party | #Shorts",
-      "published": "2026-11-28T23:01:01+00:00",
-      "url": "https://www.youtube.com/shorts/NsPN70i9A98",
-      "thumbnail": "https://i.ytimg.com/vi/NsPN70i9A98/hqdefault.jpg",
       "is_short": true
     }
   ]
