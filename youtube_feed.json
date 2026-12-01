@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-11-30T18:05:05.026308-05:00",
+  "updated_at": "2026-12-01T08:05:05.809498-05:00",
   "videos": [
+    {
+      "id": "UakovMy-klU",
+      "title": "Jimmy Cliff’s children turn to crowdfunding in dispute over reggae legend’s estate | #Shorts",
+      "published": "2026-12-01T13:01:16+00:00",
+      "url": "https://www.youtube.com/shorts/UakovMy-klU",
+      "thumbnail": "https://i.ytimg.com/vi/UakovMy-klU/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "Cyh4kNOKjmo",
+      "title": "🎶 December on Cool & Deadly: More Reggae History Coming Next Month 🎶 | #Shorts",
+      "published": "2026-11-30T23:30:49+00:00",
+      "url": "https://www.youtube.com/shorts/Cyh4kNOKjmo",
+      "thumbnail": "https://i.ytimg.com/vi/Cyh4kNOKjmo/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "rMHVDENbyIE",
       "title": "Buju Banton featured in new Air Jordan campaign | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-11-28T19:00:50+00:00",
       "url": "https://www.youtube.com/shorts/07pnz7XtRdo",
       "thumbnail": "https://i.ytimg.com/vi/07pnz7XtRdo/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "jr0sTtRH6OU",
-      "title": "Hawkeye Featured on Mikey Spice’s ‘Spice Rock 2’ Project | #Shorts",
-      "published": "2026-11-28T18:00:57+00:00",
-      "url": "https://www.youtube.com/shorts/jr0sTtRH6OU",
-      "thumbnail": "https://i.ytimg.com/vi/jr0sTtRH6OU/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "vZdlqDJ9dZA",
-      "title": "Jimmy Cliff’s spirit electrifies Montego Bay’s Hip Strip | #Shorts",
-      "published": "2026-11-28T13:00:59+00:00",
-      "url": "https://www.youtube.com/shorts/vZdlqDJ9dZA",
-      "thumbnail": "https://i.ytimg.com/vi/vZdlqDJ9dZA/hqdefault.jpg",
       "is_short": true
     }
   ]
