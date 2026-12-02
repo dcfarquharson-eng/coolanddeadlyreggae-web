@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-02T08:05:04.828662-05:00",
+  "updated_at": "2026-12-02T13:05:05.216080-05:00",
   "videos": [
+    {
+      "id": "4GJ_nUUB0QY",
+      "title": "Blvk H3ro Lends Voice to RastaMan 50 Wailers Tribute | #Shorts",
+      "published": "2026-12-02T18:01:09+00:00",
+      "url": "https://www.youtube.com/shorts/4GJ_nUUB0QY",
+      "thumbnail": "https://i.ytimg.com/vi/4GJ_nUUB0QY/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "-bHc6qKrfOU",
       "title": "Wyclef Jean and Panic find Canadian chart traction with ‘Guns Guns Guns’ | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-11-29T13:01:02+00:00",
       "url": "https://www.youtube.com/shorts/blqBLsyMbmk",
       "thumbnail": "https://i.ytimg.com/vi/blqBLsyMbmk/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "VnODgHsTVBo",
-      "title": "Part 7: The Black Ark Alchemy: How Lee 'Scratch' Perry Built Reggae's Sonic Temple #Shorts",
-      "published": "2026-11-29T00:10:31+00:00",
-      "url": "https://www.youtube.com/shorts/VnODgHsTVBo",
-      "thumbnail": "https://i.ytimg.com/vi/VnODgHsTVBo/hqdefault.jpg",
       "is_short": true
     }
   ]
