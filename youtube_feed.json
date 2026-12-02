@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-02T13:05:05.216080-05:00",
+  "updated_at": "2026-12-02T18:05:04.486271-05:00",
   "videos": [
+    {
+      "id": "Nl9_-j0y4T8",
+      "title": "Tina Dimples demolishes Pink Panther Birthday Bash | #Shorts",
+      "published": "2026-12-02T23:01:07+00:00",
+      "url": "https://www.youtube.com/shorts/Nl9_-j0y4T8",
+      "thumbnail": "https://i.ytimg.com/vi/Nl9_-j0y4T8/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "4GJ_nUUB0QY",
       "title": "Blvk H3ro Lends Voice to RastaMan 50 Wailers Tribute | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-11-29T18:00:59+00:00",
       "url": "https://www.youtube.com/shorts/HULalOaRdEo",
       "thumbnail": "https://i.ytimg.com/vi/HULalOaRdEo/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "blqBLsyMbmk",
-      "title": "Willie Nelson on near-death experience, Dolly Parton and his book, ‘The Last Leaf’ | #Shorts",
-      "published": "2026-11-29T13:01:02+00:00",
-      "url": "https://www.youtube.com/shorts/blqBLsyMbmk",
-      "thumbnail": "https://i.ytimg.com/vi/blqBLsyMbmk/hqdefault.jpg",
       "is_short": true
     }
   ]

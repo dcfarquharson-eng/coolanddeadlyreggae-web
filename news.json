@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-02T13:05:03.363988-05:00",
+  "updated_at": "2026-12-02T18:05:03.268719-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261202_180044-tina-dimples-demolishes-pink-panther-birth",
+      "type": "news",
+      "title": "Tina Dimples demolishes Pink Panther Birthday Bash",
+      "body": "Dancehall Queen Tina Dimples once again proved why she's a force to be reckoned with, delivering an electrifying performance at the recent Pink Panther Birthday Bash! Her quick-fire delivery on 'Mattic' ignited an immediate forward, sending an undeniable surge of excitement through the massive crowd. The stage was set ablaze as buxom dancers took over, twerking to the driving dancehall rhythm, while Dimples closed with 'Touch', prompting vuvuzelas to sound and great tongues of fire to stab at the night sky. She commanded the stage, earning wave after wave of forwards, showcasing her undeniable power and connection with the people.\n\nIn a moment that underlined her fierce stage presence, Tina Dimples famously pushed away an emcee attempting to take her microphone mid-song, finishing her set with a flourish. \"Why them always a tek away my mic at the pinnacle of my song?\" she quipped, a nod to a similar incident in 2026. This resilience and unwavering command of her performance space is a testament to her authentic artistry, solidifying her status as an artist who owns her moment and demands respect in the dancehall arena, from Jamaica to her Philadelphia base.",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/02/news/tina-dimples-demolishes-pink-panther-birthday-bash.html",
+      "publish_at": "2026-12-02T18:00:44.419572-05:00",
+      "date_key": "2026-12-02",
+      "image": "assets/news/20261202_180044_tina-dimples-demolishes-pink-panther-birth.jpg",
+      "youtube_id": "Nl9_-j0y4T8",
+      "facebook_post_id": "1257426107463774_122124223833494932"
+    },
     {
       "id": "news-20261202_130048-blvk-h3ro-lends-voice-to-rastaman-50-waile",
       "type": "news",
