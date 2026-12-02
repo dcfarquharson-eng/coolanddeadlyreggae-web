@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-01T18:05:05.153410-05:00",
+  "updated_at": "2026-12-02T08:05:04.828662-05:00",
   "videos": [
+    {
+      "id": "-bHc6qKrfOU",
+      "title": "Wyclef Jean and Panic find Canadian chart traction with ‘Guns Guns Guns’ | #Shorts",
+      "published": "2026-12-02T13:01:11+00:00",
+      "url": "https://www.youtube.com/shorts/-bHc6qKrfOU",
+      "thumbnail": "https://i.ytimg.com/vi/-bHc6qKrfOU/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "TDfpOY8nLWM",
       "title": "Vybz Kartel Says He’s Putting In “Hard Work” on “The Sun” Ahead of December 18 | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-11-29T00:10:31+00:00",
       "url": "https://www.youtube.com/shorts/VnODgHsTVBo",
       "thumbnail": "https://i.ytimg.com/vi/VnODgHsTVBo/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "PiP4SzhnhT4",
-      "title": "🎶 Roots Reggae: Music With a Conscious Message 🎶 | #Shorts",
-      "published": "2026-11-28T23:30:48+00:00",
-      "url": "https://www.youtube.com/shorts/PiP4SzhnhT4",
-      "thumbnail": "https://i.ytimg.com/vi/PiP4SzhnhT4/hqdefault.jpg",
       "is_short": true
     }
   ]
