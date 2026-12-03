@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-03T13:05:03.424055-05:00",
+  "updated_at": "2026-12-03T18:05:03.656476-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261203_180044-four-reggae-girlz-named-in-concacaf-w-cham",
+      "type": "news",
+      "title": "Four Reggae Girlz named in Concacaf W Championship Semi-final Best XI",
+      "body": "Massive respect and congratulations to our phenomenal Reggae Girlz! The Jamaica Observer reports that a phenomenal four of our fierce football warriors have earned well-deserved spots in the Concacaf W Championship Semi-final Best XI! This is a powerful testament to their unparalleled skill, dedication, and the indomitable spirit of Jamaica shining brightly on the global stage.\n\nTheir excellence on the pitch echoes the strength, resilience, and vibrant energy that defines our Reggae and Dancehall culture. These 'Reggae Girlz' aren't just scoring goals; they're scoring major points for Jamaican pride and proving that our talent knows no bounds, whether on the field or on the riddim. Pure inspiration and a true reflection of our island's powerful global impact!",
+      "source_name": "Jamaica Observer",
+      "source_url": "https://www.jamaicaobserver.com/2026/12/03/four-reggae-girlz-named-concacaf-w-championship-semi-final-best-xi/",
+      "publish_at": "2026-12-03T18:00:44.413818-05:00",
+      "date_key": "2026-12-03",
+      "image": "assets/news/20261203_180044_four-reggae-girlz-named-in-concacaf-w-cham.jpg",
+      "youtube_id": "1qZzZ_U6oXk",
+      "facebook_post_id": "1257426107463774_122124458829494932"
+    },
     {
       "id": "news-20261203_130045-cecile-teases-g-money-x-badgyal-bnd-yardy",
       "type": "news",

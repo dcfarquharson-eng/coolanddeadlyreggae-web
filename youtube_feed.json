@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-03T13:05:04.895126-05:00",
+  "updated_at": "2026-12-03T18:05:05.109247-05:00",
   "videos": [
+    {
+      "id": "1qZzZ_U6oXk",
+      "title": "Four Reggae Girlz named in Concacaf W Championship Semi-final Best XI | #Shorts",
+      "published": "2026-12-03T23:00:59+00:00",
+      "url": "https://www.youtube.com/shorts/1qZzZ_U6oXk",
+      "thumbnail": "https://i.ytimg.com/vi/1qZzZ_U6oXk/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "tTLUCggZeNo",
       "title": "Cecile Teases G-Money x Badgyal BND “Yardy Link Up” for December 19 | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-11-29T23:30:48+00:00",
       "url": "https://www.youtube.com/shorts/uWUgszu3Mco",
       "thumbnail": "https://i.ytimg.com/vi/uWUgszu3Mco/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "mbrnhswKxxU",
-      "title": "Masicka Teases Something Big for ‘Next Friday’: “The Reign Continues” | #Shorts",
-      "published": "2026-11-29T23:00:58+00:00",
-      "url": "https://www.youtube.com/shorts/mbrnhswKxxU",
-      "thumbnail": "https://i.ytimg.com/vi/mbrnhswKxxU/hqdefault.jpg",
       "is_short": true
     }
   ]
