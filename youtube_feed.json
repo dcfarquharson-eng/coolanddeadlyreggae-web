@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-03T08:05:06.499557-05:00",
+  "updated_at": "2026-12-03T13:05:04.895126-05:00",
   "videos": [
+    {
+      "id": "tTLUCggZeNo",
+      "title": "Cecile Teases G-Money x Badgyal BND “Yardy Link Up” for December 19 | #Shorts",
+      "published": "2026-12-03T18:01:05+00:00",
+      "url": "https://www.youtube.com/shorts/tTLUCggZeNo",
+      "thumbnail": "https://i.ytimg.com/vi/tTLUCggZeNo/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "gnE8HbiiG1M",
       "title": "Seggy Inkk ready to ‘Tun Up’ dancehall – can he bring relevance back to Kingston agai | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-11-29T23:00:58+00:00",
       "url": "https://www.youtube.com/shorts/mbrnhswKxxU",
       "thumbnail": "https://i.ytimg.com/vi/mbrnhswKxxU/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "O8IlFCUCVz8",
-      "title": "🎶 Reggae: UNESCO Heritage: Recognised 29 November 2018 🎶 | #Shorts",
-      "published": "2026-11-29T19:00:47+00:00",
-      "url": "https://www.youtube.com/shorts/O8IlFCUCVz8",
-      "thumbnail": "https://i.ytimg.com/vi/O8IlFCUCVz8/hqdefault.jpg",
       "is_short": true
     }
   ]
