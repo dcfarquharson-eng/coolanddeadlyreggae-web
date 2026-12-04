@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-04T13:05:02.319264-05:00",
+  "updated_at": "2026-12-04T18:05:03.343459-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261204_180045-julian-marley-hypes-sister-princess-booker",
+      "type": "news",
+      "title": "Julian Marley Hypes Sister Princess Booker’s Books & Books Event in Coral Gables",
+      "body": "Julian Marley, a true reggae royal and Grammy-nominated artist, is showing us the power of family and heritage! Known for his conscious lyrics and soulful delivery, Ju Ju is taking a moment to big up his sister, Princess Booker, as she steps into the literary spotlight. This isn't just a family affair; it's a beautiful testament to the enduring legacy of the Marley name and the rich cultural tapestry woven through generations, extending beyond music.\n\nPrincess Booker, an accomplished author and cultural educator, will be at Books & Books in Coral Gables on Friday, December 4, 2026, at 7:00 PM. She'll be sharing her new Christmas book, *Grandma, What's That? Countdown to Christmas*, and crucially, stories inspired by the legendary Cedella Marley-Booker – none other than Bob Marley's cherished mother! This event is a vital link to our roots, celebrating the matriarch who kept the flame of family and culture burning bright. RSVP via Books & Books' Eventbrite or Princess Booker's channels.",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/04/news/julian-marley-hypes-sister-princess-bookers-books-books-event-in-coral-gables.html",
+      "publish_at": "2026-12-04T18:00:45.602865-05:00",
+      "date_key": "2026-12-04",
+      "image": "assets/news/20261204_180045_julian-marley-hypes-sister-princess-booker.jpg",
+      "youtube_id": "_hKAi_A13oI",
+      "facebook_post_id": "1257426107463774_122124686259494932"
+    },
     {
       "id": "news-20261204_130047-spice-launches-perpetual-album-drops-tomor",
       "type": "news",

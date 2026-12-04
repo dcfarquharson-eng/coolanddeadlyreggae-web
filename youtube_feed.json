@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-04T13:05:03.486560-05:00",
+  "updated_at": "2026-12-04T18:05:04.867403-05:00",
   "videos": [
+    {
+      "id": "_hKAi_A13oI",
+      "title": "Julian Marley Hypes Sister Princess Booker’s Books & Books Event in Coral Gables | #Shorts",
+      "published": "2026-12-04T23:01:01+00:00",
+      "url": "https://www.youtube.com/shorts/_hKAi_A13oI",
+      "thumbnail": "https://i.ytimg.com/vi/_hKAi_A13oI/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "yz2vb9bJ_wg",
       "title": "Spice Launches ‘Perpetual’ Album, Drops Tomorrow | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-11-30T19:00:44+00:00",
       "url": "https://www.youtube.com/shorts/GMyM4f92mhQ",
       "thumbnail": "https://i.ytimg.com/vi/GMyM4f92mhQ/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "ftdTCKmtFq4",
-      "title": "Konshens Drops New Single ‘Dropit’, and Two Flags Hint at a Curaçao Connection | #Shorts",
-      "published": "2026-11-30T18:01:04+00:00",
-      "url": "https://www.youtube.com/shorts/ftdTCKmtFq4",
-      "thumbnail": "https://i.ytimg.com/vi/ftdTCKmtFq4/hqdefault.jpg",
       "is_short": true
     }
   ]
