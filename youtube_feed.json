@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-04T08:05:05.019641-05:00",
+  "updated_at": "2026-12-04T13:05:03.486560-05:00",
   "videos": [
+    {
+      "id": "yz2vb9bJ_wg",
+      "title": "Spice Launches ‘Perpetual’ Album, Drops Tomorrow | #Shorts",
+      "published": "2026-12-04T18:01:08+00:00",
+      "url": "https://www.youtube.com/shorts/yz2vb9bJ_wg",
+      "thumbnail": "https://i.ytimg.com/vi/yz2vb9bJ_wg/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "cofWblXWsOg",
       "title": "Iwaata scores a hatrick of number one bangers on YouTube Jamaica charts | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-11-30T18:01:04+00:00",
       "url": "https://www.youtube.com/shorts/ftdTCKmtFq4",
       "thumbnail": "https://i.ytimg.com/vi/ftdTCKmtFq4/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "vUdsM9vTAHk",
-      "title": "‘PASSION & PRIDE’ | #Shorts",
-      "published": "2026-11-30T13:01:32+00:00",
-      "url": "https://www.youtube.com/shorts/vUdsM9vTAHk",
-      "thumbnail": "https://i.ytimg.com/vi/vUdsM9vTAHk/hqdefault.jpg",
       "is_short": true
     }
   ]
