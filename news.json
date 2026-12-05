@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-05T13:05:03.581588-05:00",
+  "updated_at": "2026-12-05T18:05:03.320541-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261205_180045-granville-united-target-third-straight-win",
+      "type": "news",
+      "title": "Granville United target third straight win against Reggae Youths",
+      "body": "Big up the massive! While the pitch heats up, the spirit of Reggae culture is always on display! The Jamaica Observer reports that Granville United is gunning for their third consecutive win, but they're facing off against none other than the 'Reggae Youths'. This isn't just a game; it's a clash where the energy and passion synonymous with our music and lifestyle are brought to the forefront, reminding us that the competitive fire burns bright, whether on the stage or on the field.\n\nThe 'Reggae Youths' squad embodies the vibrant, resilient spirit that defines our genre. Every tackle, every pass, every goal attempt echoes the rhythm and drive of our sound system culture. It's a powerful reminder that the youth are carrying the torch, not just in music, but in every arena they step into. We're watching this one closely, knowing that win or lose, the heart of reggae beats strong!",
+      "source_name": "Jamaica Observer",
+      "source_url": "https://www.jamaicaobserver.com/2026/12/05/granville-united-target-third-straight-win-reggae-youths/",
+      "publish_at": "2026-12-05T18:00:45.727130-05:00",
+      "date_key": "2026-12-05",
+      "image": "assets/news/20261205_180045_granville-united-target-third-straight-win.jpg",
+      "youtube_id": "Acf9wMnvkns",
+      "facebook_post_id": "1257426107463774_122124895455494932"
+    },
     {
       "id": "news-20261205_130048-shaneil-muir-says-her-new-album-is-out-now",
       "type": "news",
