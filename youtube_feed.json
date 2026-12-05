@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-04T18:05:04.867403-05:00",
+  "updated_at": "2026-12-05T08:05:04.479940-05:00",
   "videos": [
+    {
+      "id": "eGWKdb0AIMo",
+      "title": "Tajji Has No Regrets About Writing With I-Octane—But He Wants the Business Settled | #Shorts",
+      "published": "2026-12-05T13:01:05+00:00",
+      "url": "https://www.youtube.com/shorts/eGWKdb0AIMo",
+      "thumbnail": "https://i.ytimg.com/vi/eGWKdb0AIMo/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "_hKAi_A13oI",
       "title": "Julian Marley Hypes Sister Princess Booker’s Books & Books Event in Coral Gables | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-11-30T23:01:04+00:00",
       "url": "https://www.youtube.com/shorts/rMHVDENbyIE",
       "thumbnail": "https://i.ytimg.com/vi/rMHVDENbyIE/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "GMyM4f92mhQ",
-      "title": "🎶 Why Reggae Matters: Love, Unity & Resistance Worldwide 🎶 | #Shorts",
-      "published": "2026-11-30T19:00:44+00:00",
-      "url": "https://www.youtube.com/shorts/GMyM4f92mhQ",
-      "thumbnail": "https://i.ytimg.com/vi/GMyM4f92mhQ/hqdefault.jpg",
       "is_short": true
     }
   ]
