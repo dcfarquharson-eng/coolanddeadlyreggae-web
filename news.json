@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-05T08:05:03.422705-05:00",
+  "updated_at": "2026-12-05T13:05:03.581588-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261205_130048-shaneil-muir-says-her-new-album-is-out-now",
+      "type": "news",
+      "title": "Shaneil Muir Says Her New Album Is ‘Out Now’ With ’18 Women,’ Tags Spice",
+      "body": "Big news blazing through the Dancehall scene! The formidable Shaneil Muir has set the internet alight with the announcement of her new album, boldly declaring it's 'OUT NOW!' What's got everyone talking? Muir herself states this project features a groundbreaking '18 women,' hinting at a powerful collective effort that could reshape narratives within the genre. Her post, laced with fire emojis and hashtags like #perpetual and #drugz, promises a compelling 'story' we're all eager to uncover.\n\nAdding fuel to the fire, Shaneil Muir directly tagged the Queen of Dancehall, Spice, in her announcement! While details remain under wraps regarding Spice's involvement or the identities of the other 17 artists, this strategic tag speaks volumes. In a genre often dominated by male voices, a project spotlighting eighteen women, potentially led by Muir and with a nod to Spice, signifies a monumental moment for female empowerment and collaboration in Dancehall. This is a movement, not just an album!",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/05/news/shaneil-muir-says-her-new-album-is-out-now-with-18-women-tags-spice.html",
+      "publish_at": "2026-12-05T13:00:48.253047-05:00",
+      "date_key": "2026-12-05",
+      "image": "assets/news/20261205_130048_shaneil-muir-says-her-new-album-is-out-now.jpg",
+      "youtube_id": "8-unIiUrIAE",
+      "facebook_post_id": "1257426107463774_122124852075494932"
+    },
     {
       "id": "news-20261205_080047-tajji-has-no-regrets-about-writing-with-i",
       "type": "news",
