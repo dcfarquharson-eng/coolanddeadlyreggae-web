@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-05T18:05:04.394838-05:00",
+  "updated_at": "2026-12-06T12:08:48.594981-05:00",
   "videos": [
+    {
+      "id": "K780v0Oyfbc",
+      "title": "‘It means the world to me’ - Karl Daniel produces five tracks on Buju and Shaggy’s Gr | #Shorts",
+      "published": "2026-12-06T13:00:56+00:00",
+      "url": "https://www.youtube.com/shorts/K780v0Oyfbc",
+      "thumbnail": "https://i.ytimg.com/vi/K780v0Oyfbc/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "Acf9wMnvkns",
       "title": "Granville United target third straight win against Reggae Youths | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-01T18:01:00+00:00",
       "url": "https://www.youtube.com/shorts/3NWYq-kpEMU",
       "thumbnail": "https://i.ytimg.com/vi/3NWYq-kpEMU/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "UakovMy-klU",
-      "title": "Jimmy Cliff’s children turn to crowdfunding in dispute over reggae legend’s estate | #Shorts",
-      "published": "2026-12-01T13:01:16+00:00",
-      "url": "https://www.youtube.com/shorts/UakovMy-klU",
-      "thumbnail": "https://i.ytimg.com/vi/UakovMy-klU/hqdefault.jpg",
       "is_short": true
     }
   ]
