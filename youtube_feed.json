@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-06T12:08:48.594981-05:00",
+  "updated_at": "2026-12-06T13:05:06.609701-05:00",
   "videos": [
+    {
+      "id": "__9boTVFHa4",
+      "title": "Asake Lands Two Grammy Nods in Best African Music Performance for ‘Gratitude’ and ‘Jo | #Shorts",
+      "published": "2026-12-06T18:01:06+00:00",
+      "url": "https://www.youtube.com/shorts/__9boTVFHa4",
+      "thumbnail": "https://i.ytimg.com/vi/__9boTVFHa4/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "K780v0Oyfbc",
       "title": "‘It means the world to me’ - Karl Daniel produces five tracks on Buju and Shaggy’s Gr | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-01T23:01:17+00:00",
       "url": "https://www.youtube.com/shorts/TDfpOY8nLWM",
       "thumbnail": "https://i.ytimg.com/vi/TDfpOY8nLWM/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "3NWYq-kpEMU",
-      "title": "Mr. Vegas Calls for Independent Audit of Hurricane Relief Donations | #Shorts",
-      "published": "2026-12-01T18:01:00+00:00",
-      "url": "https://www.youtube.com/shorts/3NWYq-kpEMU",
-      "thumbnail": "https://i.ytimg.com/vi/3NWYq-kpEMU/hqdefault.jpg",
       "is_short": true
     }
   ]
