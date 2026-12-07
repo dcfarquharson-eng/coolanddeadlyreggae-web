@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-07T08:05:07.042238-05:00",
+  "updated_at": "2026-12-07T13:05:05.802343-05:00",
   "videos": [
+    {
+      "id": "NKwv842vv1E",
+      "title": "Beenie Man Teases ‘Winning’ Coming Soon, With Stephen Marley in the Hashtags | #Shorts",
+      "published": "2026-12-07T18:01:00+00:00",
+      "url": "https://www.youtube.com/shorts/NKwv842vv1E",
+      "thumbnail": "https://i.ytimg.com/vi/NKwv842vv1E/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "fY94h3I314w",
       "title": "Masicka Drops Official Video for ‘Peppa Pot’ | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-02T23:01:07+00:00",
       "url": "https://www.youtube.com/shorts/Nl9_-j0y4T8",
       "thumbnail": "https://i.ytimg.com/vi/Nl9_-j0y4T8/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "4GJ_nUUB0QY",
-      "title": "Blvk H3ro Lends Voice to RastaMan 50 Wailers Tribute | #Shorts",
-      "published": "2026-12-02T18:01:09+00:00",
-      "url": "https://www.youtube.com/shorts/4GJ_nUUB0QY",
-      "thumbnail": "https://i.ytimg.com/vi/4GJ_nUUB0QY/hqdefault.jpg",
       "is_short": true
     }
   ]
