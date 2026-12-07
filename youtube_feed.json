@@ -1,8 +1,32 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-07T13:05:05.802343-05:00",
+  "updated_at": "2026-12-07T18:05:05.001284-05:00",
   "videos": [
+    {
+      "id": "wbcp49kATZ0",
+      "title": "Part 1: Channel One & The Sly and Robbie Revolution: The Maxfield Avenue Sound (1975) #Shorts",
+      "published": "2026-12-07T23:05:31+00:00",
+      "url": "https://www.youtube.com/shorts/wbcp49kATZ0",
+      "thumbnail": "https://i.ytimg.com/vi/wbcp49kATZ0/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "LOxfppEkGGI",
+      "title": "Channel One & The Sly and Robbie Revolution: The Maxfield Avenue Sound (1975) | Cool & Deadly Reggae",
+      "published": "2026-12-07T23:05:03+00:00",
+      "url": "https://www.youtube.com/watch?v=LOxfppEkGGI",
+      "thumbnail": "https://i.ytimg.com/vi/LOxfppEkGGI/hqdefault.jpg",
+      "is_short": false
+    },
+    {
+      "id": "ppq5OfcHptk",
+      "title": "Rajah Wild set to bring dancehall energy to Exuma’s Winter Vibes | #Shorts",
+      "published": "2026-12-07T23:01:00+00:00",
+      "url": "https://www.youtube.com/shorts/ppq5OfcHptk",
+      "thumbnail": "https://i.ytimg.com/vi/ppq5OfcHptk/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "NKwv842vv1E",
       "title": "Beenie Man Teases ‘Winning’ Coming Soon, With Stephen Marley in the Hashtags | #Shorts",
@@ -97,30 +121,6 @@
       "published": "2026-12-03T23:00:59+00:00",
       "url": "https://www.youtube.com/shorts/1qZzZ_U6oXk",
       "thumbnail": "https://i.ytimg.com/vi/1qZzZ_U6oXk/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "tTLUCggZeNo",
-      "title": "Cecile Teases G-Money x Badgyal BND “Yardy Link Up” for December 19 | #Shorts",
-      "published": "2026-12-03T18:01:05+00:00",
-      "url": "https://www.youtube.com/shorts/tTLUCggZeNo",
-      "thumbnail": "https://i.ytimg.com/vi/tTLUCggZeNo/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "gnE8HbiiG1M",
-      "title": "Seggy Inkk ready to ‘Tun Up’ dancehall – can he bring relevance back to Kingston agai | #Shorts",
-      "published": "2026-12-03T13:01:34+00:00",
-      "url": "https://www.youtube.com/shorts/gnE8HbiiG1M",
-      "thumbnail": "https://i.ytimg.com/vi/gnE8HbiiG1M/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "Nl9_-j0y4T8",
-      "title": "Tina Dimples demolishes Pink Panther Birthday Bash | #Shorts",
-      "published": "2026-12-02T23:01:07+00:00",
-      "url": "https://www.youtube.com/shorts/Nl9_-j0y4T8",
-      "thumbnail": "https://i.ytimg.com/vi/Nl9_-j0y4T8/hqdefault.jpg",
       "is_short": true
     }
   ]
