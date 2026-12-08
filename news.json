@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-08T08:05:06.414339-05:00",
+  "updated_at": "2026-12-08T13:05:03.358261-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261208_130053-ghana-president-john-mahama-tours-bob-marl",
+      "type": "news",
+      "title": "Ghana President John Mahama Tours Bob Marley Museum in Jamaica",
+      "body": "Massive respect! Ghana's President John Mahama, fresh into his second term, made a profound statement during his Caribbean visit by choosing to tour the iconic Bob Marley Museum at 56 Hope Road in Kingston. This ain't just any tourist stop; it's a powerful affirmation of the deep cultural ties between Ghana and Jamaica, and a nod to the sacred ground where the King of Reggae lived, created timeless music, and even faced down adversity during the infamous 1976 attempt on his life. This move speaks volumes for the global reach and enduring legacy of our music.\n\nThis visit is far from random, massive. The connection between Bob Marley and Ghana runs deep, with Mama Rita Marley herself having made her home in Aburi for years, tirelessly working through her foundation to uplift communities. President Mahama's early focus on diaspora relations, coupled with Bob's own powerful message of \"Africa Unite\" echoing through his catalogue, solidifies this as a moment of true cultural unity. It’s a beautiful testament to how reggae and dancehall continue to bridge continents, strengthening the bonds of our global family.",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/08/news/ghana-president-john-mahama-tours-bob-marley-museum-in-jamaica.html",
+      "publish_at": "2026-12-08T13:00:53.212006-05:00",
+      "date_key": "2026-12-08",
+      "image": "assets/news/20261208_130053_ghana-president-john-mahama-tours-bob-marl.jpg",
+      "youtube_id": "dx9tNP9CzpQ",
+      "facebook_post_id": "1257426107463774_122125475679494932"
+    },
     {
       "id": "news-20261208_080048-spice-says-ria-rania-s-diva-is-no-1-on-us",
       "type": "news",

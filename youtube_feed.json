@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-08T08:05:09.055609-05:00",
+  "updated_at": "2026-12-08T13:05:04.456509-05:00",
   "videos": [
+    {
+      "id": "dx9tNP9CzpQ",
+      "title": "Ghana President John Mahama Tours Bob Marley Museum in Jamaica | #Shorts",
+      "published": "2026-12-08T18:01:34+00:00",
+      "url": "https://www.youtube.com/shorts/dx9tNP9CzpQ",
+      "thumbnail": "https://i.ytimg.com/vi/dx9tNP9CzpQ/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "1IDaTQ2V5YQ",
       "title": "Spice Says Ria Rania’s ‘Diva’ Is No. 1 on US and UK Charts | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-06T13:00:56+00:00",
       "url": "https://www.youtube.com/shorts/K780v0Oyfbc",
       "thumbnail": "https://i.ytimg.com/vi/K780v0Oyfbc/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "Acf9wMnvkns",
-      "title": "Granville United target third straight win against Reggae Youths | #Shorts",
-      "published": "2026-12-05T23:01:16+00:00",
-      "url": "https://www.youtube.com/shorts/Acf9wMnvkns",
-      "thumbnail": "https://i.ytimg.com/vi/Acf9wMnvkns/hqdefault.jpg",
       "is_short": true
     }
   ]
