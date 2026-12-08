@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-08T13:05:04.456509-05:00",
+  "updated_at": "2026-12-08T18:05:05.813738-05:00",
   "videos": [
+    {
+      "id": "hyO1Br-DAEg",
+      "title": "Damian and Stephen Marley’s ‘Medication’ nets gold in France | #Shorts",
+      "published": "2026-12-08T23:00:55+00:00",
+      "url": "https://www.youtube.com/shorts/hyO1Br-DAEg",
+      "thumbnail": "https://i.ytimg.com/vi/hyO1Br-DAEg/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "sis6EldVbu0",
+      "title": "🎶 Trojan Records 🎶 | #Shorts",
+      "published": "2026-12-08T19:00:45+00:00",
+      "url": "https://www.youtube.com/shorts/sis6EldVbu0",
+      "thumbnail": "https://i.ytimg.com/vi/sis6EldVbu0/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "dx9tNP9CzpQ",
       "title": "Ghana President John Mahama Tours Bob Marley Museum in Jamaica | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-12-06T23:01:08+00:00",
       "url": "https://www.youtube.com/shorts/5RfxU9uoX3s",
       "thumbnail": "https://i.ytimg.com/vi/5RfxU9uoX3s/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "__9boTVFHa4",
-      "title": "Asake Lands Two Grammy Nods in Best African Music Performance for ‘Gratitude’ and ‘Jo | #Shorts",
-      "published": "2026-12-06T18:01:06+00:00",
-      "url": "https://www.youtube.com/shorts/__9boTVFHa4",
-      "thumbnail": "https://i.ytimg.com/vi/__9boTVFHa4/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "K780v0Oyfbc",
-      "title": "‘It means the world to me’ - Karl Daniel produces five tracks on Buju and Shaggy’s Gr | #Shorts",
-      "published": "2026-12-06T13:00:56+00:00",
-      "url": "https://www.youtube.com/shorts/K780v0Oyfbc",
-      "thumbnail": "https://i.ytimg.com/vi/K780v0Oyfbc/hqdefault.jpg",
       "is_short": true
     }
   ]
