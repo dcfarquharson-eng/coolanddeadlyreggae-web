@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-09T13:05:05.251335-05:00",
+  "updated_at": "2026-12-09T18:05:03.271525-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261209_180050-masicka-s-slip-slide-89-on-billboard-s-100",
+      "type": "news",
+      "title": "Masicka’s ‘Slip & Slide’ #89 on Billboard’s 100 Best Songs of 2026 list",
+      "body": "Big up the Genahsyde Boss, Masicka! We're buzzing with pride to report that his massive anthem, 'Slip & Slide,' has officially landed at #89 on Billboard’s prestigious 100 Best Songs of 2026 list. This is no small feat, a testament to Masicka's undeniable talent, his lyrical prowess, and his consistent ability to craft tunes that resonate far beyond Jamaican shores, solidifying his impact on the global music scene.\n\nThis monumental achievement isn't just a win for Masicka; it's a powerful statement for Dancehall and Reggae culture on the global stage. It reaffirms the genre's enduring power, its innovative spirit, and its rightful place among the world's most influential music. From Kingston to the world, Jamaican music continues to break barriers and capture hearts, proving that our sound is truly unstoppable!",
+      "source_name": "Jamaica Observer",
+      "source_url": "https://www.jamaicaobserver.com/2026/12/09/masickas-slip-slide-89-billboards-100-best-songs-2026-list/",
+      "publish_at": "2026-12-09T18:00:50.824568-05:00",
+      "date_key": "2026-12-09",
+      "image": "assets/news/20261209_180050_masicka-s-slip-slide-89-on-billboard-s-100.jpg",
+      "youtube_id": "99_5rNKxcJA",
+      "facebook_post_id": "1257426107463774_122125726875494932"
+    },
     {
       "id": "news-20261209_130044-spice-s-besties-perpetual-album-returns-to",
       "type": "news",
