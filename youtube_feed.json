@@ -1,8 +1,32 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-08T18:05:05.813738-05:00",
+  "updated_at": "2026-12-09T08:05:06.807227-05:00",
   "videos": [
+    {
+      "id": "AkRGZvlCytg",
+      "title": "SNL Opens With Shaggy’s ‘It Wasn’t Me’ in Jensen Huang Sketch | #Shorts",
+      "published": "2026-12-09T13:01:12+00:00",
+      "url": "https://www.youtube.com/shorts/AkRGZvlCytg",
+      "thumbnail": "https://i.ytimg.com/vi/AkRGZvlCytg/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "o7w3mTFQ-G8",
+      "title": "Part 3: Channel One & The Sly and Robbie Revolution: The Maxfield Avenue Sound (1975) #Shorts",
+      "published": "2026-12-09T00:10:33+00:00",
+      "url": "https://www.youtube.com/shorts/o7w3mTFQ-G8",
+      "thumbnail": "https://i.ytimg.com/vi/o7w3mTFQ-G8/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "5Hrc3PB2JK0",
+      "title": "🎶 The Pre-Amp 🎶 | #Shorts",
+      "published": "2026-12-08T23:30:45+00:00",
+      "url": "https://www.youtube.com/shorts/5Hrc3PB2JK0",
+      "thumbnail": "https://i.ytimg.com/vi/5Hrc3PB2JK0/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "hyO1Br-DAEg",
       "title": "Damian and Stephen Marley’s ‘Medication’ nets gold in France | #Shorts",
@@ -97,30 +121,6 @@
       "published": "2026-12-07T23:01:00+00:00",
       "url": "https://www.youtube.com/shorts/ppq5OfcHptk",
       "thumbnail": "https://i.ytimg.com/vi/ppq5OfcHptk/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "NKwv842vv1E",
-      "title": "Beenie Man Teases ‘Winning’ Coming Soon, With Stephen Marley in the Hashtags | #Shorts",
-      "published": "2026-12-07T18:01:00+00:00",
-      "url": "https://www.youtube.com/shorts/NKwv842vv1E",
-      "thumbnail": "https://i.ytimg.com/vi/NKwv842vv1E/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "fY94h3I314w",
-      "title": "Masicka Drops Official Video for ‘Peppa Pot’ | #Shorts",
-      "published": "2026-12-07T13:01:13+00:00",
-      "url": "https://www.youtube.com/shorts/fY94h3I314w",
-      "thumbnail": "https://i.ytimg.com/vi/fY94h3I314w/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "5RfxU9uoX3s",
-      "title": "“Man de yah fi a reason” – Shokryme describes near-death experience at the hands of t | #Shorts",
-      "published": "2026-12-06T23:01:08+00:00",
-      "url": "https://www.youtube.com/shorts/5RfxU9uoX3s",
-      "thumbnail": "https://i.ytimg.com/vi/5RfxU9uoX3s/hqdefault.jpg",
       "is_short": true
     }
   ]

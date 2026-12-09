@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-08T18:05:04.500242-05:00",
+  "updated_at": "2026-12-09T08:05:05.076134-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261209_080045-snl-opens-with-shaggy-s-it-wasn-t-me-in-je",
+      "type": "news",
+      "title": "SNL Opens With Shaggy’s ‘It Wasn’t Me’ in Jensen Huang Sketch",
+      "body": "Big up Shaggy! Twenty-five years after it first mashed up the charts, his iconic anthem 'It Wasn't Me' just took center stage on Saturday Night Live's opening sketch! The legendary tune provided the perfect soundtrack for a hilarious segment featuring Nvidia CEO Jensen Huang's congressional testimony, proving once again that some riddims are just timeless and universally understood.\n\nThis ain't just a laugh, bredda! This moment on one of the biggest TV stages in the world is a massive testament to the enduring power and global reach of Shaggy's artistry and, by extension, the unstoppable force of Reggae and Dancehall culture. To see a track from 2000 still making waves and providing the punchline for current events shows the deep roots and universal appeal of our music. Respect due to Mr. Lover Lover for keeping the culture vibrant and relevant!",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/08/news/snl-opens-with-shaggys-it-wasnt-me-in-jensen-huang-sketch.html",
+      "publish_at": "2026-12-09T08:00:45.360096-05:00",
+      "date_key": "2026-12-09",
+      "image": "assets/news/20261209_080045_snl-opens-with-shaggy-s-it-wasn-t-me-in-je.jpg",
+      "youtube_id": "AkRGZvlCytg",
+      "facebook_post_id": "1257426107463774_122125619001494932"
+    },
     {
       "id": "news-20261208_180033-damian-and-stephen-marley-s-medication-net",
       "type": "news",
@@ -235,45 +248,6 @@
       "image": "assets/news/20261203_080047_seggy-inkk-ready-to-tun-up-dancehall-can-h.jpg",
       "youtube_id": "gnE8HbiiG1M",
       "facebook_post_id": "1257426107463774_122124352863494932"
-    },
-    {
-      "id": "news-20261202_180044-tina-dimples-demolishes-pink-panther-birth",
-      "type": "news",
-      "title": "Tina Dimples demolishes Pink Panther Birthday Bash",
-      "body": "Dancehall Queen Tina Dimples once again proved why she's a force to be reckoned with, delivering an electrifying performance at the recent Pink Panther Birthday Bash! Her quick-fire delivery on 'Mattic' ignited an immediate forward, sending an undeniable surge of excitement through the massive crowd. The stage was set ablaze as buxom dancers took over, twerking to the driving dancehall rhythm, while Dimples closed with 'Touch', prompting vuvuzelas to sound and great tongues of fire to stab at the night sky. She commanded the stage, earning wave after wave of forwards, showcasing her undeniable power and connection with the people.\n\nIn a moment that underlined her fierce stage presence, Tina Dimples famously pushed away an emcee attempting to take her microphone mid-song, finishing her set with a flourish. \"Why them always a tek away my mic at the pinnacle of my song?\" she quipped, a nod to a similar incident in 2026. This resilience and unwavering command of her performance space is a testament to her authentic artistry, solidifying her status as an artist who owns her moment and demands respect in the dancehall arena, from Jamaica to her Philadelphia base.",
-      "source_name": "DancehallMag",
-      "source_url": "https://www.dancehallmag.com/2026/12/02/news/tina-dimples-demolishes-pink-panther-birthday-bash.html",
-      "publish_at": "2026-12-02T18:00:44.419572-05:00",
-      "date_key": "2026-12-02",
-      "image": "assets/news/20261202_180044_tina-dimples-demolishes-pink-panther-birth.jpg",
-      "youtube_id": "Nl9_-j0y4T8",
-      "facebook_post_id": "1257426107463774_122124223833494932"
-    },
-    {
-      "id": "news-20261202_130048-blvk-h3ro-lends-voice-to-rastaman-50-waile",
-      "type": "news",
-      "title": "Blvk H3ro Lends Voice to RastaMan 50 Wailers Tribute",
-      "body": "Big news resonating through the reggae world! The dynamic Blvk H3ro, a true voice of the new generation, has officially lent his powerful vocals to the RastaMan 50 Wailers Tribute! This isn't just another cover; H3ro revealed on Instagram that he had to truly *sit* with the timeless lyrics of The Wailers, finding their message shockingly relevant to our current 2026 reality. It's a testament to the enduring power and prophecy embedded in those foundational riddims.\n\nFor Blvk H3ro, delivering these words wasn't just a performance; it was a profound experience that deepened his connection to the message. He's not claiming to be an heir, but rather a crucial conduit, expressing gratitude for the opportunity to \"share these songs with another generation.\" This move perfectly encapsulates the spirit of reggae – a continuous flow of consciousness, where the wisdom of the elders is carried forward by vibrant new voices. We're eagerly anticipating how H3ro's unique artistry will breathe new life into these legendary anthems for today's massive!",
-      "source_name": "DancehallMag",
-      "source_url": "https://www.dancehallmag.com/2026/12/02/news/blvk-h3ro-lends-voice-to-rastaman-50-wailers-tribute.html",
-      "publish_at": "2026-12-02T13:00:48.165238-05:00",
-      "date_key": "2026-12-02",
-      "image": "assets/news/20261202_130048_blvk-h3ro-lends-voice-to-rastaman-50-waile.jpg",
-      "youtube_id": "4GJ_nUUB0QY",
-      "facebook_post_id": "1257426107463774_122124183513494932"
-    },
-    {
-      "id": "news-20261202_080049-wyclef-jean-and-panic-find-canadian-chart",
-      "type": "news",
-      "title": "Wyclef Jean and Panic find Canadian chart traction with ‘Guns Guns Guns’",
-      "body": "🔥 MASSIVE MOVEMENT! Wyclef Jean, a true musical architect, links up with reggae artist Panic, and their collaborative single ‘Guns Guns Guns’ is making serious waves, hitting No. 9 on Canada's iTunes Reggae chart! This powerful track is an early taste of the highly anticipated ‘One Night in Kingston’ project, a seven-track journey born from a Jamaican studio session. The duo gave the world a first listen live on Jamaica’s Nationwide Radio on November 14th, setting the stage for an album rollout later this month and into December.\n\nWyclef Jean's legacy of crossing musical borders continues to enrich our culture, and this collaboration with Panic is a testament to reggae's global appeal. The Fugees star expressed deep gratitude for the reggae fans' response, shouting out the irie feedback on collaborations with legends like Luciano, and vibrant talents such as Lila Iké, Jada Kingdom, and Stonebwoy. While acknowledging the chart recognition, Wyclef reminds us that true impact transcends traditional rankings, proving that authentic vibrations always find their way to the people. Big up to this cultural fusion!",
-      "source_name": "DancehallMag",
-      "source_url": "https://www.dancehallmag.com/2026/12/01/news/wyclef-jean-and-panic-find-canadian-chart-traction-with-guns-guns-guns-2.html",
-      "publish_at": "2026-12-02T08:00:49.885820-05:00",
-      "date_key": "2026-12-02",
-      "image": "assets/news/20261202_080049_wyclef-jean-and-panic-find-canadian-chart.jpg",
-      "youtube_id": "-bHc6qKrfOU",
-      "facebook_post_id": "1257426107463774_122124132579494932"
     }
   ]
 }
