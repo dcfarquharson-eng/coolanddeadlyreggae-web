@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-09T08:05:06.807227-05:00",
+  "updated_at": "2026-12-09T13:05:06.937432-05:00",
   "videos": [
+    {
+      "id": "OC2oeSe6jWk",
+      "title": "Spice’s ‘Besties Perpetual’ Album Returns to No. 1 for a Second Time | #Shorts",
+      "published": "2026-12-09T18:01:01+00:00",
+      "url": "https://www.youtube.com/shorts/OC2oeSe6jWk",
+      "thumbnail": "https://i.ytimg.com/vi/OC2oeSe6jWk/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "AkRGZvlCytg",
       "title": "SNL Opens With Shaggy’s ‘It Wasn’t Me’ in Jensen Huang Sketch | #Shorts",
@@ -114,14 +122,6 @@
       "url": "https://www.youtube.com/watch?v=LOxfppEkGGI",
       "thumbnail": "https://i.ytimg.com/vi/LOxfppEkGGI/hqdefault.jpg",
       "is_short": false
-    },
-    {
-      "id": "ppq5OfcHptk",
-      "title": "Rajah Wild set to bring dancehall energy to Exuma’s Winter Vibes | #Shorts",
-      "published": "2026-12-07T23:01:00+00:00",
-      "url": "https://www.youtube.com/shorts/ppq5OfcHptk",
-      "thumbnail": "https://i.ytimg.com/vi/ppq5OfcHptk/hqdefault.jpg",
-      "is_short": true
     }
   ]
 }
