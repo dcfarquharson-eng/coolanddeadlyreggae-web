@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-10T13:05:04.442152-05:00",
+  "updated_at": "2026-12-10T18:05:05.897881-05:00",
   "videos": [
+    {
+      "id": "zn-vPGszHTg",
+      "title": "The Showtime Riddim: Dave Kelly’s 1997 Masterpiece and Every Major Song on It | #Shorts",
+      "published": "2026-12-10T23:01:06+00:00",
+      "url": "https://www.youtube.com/shorts/zn-vPGszHTg",
+      "thumbnail": "https://i.ytimg.com/vi/zn-vPGszHTg/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "sHeNC0at1cM",
+      "title": "🎶 The Revolutionaries 🎶 | #Shorts",
+      "published": "2026-12-10T19:00:48+00:00",
+      "url": "https://www.youtube.com/shorts/sHeNC0at1cM",
+      "thumbnail": "https://i.ytimg.com/vi/sHeNC0at1cM/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "wTVVz7wujuU",
       "title": "Vybz Kartel Vows Kenya Return Show Will Be Special, Dismisses ‘Lies’ About His Comeba | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-12-08T18:01:34+00:00",
       "url": "https://www.youtube.com/shorts/dx9tNP9CzpQ",
       "thumbnail": "https://i.ytimg.com/vi/dx9tNP9CzpQ/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "1IDaTQ2V5YQ",
-      "title": "Spice Says Ria Rania’s ‘Diva’ Is No. 1 on US and UK Charts | #Shorts",
-      "published": "2026-12-08T13:01:05+00:00",
-      "url": "https://www.youtube.com/shorts/1IDaTQ2V5YQ",
-      "thumbnail": "https://i.ytimg.com/vi/1IDaTQ2V5YQ/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "3AikudlLnSo",
-      "title": "🎶 Bunny Wailer 🎶 | #Shorts",
-      "published": "2026-12-08T00:25:44+00:00",
-      "url": "https://www.youtube.com/shorts/3AikudlLnSo",
-      "thumbnail": "https://i.ytimg.com/vi/3AikudlLnSo/hqdefault.jpg",
       "is_short": true
     }
   ]
