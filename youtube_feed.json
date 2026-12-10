@@ -1,8 +1,32 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-09T18:05:04.860432-05:00",
+  "updated_at": "2026-12-10T08:05:07.099268-05:00",
   "videos": [
+    {
+      "id": "EffcF5JubTA",
+      "title": "NOTHING TO FEAR | #Shorts",
+      "published": "2026-12-10T13:01:04+00:00",
+      "url": "https://www.youtube.com/shorts/EffcF5JubTA",
+      "thumbnail": "https://i.ytimg.com/vi/EffcF5JubTA/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "oJSpaOVmWyI",
+      "title": "Part 4: Channel One & The Sly and Robbie Revolution: The Maxfield Avenue Sound (1975) #Shorts",
+      "published": "2026-12-10T00:10:28+00:00",
+      "url": "https://www.youtube.com/shorts/oJSpaOVmWyI",
+      "thumbnail": "https://i.ytimg.com/vi/oJSpaOVmWyI/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "66V5nocMVw0",
+      "title": "🎶 Word: Forward 🎶 | #Shorts",
+      "published": "2026-12-09T23:30:46+00:00",
+      "url": "https://www.youtube.com/shorts/66V5nocMVw0",
+      "thumbnail": "https://i.ytimg.com/vi/66V5nocMVw0/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "99_5rNKxcJA",
       "title": "Masicka’s ‘Slip & Slide’ #89 on Billboard’s 100 Best Songs of 2026 list | #Shorts",
@@ -97,30 +121,6 @@
       "published": "2026-12-08T00:10:39+00:00",
       "url": "https://www.youtube.com/shorts/l6-GyzNa6Dw",
       "thumbnail": "https://i.ytimg.com/vi/l6-GyzNa6Dw/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "LVqFUTyGpD8",
-      "title": "🎶 Sunday Vibes 🎶 | #Shorts",
-      "published": "2026-12-07T23:45:49+00:00",
-      "url": "https://www.youtube.com/shorts/LVqFUTyGpD8",
-      "thumbnail": "https://i.ytimg.com/vi/LVqFUTyGpD8/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "KvTxNIVqY0c",
-      "title": "🎶 Cassette Culture 🎶 | #Shorts",
-      "published": "2026-12-07T23:30:47+00:00",
-      "url": "https://www.youtube.com/shorts/KvTxNIVqY0c",
-      "thumbnail": "https://i.ytimg.com/vi/KvTxNIVqY0c/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "LTPEVNodSeQ",
-      "title": "🎶 Roots Tradition 🎶 | #Shorts",
-      "published": "2026-12-07T23:25:36+00:00",
-      "url": "https://www.youtube.com/shorts/LTPEVNodSeQ",
-      "thumbnail": "https://i.ytimg.com/vi/LTPEVNodSeQ/hqdefault.jpg",
       "is_short": true
     }
   ]
