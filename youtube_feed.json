@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-10T08:05:07.099268-05:00",
+  "updated_at": "2026-12-10T13:05:04.442152-05:00",
   "videos": [
+    {
+      "id": "wTVVz7wujuU",
+      "title": "Vybz Kartel Vows Kenya Return Show Will Be Special, Dismisses ‘Lies’ About His Comeba | #Shorts",
+      "published": "2026-12-10T18:01:09+00:00",
+      "url": "https://www.youtube.com/shorts/wTVVz7wujuU",
+      "thumbnail": "https://i.ytimg.com/vi/wTVVz7wujuU/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "EffcF5JubTA",
       "title": "NOTHING TO FEAR | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-08T00:25:44+00:00",
       "url": "https://www.youtube.com/shorts/3AikudlLnSo",
       "thumbnail": "https://i.ytimg.com/vi/3AikudlLnSo/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "l6-GyzNa6Dw",
-      "title": "Part 2: Channel One & The Sly and Robbie Revolution: The Maxfield Avenue Sound (1975) #Shorts",
-      "published": "2026-12-08T00:10:39+00:00",
-      "url": "https://www.youtube.com/shorts/l6-GyzNa6Dw",
-      "thumbnail": "https://i.ytimg.com/vi/l6-GyzNa6Dw/hqdefault.jpg",
       "is_short": true
     }
   ]
