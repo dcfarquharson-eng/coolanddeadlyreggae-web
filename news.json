@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-11T08:05:04.333961-05:00",
+  "updated_at": "2026-12-11T13:05:03.014203-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261211_130052-wyclef-jean-generates-early-grammy-buzz-wi",
+      "type": "news",
+      "title": "Wyclef Jean generates early Grammy buzz with ‘One Night in Kingston’",
+      "body": "The legendary Wyclef Jean is already generating serious Grammy buzz with his latest masterpiece, 'One Night in Kingston — Quantum Leap, Vol. 3', out today, December 11th! This nine-track journey, co-credited with producer 1Panic, was born from a live Kingston session, featuring a guest list spanning Jamaica and Ghana. With over 12,000 pre-saves across Spotify and Apple Music, the anticipation for this project is through the roof!\n\nThis isn't just another album; it's Wyclef placing authentic reggae and dancehall firmly at the heart of his ambitious seven-album Quantum Leap undertaking. A global icon like Wyclef embracing the sound with such dedication, recorded live in Kingston, amplifies our culture on the world stage and signals a powerful moment for the genre. Keep your eyes on this one, as the early Grammy whispers are getting louder!",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/11/news/wyclef-jean-generates-early-grammy-buzz-with-one-night-in-kingston.html",
+      "publish_at": "2026-12-11T13:00:52.936508-05:00",
+      "date_key": "2026-12-11",
+      "image": "assets/news/20261211_130052_wyclef-jean-generates-early-grammy-buzz-wi.jpg",
+      "youtube_id": "mSDnhSEaI3w",
+      "facebook_post_id": "1257426107463774_122126104353494932"
+    },
     {
       "id": "news-20261211_080048-5-questions-with-runkus",
       "type": "news",

@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-11T08:05:05.696428-05:00",
+  "updated_at": "2026-12-11T13:05:04.761626-05:00",
   "videos": [
+    {
+      "id": "mSDnhSEaI3w",
+      "title": "Wyclef Jean generates early Grammy buzz with ‘One Night in Kingston’ | #Shorts",
+      "published": "2026-12-11T18:01:11+00:00",
+      "url": "https://www.youtube.com/shorts/mSDnhSEaI3w",
+      "thumbnail": "https://i.ytimg.com/vi/mSDnhSEaI3w/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "Q40ZvQY33uU",
       "title": "5 Questions With Runkus | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-09T00:10:33+00:00",
       "url": "https://www.youtube.com/shorts/o7w3mTFQ-G8",
       "thumbnail": "https://i.ytimg.com/vi/o7w3mTFQ-G8/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "5Hrc3PB2JK0",
-      "title": "🎶 The Pre-Amp 🎶 | #Shorts",
-      "published": "2026-12-08T23:30:45+00:00",
-      "url": "https://www.youtube.com/shorts/5Hrc3PB2JK0",
-      "thumbnail": "https://i.ytimg.com/vi/5Hrc3PB2JK0/hqdefault.jpg",
       "is_short": true
     }
   ]
