@@ -1,8 +1,32 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-10T18:05:05.897881-05:00",
+  "updated_at": "2026-12-11T08:05:05.696428-05:00",
   "videos": [
+    {
+      "id": "Q40ZvQY33uU",
+      "title": "5 Questions With Runkus | #Shorts",
+      "published": "2026-12-11T13:01:05+00:00",
+      "url": "https://www.youtube.com/shorts/Q40ZvQY33uU",
+      "thumbnail": "https://i.ytimg.com/vi/Q40ZvQY33uU/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "hwJmvwteczE",
+      "title": "Part 5: Channel One & The Sly and Robbie Revolution: The Maxfield Avenue Sound (1975) #Shorts",
+      "published": "2026-12-11T00:10:40+00:00",
+      "url": "https://www.youtube.com/shorts/hwJmvwteczE",
+      "thumbnail": "https://i.ytimg.com/vi/hwJmvwteczE/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "ee_NTo50sIw",
+      "title": "🎶 Rockers Riddim 🎶 | #Shorts",
+      "published": "2026-12-10T23:30:48+00:00",
+      "url": "https://www.youtube.com/shorts/ee_NTo50sIw",
+      "thumbnail": "https://i.ytimg.com/vi/ee_NTo50sIw/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "zn-vPGszHTg",
       "title": "The Showtime Riddim: Dave Kelly’s 1997 Masterpiece and Every Major Song on It | #Shorts",
@@ -97,30 +121,6 @@
       "published": "2026-12-08T23:30:45+00:00",
       "url": "https://www.youtube.com/shorts/5Hrc3PB2JK0",
       "thumbnail": "https://i.ytimg.com/vi/5Hrc3PB2JK0/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "hyO1Br-DAEg",
-      "title": "Damian and Stephen Marley’s ‘Medication’ nets gold in France | #Shorts",
-      "published": "2026-12-08T23:00:55+00:00",
-      "url": "https://www.youtube.com/shorts/hyO1Br-DAEg",
-      "thumbnail": "https://i.ytimg.com/vi/hyO1Br-DAEg/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "sis6EldVbu0",
-      "title": "🎶 Trojan Records 🎶 | #Shorts",
-      "published": "2026-12-08T19:00:45+00:00",
-      "url": "https://www.youtube.com/shorts/sis6EldVbu0",
-      "thumbnail": "https://i.ytimg.com/vi/sis6EldVbu0/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "dx9tNP9CzpQ",
-      "title": "Ghana President John Mahama Tours Bob Marley Museum in Jamaica | #Shorts",
-      "published": "2026-12-08T18:01:34+00:00",
-      "url": "https://www.youtube.com/shorts/dx9tNP9CzpQ",
-      "thumbnail": "https://i.ytimg.com/vi/dx9tNP9CzpQ/hqdefault.jpg",
       "is_short": true
     }
   ]
