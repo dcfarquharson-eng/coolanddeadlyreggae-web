@@ -1,6 +1,6 @@
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-app.js";
 import { getFirestore, collection, addDoc, onSnapshot, query, orderBy, limit, serverTimestamp, deleteDoc, doc } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore.js";
-import { getAuth, signInAnonymously } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-auth.js";
+import { getAuth, signInAnonymously, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-auth.js";
 
 const firebaseConfig = {
     apiKey: 'AIzaSyDRWqzJSuElywTj-6Zf2ED1NuCUZNtI2bQ',
@@ -20,58 +20,69 @@ const chatSendBtn = document.getElementById('chat-send-btn');
 
 let currentUserUid = "";
 let currentNickname = localStorage.getItem('chat_nickname') || null;
-let isDJ = localStorage.getItem('chat_is_dj') === 'true';
+let isDJ = false; // Server-verified via Firebase Auth custom claim `dj: true` only
+let lastSendAt = 0;
+const MAX_MESSAGE_LEN = 500;
+const SEND_COOLDOWN_MS = 2000;
+let messagesListening = false;
 
-// Sign in anonymously
-signInAnonymously(auth).then((userCredential) => {
-    currentUserUid = userCredential.user.uid;
-    listenForMessages();
-}).catch((error) => {
-    console.error("Firebase auth error:", error);
-    chatMessages.innerHTML = `<div class="message"><span class="user" style="color: red;">Error:</span> Could not connect to chat.</div>`;
+localStorage.removeItem('chat_is_dj');
+
+onAuthStateChanged(auth, async (user) => {
+    if (!user) {
+        try {
+            await signInAnonymously(auth);
+        } catch (error) {
+            console.error("Firebase auth error:", error);
+            chatMessages.textContent = "Error: Could not connect to chat.";
+        }
+        return;
+    }
+    currentUserUid = user.uid;
+    try {
+        const tokenResult = await user.getIdTokenResult();
+        isDJ = Boolean(tokenResult && tokenResult.claims && tokenResult.claims.dj === true);
+    } catch (e) {
+        isDJ = false;
+    }
+    if (!messagesListening) {
+        messagesListening = true;
+        listenForMessages();
+    }
 });
 
 function promptForNickname() {
     let name = prompt("Enter your nickname to join the chat:");
     if (!name || name.trim() === "") return false;
     
-    name = name.trim();
-    
-    // DJ Secret Passcode Check
-    if (name === 'DJ_Digital_123') {
-        name = 'DJ Digital';
-        isDJ = true;
-    } else if (name === 'Father_Copper_123') {
-        name = 'Father Copper';
-        isDJ = true;
-    } else if (name === 'DJ_Ilaw_123') {
-        name = 'DJ Ilaw';
-        isDJ = true;
-    } else {
-        isDJ = false;
-    }
-    
+    name = name.trim().slice(0, 40);
     currentNickname = name;
     localStorage.setItem('chat_nickname', currentNickname);
-    localStorage.setItem('chat_is_dj', isDJ);
     return true;
 }
 
 function sendMessage() {
     const text = chatInput.value.trim();
     if (!text) return;
+    if (text.length > MAX_MESSAGE_LEN) {
+        alert(`Messages must be ${MAX_MESSAGE_LEN} characters or fewer.`);
+        return;
+    }
+    const now = Date.now();
+    if (now - lastSendAt < SEND_COOLDOWN_MS) return;
 
     if (!currentNickname) {
         if (!promptForNickname()) return;
     }
 
+    lastSendAt = now;
     chatInput.value = "";
 
     addDoc(collection(db, "chat_messages"), {
         text: text,
         sender_name: currentNickname,
         sender_uid: currentUserUid,
-        is_dj: isDJ,
+        is_dj: isDJ === true,
         timestamp: serverTimestamp()
     }).catch(err => {
         console.error("Error sending message:", err);
