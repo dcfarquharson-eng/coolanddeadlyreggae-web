@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-11T13:05:03.014203-05:00",
+  "updated_at": "2026-12-11T18:05:04.838148-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261211_180052-jamaican-models-walk-dior-s-historic-dubli",
+      "type": "news",
+      "title": "Jamaican models walk Dior’s historic Dublin show",
+      "body": "Massive respect due as Jamaican talent takes center stage on the global fashion scene! The iconic house of Dior recently held its historic show in Dublin, and guess who was gracing the runway? Our very own Jamaican models, bringing that undeniable island flair and confidence to an international platform. This is a powerful moment for representation, showcasing the beauty and unique style that emanates from our shores.\n\nThis moment isn't just about fashion; it's a powerful statement on the global reach and influence of Jamaican culture. From the rhythms of reggae and dancehall that move the world, to the unique style and undeniable presence of our people, seeing Jamaican models shine at such a prestigious event amplifies our cultural footprint. It's a testament to the fact that Jamaica's vibe is truly universal, inspiring creativity and turning heads worldwide, further solidifying the foundation upon which our music thrives.",
+      "source_name": "Jamaica Observer",
+      "source_url": "https://www.jamaicaobserver.com/2026/12/11/jamaican-models-walk-diors-historic-dublin-show/",
+      "publish_at": "2026-12-11T18:00:52.375743-05:00",
+      "date_key": "2026-12-11",
+      "image": "assets/news/20261211_180052_jamaican-models-walk-dior-s-historic-dubli.jpg",
+      "youtube_id": "QRkFPtRR_ps",
+      "facebook_post_id": "1257426107463774_122126143257494932"
+    },
     {
       "id": "news-20261211_130052-wyclef-jean-generates-early-grammy-buzz-wi",
       "type": "news",
