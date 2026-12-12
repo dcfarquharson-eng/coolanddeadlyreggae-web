@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-12T13:05:04.709473-05:00",
+  "updated_at": "2026-12-12T18:05:04.847101-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261212_180045-mission-accomplished-one-night-in-kingston",
+      "type": "news",
+      "title": "Mission Accomplished: ‘One Night in Kingston’ now at #2 on US itunes Reggae albums chart",
+      "body": "Massive respect due as Wyclef Jean and Jamaica's own Tom \"1Panic\" Jones are making serious waves with their latest collaboration, *One Night in Kingston – Quantum Leap, Vol. 3*! This powerful nine-track collection, dropping through SodoMoodLab, shot straight to the #1 spot on the US iTunes Reggae Albums chart upon release, now holding strong at #2. It's a testament to the undeniable synergy between these two musical forces, bringing authentic reggae and dancehall to the forefront of Wyclef's ambitious *Quantum Leap* series.\n\nThis isn't just a win for Wyclef and 1Panic; it's a monumental moment for the culture! With over 12,000 pre-saves and immediate chart domination, *One Night in Kingston* proves that the demand for authentic reggae and dancehall is stronger than ever. This kind of mainstream attention, driven by genuine talent and a deep appreciation for the roots, pushes our sound forward globally. Keep the good vibes flowing and the music playing loud!",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/12/news/mission-accomplished-one-night-in-kingston-now-at-2-on-us-itunes-reggae-albums-chart.html",
+      "publish_at": "2026-12-12T18:00:45.096896-05:00",
+      "date_key": "2026-12-12",
+      "image": "assets/news/20261212_180045_mission-accomplished-one-night-in-kingston.jpg",
+      "youtube_id": "ExBu8cUGuQQ",
+      "facebook_post_id": "1257426107463774_122126354199494932"
+    },
     {
       "id": "news-20261212_130058-capleton-s-heights-of-fire-album-out-now",
       "type": "news",

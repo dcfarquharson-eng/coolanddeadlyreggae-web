@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-12T13:05:06.708772-05:00",
+  "updated_at": "2026-12-12T18:05:06.222118-05:00",
   "videos": [
+    {
+      "id": "ExBu8cUGuQQ",
+      "title": "Mission Accomplished: ‘One Night in Kingston’ now at #2 on US itunes Reggae albums ch | #Shorts",
+      "published": "2026-12-12T23:01:11+00:00",
+      "url": "https://www.youtube.com/shorts/ExBu8cUGuQQ",
+      "thumbnail": "https://i.ytimg.com/vi/ExBu8cUGuQQ/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "j86bhG5q7uY",
+      "title": "🎶 Culture & Harmony 🎶 | #Shorts",
+      "published": "2026-12-12T19:00:49+00:00",
+      "url": "https://www.youtube.com/shorts/j86bhG5q7uY",
+      "thumbnail": "https://i.ytimg.com/vi/j86bhG5q7uY/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "etxelPPHz68",
       "title": "Capleton’s ‘Heights Of Fire’ Album Out Now | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-12-10T18:01:09+00:00",
       "url": "https://www.youtube.com/shorts/wTVVz7wujuU",
       "thumbnail": "https://i.ytimg.com/vi/wTVVz7wujuU/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "EffcF5JubTA",
-      "title": "NOTHING TO FEAR | #Shorts",
-      "published": "2026-12-10T13:01:04+00:00",
-      "url": "https://www.youtube.com/shorts/EffcF5JubTA",
-      "thumbnail": "https://i.ytimg.com/vi/EffcF5JubTA/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "oJSpaOVmWyI",
-      "title": "Part 4: Channel One & The Sly and Robbie Revolution: The Maxfield Avenue Sound (1975) #Shorts",
-      "published": "2026-12-10T00:10:28+00:00",
-      "url": "https://www.youtube.com/shorts/oJSpaOVmWyI",
-      "thumbnail": "https://i.ytimg.com/vi/oJSpaOVmWyI/hqdefault.jpg",
       "is_short": true
     }
   ]
