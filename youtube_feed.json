@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-12T08:05:07.169926-05:00",
+  "updated_at": "2026-12-12T13:05:06.708772-05:00",
   "videos": [
+    {
+      "id": "etxelPPHz68",
+      "title": "Capleton’s ‘Heights Of Fire’ Album Out Now | #Shorts",
+      "published": "2026-12-12T18:01:12+00:00",
+      "url": "https://www.youtube.com/shorts/etxelPPHz68",
+      "thumbnail": "https://i.ytimg.com/vi/etxelPPHz68/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "uZyxqpFFw28",
       "title": "Reggae Girlz fancy chances of deep run at 2027 World Cup | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-10T00:10:28+00:00",
       "url": "https://www.youtube.com/shorts/oJSpaOVmWyI",
       "thumbnail": "https://i.ytimg.com/vi/oJSpaOVmWyI/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "66V5nocMVw0",
-      "title": "🎶 Word: Forward 🎶 | #Shorts",
-      "published": "2026-12-09T23:30:46+00:00",
-      "url": "https://www.youtube.com/shorts/66V5nocMVw0",
-      "thumbnail": "https://i.ytimg.com/vi/66V5nocMVw0/hqdefault.jpg",
       "is_short": true
     }
   ]

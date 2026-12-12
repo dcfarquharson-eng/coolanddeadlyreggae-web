@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-12T08:05:05.986542-05:00",
+  "updated_at": "2026-12-12T13:05:04.709473-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261212_130058-capleton-s-heights-of-fire-album-out-now",
+      "type": "news",
+      "title": "Capleton’s ‘Heights Of Fire’ Album Out Now",
+      "body": "The Fireman has unleashed! 🔥 Capleton's highly anticipated album, 'Heights Of Fire,' is officially out now on all digital platforms. True to his iconic style, Capleton is spotlighting the Derrick Sound-produced track 'Behave Yourself,' a powerful calling card that perfectly encapsulates his unique blend of hard-edged dancehall energy and profound Rastafarian moral instruction. As he declared on Instagram, 'Be wise, firm & strong' – a sermon, not just a sales pitch, from the one and only King Shango!\n\nThis album title itself, 'Heights Of Fire,' is as on-brand as it gets, a testament to the organizing idea that has fueled Capleton's legendary career. From his iconic 'More fire!' rallying cry to a blazing discography including 'More Fire,' 'Still Blazin',' 'Reign of Fire,' and 'I-Ternal Fire,' the Fyah Man continues to elevate the culture. This release is a crucial moment, reinforcing his status as a cornerstone of Reggae and Dancehall, delivering timeless messages with undeniable riddim.",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/12/news/capletons-heights-of-fire-album-out-now.html",
+      "publish_at": "2026-12-12T13:00:58.112183-05:00",
+      "date_key": "2026-12-12",
+      "image": "assets/news/20261212_130058_capleton-s-heights-of-fire-album-out-now.jpg",
+      "youtube_id": "etxelPPHz68",
+      "facebook_post_id": "1257426107463774_122126315793494932"
+    },
     {
       "id": "news-20261212_080048-reggae-girlz-fancy-chances-of-deep-run-at",
       "type": "news",
