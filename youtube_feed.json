@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-13T08:05:11.010318-05:00",
+  "updated_at": "2026-12-13T13:05:07.521608-05:00",
   "videos": [
+    {
+      "id": "XIjWLIrRCvk",
+      "title": "Vybz Kartel Says He ‘Threw the Crown in the Trash’ While Marking 10 Years of Fever Al | #Shorts",
+      "published": "2026-12-13T18:01:23+00:00",
+      "url": "https://www.youtube.com/shorts/XIjWLIrRCvk",
+      "thumbnail": "https://i.ytimg.com/vi/XIjWLIrRCvk/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "yOahogvAxOs",
+      "title": "Dynamic Sounds & Federal Records: Jamaica's Engineering Temples | Cool & Deadly Reggae",
+      "published": "2026-12-13T15:32:43+00:00",
+      "url": "https://www.youtube.com/watch?v=yOahogvAxOs",
+      "thumbnail": "https://i.ytimg.com/vi/yOahogvAxOs/hqdefault.jpg",
+      "is_short": false
+    },
     {
       "id": "kk5cNeKbkDU",
       "title": "Four-day festival aims to reignite Negril’s entertainment scene | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-12-11T13:01:05+00:00",
       "url": "https://www.youtube.com/shorts/Q40ZvQY33uU",
       "thumbnail": "https://i.ytimg.com/vi/Q40ZvQY33uU/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "hwJmvwteczE",
-      "title": "Part 5: Channel One & The Sly and Robbie Revolution: The Maxfield Avenue Sound (1975) #Shorts",
-      "published": "2026-12-11T00:10:40+00:00",
-      "url": "https://www.youtube.com/shorts/hwJmvwteczE",
-      "thumbnail": "https://i.ytimg.com/vi/hwJmvwteczE/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "ee_NTo50sIw",
-      "title": "🎶 Rockers Riddim 🎶 | #Shorts",
-      "published": "2026-12-10T23:30:48+00:00",
-      "url": "https://www.youtube.com/shorts/ee_NTo50sIw",
-      "thumbnail": "https://i.ytimg.com/vi/ee_NTo50sIw/hqdefault.jpg",
       "is_short": true
     }
   ]
