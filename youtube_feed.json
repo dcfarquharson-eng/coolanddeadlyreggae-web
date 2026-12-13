@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-13T13:05:07.521608-05:00",
+  "updated_at": "2026-12-13T18:05:05.756834-05:00",
   "videos": [
+    {
+      "id": "CQbcbA5pGuE",
+      "title": "Hope Vocals to pay tribute to Garnet Silk in Mandeville | #Shorts",
+      "published": "2026-12-13T23:01:03+00:00",
+      "url": "https://www.youtube.com/shorts/CQbcbA5pGuE",
+      "thumbnail": "https://i.ytimg.com/vi/CQbcbA5pGuE/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "-5ifs7oRY9Q",
+      "title": "🎶 Sunday Meditation 🎶 | #Shorts",
+      "published": "2026-12-13T19:00:47+00:00",
+      "url": "https://www.youtube.com/shorts/-5ifs7oRY9Q",
+      "thumbnail": "https://i.ytimg.com/vi/-5ifs7oRY9Q/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "XIjWLIrRCvk",
       "title": "Vybz Kartel Says He ‘Threw the Crown in the Trash’ While Marking 10 Years of Fever Al | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-12-11T19:00:47+00:00",
       "url": "https://www.youtube.com/shorts/7CpzOfgcxKM",
       "thumbnail": "https://i.ytimg.com/vi/7CpzOfgcxKM/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "mSDnhSEaI3w",
-      "title": "Wyclef Jean generates early Grammy buzz with ‘One Night in Kingston’ | #Shorts",
-      "published": "2026-12-11T18:01:11+00:00",
-      "url": "https://www.youtube.com/shorts/mSDnhSEaI3w",
-      "thumbnail": "https://i.ytimg.com/vi/mSDnhSEaI3w/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "Q40ZvQY33uU",
-      "title": "5 Questions With Runkus | #Shorts",
-      "published": "2026-12-11T13:01:05+00:00",
-      "url": "https://www.youtube.com/shorts/Q40ZvQY33uU",
-      "thumbnail": "https://i.ytimg.com/vi/Q40ZvQY33uU/hqdefault.jpg",
       "is_short": true
     }
   ]

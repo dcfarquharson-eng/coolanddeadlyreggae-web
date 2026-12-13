@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-13T13:05:05.664139-05:00",
+  "updated_at": "2026-12-13T18:05:04.258848-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261213_180048-hope-vocals-to-pay-tribute-to-garnet-silk",
+      "type": "news",
+      "title": "Hope Vocals to pay tribute to Garnet Silk in Mandeville",
+      "body": "Massive respect to rising reggae star Hope Vocals as she prepares to deliver a powerful tribute to the legendary Garnet Silk! She's set to grace the stage at the Rad Dixon & Friends concert this Saturday, December 19, right in Silk's home parish of Manchester at the Mandeville Primary School. This is more than just a performance; it's a heartfelt nod to one of reggae's true icons, right where his roots run deep.\n\nHope Vocals, who counts Garnet Silk among her greatest musical influences, is ready to honor his enduring legacy. Her rendition of Silk's classic \"Kingly Character\" already made waves on social media in 2025, and now she brings that reverence live to the people. Sharing the stage with foundation acts like Everton Blender, Turbulence, and Josie Wales, this marks a significant milestone for Hope Vocals – her first major concert appearance. It's a beautiful moment for reggae, showing how new talent keeps the fire of our legends burning bright!",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/13/news/hope-vocals-to-pay-tribute-to-garnet-silk-in-mandeville.html",
+      "publish_at": "2026-12-13T18:00:48.415628-05:00",
+      "date_key": "2026-12-13",
+      "image": "assets/news/20261213_180048_hope-vocals-to-pay-tribute-to-garnet-silk.jpg",
+      "youtube_id": "CQbcbA5pGuE",
+      "facebook_post_id": "1257426107463774_122126573895494932"
+    },
     {
       "id": "news-20261213_130058-vybz-kartel-says-he-threw-the-crown-in-the",
       "type": "news",
