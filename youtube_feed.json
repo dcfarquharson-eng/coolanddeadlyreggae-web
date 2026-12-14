@@ -1,8 +1,32 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-13T18:05:05.756834-05:00",
+  "updated_at": "2026-12-14T08:05:25.192121-05:00",
   "videos": [
+    {
+      "id": "pobKiH-DxN8",
+      "title": "Maxine Stowe Is Giving Rastafari’s Next Chapter a Soundtrack | #Shorts",
+      "published": "2026-12-14T13:01:05+00:00",
+      "url": "https://www.youtube.com/shorts/pobKiH-DxN8",
+      "thumbnail": "https://i.ytimg.com/vi/pobKiH-DxN8/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "PhDP8xEjUiQ",
+      "title": "Part 1: Dynamic Sounds & Federal Records: Jamaica's Engineering Temples #Shorts",
+      "published": "2026-12-14T00:10:38+00:00",
+      "url": "https://www.youtube.com/shorts/PhDP8xEjUiQ",
+      "thumbnail": "https://i.ytimg.com/vi/PhDP8xEjUiQ/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "6J6XHIi8wYE",
+      "title": "🎶 Stream Free 24/7 🎶 | #Shorts",
+      "published": "2026-12-13T23:30:55+00:00",
+      "url": "https://www.youtube.com/shorts/6J6XHIi8wYE",
+      "thumbnail": "https://i.ytimg.com/vi/6J6XHIi8wYE/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "CQbcbA5pGuE",
       "title": "Hope Vocals to pay tribute to Garnet Silk in Mandeville | #Shorts",
@@ -97,30 +121,6 @@
       "published": "2026-12-12T00:10:28+00:00",
       "url": "https://www.youtube.com/shorts/MxQOxtqKetQ",
       "thumbnail": "https://i.ytimg.com/vi/MxQOxtqKetQ/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "1d2f_kIOi68",
-      "title": "🎶 Dancehall Style 🎶 | #Shorts",
-      "published": "2026-12-11T23:30:53+00:00",
-      "url": "https://www.youtube.com/shorts/1d2f_kIOi68",
-      "thumbnail": "https://i.ytimg.com/vi/1d2f_kIOi68/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "QRkFPtRR_ps",
-      "title": "Jamaican models walk Dior’s historic Dublin show | #Shorts",
-      "published": "2026-12-11T23:01:06+00:00",
-      "url": "https://www.youtube.com/shorts/QRkFPtRR_ps",
-      "thumbnail": "https://i.ytimg.com/vi/QRkFPtRR_ps/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "7CpzOfgcxKM",
-      "title": "🎶 Max Romeo 🎶 | #Shorts",
-      "published": "2026-12-11T19:00:47+00:00",
-      "url": "https://www.youtube.com/shorts/7CpzOfgcxKM",
-      "thumbnail": "https://i.ytimg.com/vi/7CpzOfgcxKM/hqdefault.jpg",
       "is_short": true
     }
   ]
