@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-14T13:05:04.747866-05:00",
+  "updated_at": "2026-12-14T18:05:11.987108-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261214_180045-lauryn-hill-supports-sons-yg-zion-marley-a",
+      "type": "news",
+      "title": "Lauryn Hill supports sons YG, Zion Marley at Jamaica Basel Miami",
+      "body": "🎤🔥 LAURYN HILL BACKS HER SONS AT JAMAICA BASEL MIAMI!\nMassive respect and big up to the legendary Lauryn Hill, who made a powerful statement by showing up to support her talented sons, YG and Zion Marley, at the vibrant Jamaica Basel Miami event! This isn't just a family affair; it's a testament to the enduring legacy of musical greatness being passed down through generations, keeping the Marley flame burning bright.\n\nLauryn Hill’s own iconic status in music, blending reggae, hip-hop, and soul, makes her presence a significant endorsement for her sons as they carve their own paths. It signifies the continued evolution of our culture, with new voices emerging from esteemed lineages, ready to contribute to the rich tapestry of reggae and dancehall. This family support is crucial for the future of the sound!",
+      "source_name": "Jamaica Gleaner",
+      "source_url": "http://jamaica-gleaner.com/index%2Ephp/article/entertainment/20261214/lauryn-hill-supports-sons-yg-zion-marley-jamaica-basel-miami",
+      "publish_at": "2026-12-14T18:00:45.020255-05:00",
+      "date_key": "2026-12-14",
+      "image": "assets/news/20261214_180045_lauryn-hill-supports-sons-yg-zion-marley-a.jpg",
+      "youtube_id": "UnZQ6sKaG7w",
+      "facebook_post_id": "1257426107463774_122126821671494932"
+    },
     {
       "id": "news-20261214_130048-drake-surprises-fans-at-popcaan-s-a-poppy",
       "type": "news",
