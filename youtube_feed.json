@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-14T08:05:25.192121-05:00",
+  "updated_at": "2026-12-14T13:05:06.773018-05:00",
   "videos": [
+    {
+      "id": "Ltn7C-a3B5g",
+      "title": "Drake Surprises Fans at Popcaan’s ‘A Poppy Christmas’ Concert in Nassau | #Shorts",
+      "published": "2026-12-14T18:01:15+00:00",
+      "url": "https://www.youtube.com/shorts/Ltn7C-a3B5g",
+      "thumbnail": "https://i.ytimg.com/vi/Ltn7C-a3B5g/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "pobKiH-DxN8",
       "title": "Maxine Stowe Is Giving Rastafari’s Next Chapter a Soundtrack | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-12T13:01:07+00:00",
       "url": "https://www.youtube.com/shorts/uZyxqpFFw28",
       "thumbnail": "https://i.ytimg.com/vi/uZyxqpFFw28/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "MxQOxtqKetQ",
-      "title": "Part 6: Channel One & The Sly and Robbie Revolution: The Maxfield Avenue Sound (1975) #Shorts",
-      "published": "2026-12-12T00:10:28+00:00",
-      "url": "https://www.youtube.com/shorts/MxQOxtqKetQ",
-      "thumbnail": "https://i.ytimg.com/vi/MxQOxtqKetQ/hqdefault.jpg",
       "is_short": true
     }
   ]
