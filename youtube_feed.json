@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-15T13:05:09.506980-05:00",
+  "updated_at": "2026-12-15T18:05:05.488003-05:00",
   "videos": [
+    {
+      "id": "OGtPkeOZ5m8",
+      "title": "Buju Banton Pulls Up to the RIAA Offices, and the Disc Emojis Are Doing a Lot of Talk | #Shorts",
+      "published": "2026-12-15T23:01:02+00:00",
+      "url": "https://www.youtube.com/shorts/OGtPkeOZ5m8",
+      "thumbnail": "https://i.ytimg.com/vi/OGtPkeOZ5m8/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "nUuh0d7AhSg",
+      "title": "🎶 Randys Record Mart 🎶 | #Shorts",
+      "published": "2026-12-15T19:00:42+00:00",
+      "url": "https://www.youtube.com/shorts/nUuh0d7AhSg",
+      "thumbnail": "https://i.ytimg.com/vi/nUuh0d7AhSg/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "RPlJm8phcfM",
       "title": "The Applause Riddim: History, Producer and Every Major Song on It | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-12-13T18:01:23+00:00",
       "url": "https://www.youtube.com/shorts/XIjWLIrRCvk",
       "thumbnail": "https://i.ytimg.com/vi/XIjWLIrRCvk/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "yOahogvAxOs",
-      "title": "Dynamic Sounds & Federal Records: Jamaica's Engineering Temples | Cool & Deadly Reggae",
-      "published": "2026-12-13T15:32:43+00:00",
-      "url": "https://www.youtube.com/watch?v=yOahogvAxOs",
-      "thumbnail": "https://i.ytimg.com/vi/yOahogvAxOs/hqdefault.jpg",
-      "is_short": false
-    },
-    {
-      "id": "kk5cNeKbkDU",
-      "title": "Four-day festival aims to reignite Negril’s entertainment scene | #Shorts",
-      "published": "2026-12-13T13:01:04+00:00",
-      "url": "https://www.youtube.com/shorts/kk5cNeKbkDU",
-      "thumbnail": "https://i.ytimg.com/vi/kk5cNeKbkDU/hqdefault.jpg",
       "is_short": true
     }
   ]
