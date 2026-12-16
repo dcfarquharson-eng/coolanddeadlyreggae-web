@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-16T08:05:04.183686-05:00",
+  "updated_at": "2026-12-16T13:06:51.512660-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261216_130046-queen-ifrica-says-she-reported-rape-allega",
+      "type": "news",
+      "title": "Queen Ifrica says she reported rape allegations against Derrick Morgan to police",
+      "body": "Cool & Deadly Reggae is following a significant development as conscious reggae powerhouse Queen Ifrica, known for her unwavering voice and impactful anthems like \"Lioness On The Rise\" and \"Daddy,\" has formally reported rape allegations against her father, ska legend Derrick Morgan, to the police. This pivotal move comes as part of her defense against a defamation claim filed by Morgan. Ifrica, a crucial voice for truth and justice in our culture, states she made the report after legal advice following the civil action. While no police acknowledgment or criminal charges have been laid yet, this is a profound moment for the reggae community, highlighting the complexities and deeply personal narratives that sometimes intertwine with our musical foundations.\n\nQueen Ifrica's witness statement, dated December 11, 2026, details her account of the alleged assault and the troubled relationship that followed. She asserts, \"I have not said anything to defame the claimant, I have simply spoken my truth of the sad experience with the man who is supposed to be my father.\" This brave declaration resonates deeply within a culture that values authenticity and speaking truth to power. It's crucial to note that in Jamaica, there is no statute of limitations on rape, meaning criminal charges can be filed regardless of time passed. This development underscores the ongoing dialogue around accountability and healing within our vibrant reggae and dancehall landscape.",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/16/news/queen-ifrica-says-she-reported-rape-allegations-against-derrick-morgan-to-police.html",
+      "publish_at": "2026-12-16T13:00:46.091511-05:00",
+      "date_key": "2026-12-16",
+      "image": "assets/news/20261216_130046_queen-ifrica-says-she-reported-rape-allega.jpg",
+      "youtube_id": "z1AiZJg1dAQ",
+      "facebook_post_id": "1257426107463774_122127259053494932"
+    },
     {
       "id": "news-20261216_080047-strictly-2k-to-honour-dancehall-icons-bogl",
       "type": "news",

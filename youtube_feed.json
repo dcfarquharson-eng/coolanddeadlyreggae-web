@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-16T08:05:06.341990-05:00",
+  "updated_at": "2026-12-16T13:09:22.403798-05:00",
   "videos": [
+    {
+      "id": "z1AiZJg1dAQ",
+      "title": "Queen Ifrica says she reported rape allegations against Derrick Morgan to police | #Shorts",
+      "published": "2026-12-16T18:01:04+00:00",
+      "url": "https://www.youtube.com/shorts/z1AiZJg1dAQ",
+      "thumbnail": "https://i.ytimg.com/vi/z1AiZJg1dAQ/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "Pd97AJ2MmPE",
       "title": "Strictly 2K to honour dancehall icons Bogle, Ding Dong on Christmas Eve | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-14T00:10:38+00:00",
       "url": "https://www.youtube.com/shorts/PhDP8xEjUiQ",
       "thumbnail": "https://i.ytimg.com/vi/PhDP8xEjUiQ/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "6J6XHIi8wYE",
-      "title": "🎶 Stream Free 24/7 🎶 | #Shorts",
-      "published": "2026-12-13T23:30:55+00:00",
-      "url": "https://www.youtube.com/shorts/6J6XHIi8wYE",
-      "thumbnail": "https://i.ytimg.com/vi/6J6XHIi8wYE/hqdefault.jpg",
       "is_short": true
     }
   ]
