@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-16T13:09:22.403798-05:00",
+  "updated_at": "2026-12-16T18:05:07.963243-05:00",
   "videos": [
+    {
+      "id": "ceSqWHhpII4",
+      "title": "Vybz Kartel Teases ‘Hold It With You’ on ‘The Sun,’ Dedicates It to “My Baby” | #Shorts",
+      "published": "2026-12-16T23:01:52+00:00",
+      "url": "https://www.youtube.com/shorts/ceSqWHhpII4",
+      "thumbnail": "https://i.ytimg.com/vi/ceSqWHhpII4/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "VMDtOyEpcTM",
+      "title": "🎶 The Gladiators 🎶 | #Shorts",
+      "published": "2026-12-16T19:00:51+00:00",
+      "url": "https://www.youtube.com/shorts/VMDtOyEpcTM",
+      "thumbnail": "https://i.ytimg.com/vi/VMDtOyEpcTM/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "z1AiZJg1dAQ",
       "title": "Queen Ifrica says she reported rape allegations against Derrick Morgan to police | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-12-14T18:01:15+00:00",
       "url": "https://www.youtube.com/shorts/Ltn7C-a3B5g",
       "thumbnail": "https://i.ytimg.com/vi/Ltn7C-a3B5g/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "pobKiH-DxN8",
-      "title": "Maxine Stowe Is Giving Rastafari’s Next Chapter a Soundtrack | #Shorts",
-      "published": "2026-12-14T13:01:05+00:00",
-      "url": "https://www.youtube.com/shorts/pobKiH-DxN8",
-      "thumbnail": "https://i.ytimg.com/vi/pobKiH-DxN8/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "PhDP8xEjUiQ",
-      "title": "Part 1: Dynamic Sounds & Federal Records: Jamaica's Engineering Temples #Shorts",
-      "published": "2026-12-14T00:10:38+00:00",
-      "url": "https://www.youtube.com/shorts/PhDP8xEjUiQ",
-      "thumbnail": "https://i.ytimg.com/vi/PhDP8xEjUiQ/hqdefault.jpg",
       "is_short": true
     }
   ]
