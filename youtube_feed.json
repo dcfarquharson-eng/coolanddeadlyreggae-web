@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-17T08:05:07.505780-05:00",
+  "updated_at": "2026-12-17T13:05:05.487035-05:00",
   "videos": [
+    {
+      "id": "hAoSTe6e1Js",
+      "title": "Shenseea Named Caribbean Artist of the Year at 2026 Urban Music Awards | #Shorts",
+      "published": "2026-12-17T18:01:05+00:00",
+      "url": "https://www.youtube.com/shorts/hAoSTe6e1Js",
+      "thumbnail": "https://i.ytimg.com/vi/hAoSTe6e1Js/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "Rb3ZtDMlVM8",
       "title": "Danny Ocean Links Up With Julian Marley as Caracas Meets Kingston on “Give to Life (R | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-15T00:10:30+00:00",
       "url": "https://www.youtube.com/shorts/wnAlTtKJ2eI",
       "thumbnail": "https://i.ytimg.com/vi/wnAlTtKJ2eI/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "WCteBIRm26M",
-      "title": "🎶 Word: Special 🎶 | #Shorts",
-      "published": "2026-12-14T23:30:46+00:00",
-      "url": "https://www.youtube.com/shorts/WCteBIRm26M",
-      "thumbnail": "https://i.ytimg.com/vi/WCteBIRm26M/hqdefault.jpg",
       "is_short": true
     }
   ]
