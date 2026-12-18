@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-18T13:05:04.497017-05:00",
+  "updated_at": "2026-12-18T18:05:05.420596-05:00",
   "videos": [
+    {
+      "id": "BhnBQtVlPmI",
+      "title": "Rad Dixon eager to reconnect with Manchester fans | #Shorts",
+      "published": "2026-12-18T23:01:22+00:00",
+      "url": "https://www.youtube.com/shorts/BhnBQtVlPmI",
+      "thumbnail": "https://i.ytimg.com/vi/BhnBQtVlPmI/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "sk7n08vuXJc",
+      "title": "🎶 Greensleeves Records 🎶 | #Shorts",
+      "published": "2026-12-18T19:00:49+00:00",
+      "url": "https://www.youtube.com/shorts/sk7n08vuXJc",
+      "thumbnail": "https://i.ytimg.com/vi/sk7n08vuXJc/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "TUJSp2c5C5k",
       "title": "Yung Ras Takes on ‘Toxic’ Love With an Unexpected Single | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-12-16T18:01:04+00:00",
       "url": "https://www.youtube.com/shorts/z1AiZJg1dAQ",
       "thumbnail": "https://i.ytimg.com/vi/z1AiZJg1dAQ/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "Pd97AJ2MmPE",
-      "title": "Strictly 2K to honour dancehall icons Bogle, Ding Dong on Christmas Eve | #Shorts",
-      "published": "2026-12-16T13:01:02+00:00",
-      "url": "https://www.youtube.com/shorts/Pd97AJ2MmPE",
-      "thumbnail": "https://i.ytimg.com/vi/Pd97AJ2MmPE/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "muSQUTPs1hs",
-      "title": "Part 3: Dynamic Sounds & Federal Records: Jamaica's Engineering Temples #Shorts",
-      "published": "2026-12-16T00:10:27+00:00",
-      "url": "https://www.youtube.com/shorts/muSQUTPs1hs",
-      "thumbnail": "https://i.ytimg.com/vi/muSQUTPs1hs/hqdefault.jpg",
       "is_short": true
     }
   ]

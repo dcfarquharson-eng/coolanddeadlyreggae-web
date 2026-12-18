@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-18T13:05:03.355901-05:00",
+  "updated_at": "2026-12-18T18:05:03.789009-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261218_180057-rad-dixon-eager-to-reconnect-with-manchest",
+      "type": "news",
+      "title": "Rad Dixon eager to reconnect with Manchester fans",
+      "body": "Big news for the reggae faithful! Veteran artiste Rad Dixon is set to ignite his home parish of Manchester, headlining the \"Rad Dixon and Friends\" concert at Mandeville Primary School on Saturday, December 19. This isn't just another show; it's a heartfelt homecoming for Dixon, who's bringing an all-star lineup including Everton Blender, Josie Wales, Turbulence, Hope Vocals, and Utan Green. His deep connection to his roots and appreciation for the people of Manchester are the driving force behind this highly anticipated event, promising a night of authentic reggae vibrations.\n\nDixon’s last performance in the parish, the \"Give Thanks for Life\" concert in 2024, saw fans brave four hours of continuous rain, a testament to the unwavering loyalty and spirit of the reggae community. \"It is always a great feeling. It brings back many memories of my youth, and I always get a lot of love from my fans, family and friends,\" Dixon shared, highlighting the special bond he shares with his people. This upcoming reunion is a powerful statement on the enduring power of reggae to unite and uplift, celebrating not just music, but the unbreakable ties between an artist and his foundation. Get ready for a truly special night!",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/18/news/rad-dixon-eager-to-reconnect-with-manchester-fans.html",
+      "publish_at": "2026-12-18T18:00:57.262380-05:00",
+      "date_key": "2026-12-18",
+      "image": "assets/news/20261218_180057_rad-dixon-eager-to-reconnect-with-manchest.jpg",
+      "youtube_id": "BhnBQtVlPmI",
+      "facebook_post_id": "1257426107463774_122127691809494932"
+    },
     {
       "id": "news-20261218_130047-yung-ras-takes-on-toxic-love-with-an-unexp",
       "type": "news",
