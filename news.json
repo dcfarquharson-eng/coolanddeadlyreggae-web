@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-17T18:05:03.236695-05:00",
+  "updated_at": "2026-12-18T08:05:03.520445-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261218_080046-5-questions-with-cen-c-love",
+      "type": "news",
+      "title": "5 Questions With Cen’C Love",
+      "body": "Big up to the one and only Cen’C Love! This phenomenal artist continues to hold a vital space in the reggae landscape, consistently delivering authentic vibes that resonate deeply with the culture. Her unique voice and unwavering dedication make her a true gem, pushing boundaries while staying true to the roots.\n\nThe Jamaica Gleaner just dropped a must-read feature, giving us an exclusive look into the mind of this powerful talent. Get ready to dive deep into her journey, inspirations, and what this development means for the future of roots and culture music. Don't miss out on these essential insights!",
+      "source_name": "Jamaica Gleaner",
+      "source_url": "http://jamaica-gleaner.com/article/entertainment/20261218/5-questions-cenc-love",
+      "publish_at": "2026-12-18T08:00:46.668767-05:00",
+      "date_key": "2026-12-18",
+      "image": "assets/news/20261218_080046_5-questions-with-cen-c-love.jpg",
+      "youtube_id": "9LZIqWXbR0g",
+      "facebook_post_id": "1257426107463774_122127585003494932"
+    },
     {
       "id": "news-20261217_180052-van-cleef-part-two-tops-2026-picks-as-skil",
       "type": "news",
@@ -235,45 +248,6 @@
       "image": "assets/news/20261212_080048_reggae-girlz-fancy-chances-of-deep-run-at.jpg",
       "youtube_id": "uZyxqpFFw28",
       "facebook_post_id": "1257426107463774_122126268039494932"
-    },
-    {
-      "id": "news-20261211_180052-jamaican-models-walk-dior-s-historic-dubli",
-      "type": "news",
-      "title": "Jamaican models walk Dior’s historic Dublin show",
-      "body": "Massive respect due as Jamaican talent takes center stage on the global fashion scene! The iconic house of Dior recently held its historic show in Dublin, and guess who was gracing the runway? Our very own Jamaican models, bringing that undeniable island flair and confidence to an international platform. This is a powerful moment for representation, showcasing the beauty and unique style that emanates from our shores.\n\nThis moment isn't just about fashion; it's a powerful statement on the global reach and influence of Jamaican culture. From the rhythms of reggae and dancehall that move the world, to the unique style and undeniable presence of our people, seeing Jamaican models shine at such a prestigious event amplifies our cultural footprint. It's a testament to the fact that Jamaica's vibe is truly universal, inspiring creativity and turning heads worldwide, further solidifying the foundation upon which our music thrives.",
-      "source_name": "Jamaica Observer",
-      "source_url": "https://www.jamaicaobserver.com/2026/12/11/jamaican-models-walk-diors-historic-dublin-show/",
-      "publish_at": "2026-12-11T18:00:52.375743-05:00",
-      "date_key": "2026-12-11",
-      "image": "assets/news/20261211_180052_jamaican-models-walk-dior-s-historic-dubli.jpg",
-      "youtube_id": "QRkFPtRR_ps",
-      "facebook_post_id": "1257426107463774_122126143257494932"
-    },
-    {
-      "id": "news-20261211_130052-wyclef-jean-generates-early-grammy-buzz-wi",
-      "type": "news",
-      "title": "Wyclef Jean generates early Grammy buzz with ‘One Night in Kingston’",
-      "body": "The legendary Wyclef Jean is already generating serious Grammy buzz with his latest masterpiece, 'One Night in Kingston — Quantum Leap, Vol. 3', out today, December 11th! This nine-track journey, co-credited with producer 1Panic, was born from a live Kingston session, featuring a guest list spanning Jamaica and Ghana. With over 12,000 pre-saves across Spotify and Apple Music, the anticipation for this project is through the roof!\n\nThis isn't just another album; it's Wyclef placing authentic reggae and dancehall firmly at the heart of his ambitious seven-album Quantum Leap undertaking. A global icon like Wyclef embracing the sound with such dedication, recorded live in Kingston, amplifies our culture on the world stage and signals a powerful moment for the genre. Keep your eyes on this one, as the early Grammy whispers are getting louder!",
-      "source_name": "DancehallMag",
-      "source_url": "https://www.dancehallmag.com/2026/12/11/news/wyclef-jean-generates-early-grammy-buzz-with-one-night-in-kingston.html",
-      "publish_at": "2026-12-11T13:00:52.936508-05:00",
-      "date_key": "2026-12-11",
-      "image": "assets/news/20261211_130052_wyclef-jean-generates-early-grammy-buzz-wi.jpg",
-      "youtube_id": "mSDnhSEaI3w",
-      "facebook_post_id": "1257426107463774_122126104353494932"
-    },
-    {
-      "id": "news-20261211_080048-5-questions-with-runkus",
-      "type": "news",
-      "title": "5 Questions With Runkus",
-      "body": "🔥 RUNKUS IN THE SPOTLIGHT! The Jamaica Gleaner, a cornerstone of Jamaican journalism, recently sat down with the lyrical maestro Runkus for an insightful '5 Questions With' feature! This is crucial news for all who champion authentic reggae and dancehall, as it shines a well-deserved light on one of the genre's most compelling voices.\n\nKnown for his conscious lyrics and versatile flow, Runkus consistently pushes boundaries while staying true to the roots. This exclusive interview offers fans a fresh perspective into the mind of an artist who continues to shape the soundscape of modern reggae. Don't miss this opportunity to delve deeper into the thoughts of a true cultural innovator!",
-      "source_name": "Jamaica Gleaner",
-      "source_url": "http://jamaica-gleaner.com/article/entertainment/20261211/5-questions-runkus",
-      "publish_at": "2026-12-11T08:00:48.788438-05:00",
-      "date_key": "2026-12-11",
-      "image": "assets/news/20261211_080048_5-questions-with-runkus.jpg",
-      "youtube_id": "Q40ZvQY33uU",
-      "facebook_post_id": "1257426107463774_122126045433494932"
     }
   ]
 }
