@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-18T08:05:04.702759-05:00",
+  "updated_at": "2026-12-18T13:05:04.497017-05:00",
   "videos": [
+    {
+      "id": "TUJSp2c5C5k",
+      "title": "Yung Ras Takes on ‘Toxic’ Love With an Unexpected Single | #Shorts",
+      "published": "2026-12-18T18:01:07+00:00",
+      "url": "https://www.youtube.com/shorts/TUJSp2c5C5k",
+      "thumbnail": "https://i.ytimg.com/vi/TUJSp2c5C5k/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "9LZIqWXbR0g",
       "title": "5 Questions With Cen’C Love | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-16T00:10:27+00:00",
       "url": "https://www.youtube.com/shorts/muSQUTPs1hs",
       "thumbnail": "https://i.ytimg.com/vi/muSQUTPs1hs/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "10eFlYXovp8",
-      "title": "🎶 Tape Echo & Reverb 🎶 | #Shorts",
-      "published": "2026-12-15T23:30:43+00:00",
-      "url": "https://www.youtube.com/shorts/10eFlYXovp8",
-      "thumbnail": "https://i.ytimg.com/vi/10eFlYXovp8/hqdefault.jpg",
       "is_short": true
     }
   ]
