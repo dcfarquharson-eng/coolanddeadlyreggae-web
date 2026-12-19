@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-19T08:05:04.539596-05:00",
+  "updated_at": "2026-12-19T13:05:45.137239-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261219_130047-popcaan-s-sold-out-reggae-fest-arena-show",
+      "type": "news",
+      "title": "Popcaan’s Sold-Out Reggae Fest Arena Show to Be Livestreamed",
+      "body": "Massive news for the Unruly Boss! Popcaan's historic first US arena headline show, which quickly sold out, will now be available to fans worldwide via livestream! This groundbreaking move means those who missed out on tickets can still witness the full spectacle from their homes, turning a limited-capacity event into a global celebration. For an artist making such a monumental arena debut in the States, this is a powerful statement, reaching a much wider audience and solidifying his status as a true international force.\n\nBorn Andrae Sutherland in St. Thomas, Jamaica, Popcaan has spent over a decade meticulously building a loyal following that stretches far beyond the island's shores. This headline arena date is a rare and significant step for a dancehall act on their own name, a testament to his consistent grind and undeniable talent. From his early days in the Portmore Empire alongside Vybz Kartel and the global impact of \"Clarks,\" Popcaan has consistently pushed dancehall's boundaries, and this livestream is another bold stride for the culture.",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/19/news/popcaans-sold-out-reggae-fest-arena-show-to-be-livestreamed.html",
+      "publish_at": "2026-12-19T13:00:47.969397-05:00",
+      "date_key": "2026-12-19",
+      "image": "assets/news/20261219_130047_popcaan-s-sold-out-reggae-fest-arena-show.jpg",
+      "youtube_id": "oAzPdCmahb8",
+      "facebook_post_id": "1257426107463774_122127834027494932"
+    },
     {
       "id": "news-20261219_080048-konshens-wraps-soundcheck-tells-nairobi-to",
       "type": "news",
