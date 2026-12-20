@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-20T13:05:06.541146-05:00",
+  "updated_at": "2026-12-20T18:05:09.132645-05:00",
   "videos": [
+    {
+      "id": "m_DjPJATVNE",
+      "title": "Vybz Kartel Releases ‘Zelle Her’ Featuring Fixaveli | #Shorts",
+      "published": "2026-12-20T23:01:02+00:00",
+      "url": "https://www.youtube.com/shorts/m_DjPJATVNE",
+      "thumbnail": "https://i.ytimg.com/vi/m_DjPJATVNE/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "vrxeb56QAsE",
+      "title": "🎶 Sunday Soul Session 🎶 | #Shorts",
+      "published": "2026-12-20T19:00:44+00:00",
+      "url": "https://www.youtube.com/shorts/vrxeb56QAsE",
+      "thumbnail": "https://i.ytimg.com/vi/vrxeb56QAsE/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "p7tduLihVd8",
       "title": "Vybz Kartel and Pablo YG Link Up on ‘Live It Up’ | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-12-18T19:00:49+00:00",
       "url": "https://www.youtube.com/shorts/sk7n08vuXJc",
       "thumbnail": "https://i.ytimg.com/vi/sk7n08vuXJc/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "TUJSp2c5C5k",
-      "title": "Yung Ras Takes on ‘Toxic’ Love With an Unexpected Single | #Shorts",
-      "published": "2026-12-18T18:01:07+00:00",
-      "url": "https://www.youtube.com/shorts/TUJSp2c5C5k",
-      "thumbnail": "https://i.ytimg.com/vi/TUJSp2c5C5k/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "9LZIqWXbR0g",
-      "title": "5 Questions With Cen’C Love | #Shorts",
-      "published": "2026-12-18T13:01:03+00:00",
-      "url": "https://www.youtube.com/shorts/9LZIqWXbR0g",
-      "thumbnail": "https://i.ytimg.com/vi/9LZIqWXbR0g/hqdefault.jpg",
       "is_short": true
     }
   ]
