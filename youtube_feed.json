@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-20T08:05:08.098677-05:00",
+  "updated_at": "2026-12-20T13:05:06.541146-05:00",
   "videos": [
+    {
+      "id": "p7tduLihVd8",
+      "title": "Vybz Kartel and Pablo YG Link Up on ‘Live It Up’ | #Shorts",
+      "published": "2026-12-20T18:01:06+00:00",
+      "url": "https://www.youtube.com/shorts/p7tduLihVd8",
+      "thumbnail": "https://i.ytimg.com/vi/p7tduLihVd8/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "z9L4O89DVjw",
+      "title": "Augustus Pablo & The Far East Sound: Rockers International & Studio 17 | Cool & Deadly Reggae",
+      "published": "2026-12-20T15:31:51+00:00",
+      "url": "https://www.youtube.com/watch?v=z9L4O89DVjw",
+      "thumbnail": "https://i.ytimg.com/vi/z9L4O89DVjw/hqdefault.jpg",
+      "is_short": false
+    },
     {
       "id": "t2jLvv2LMbU",
       "title": "Damian & Stephen Marley to Headline Reggae Rise Up Arizona 2027 Alongside Rebelution  | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-12-18T13:01:03+00:00",
       "url": "https://www.youtube.com/shorts/9LZIqWXbR0g",
       "thumbnail": "https://i.ytimg.com/vi/9LZIqWXbR0g/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "3hrENQhuZzs",
-      "title": "Part 5: Dynamic Sounds & Federal Records: Jamaica's Engineering Temples #Shorts",
-      "published": "2026-12-18T00:10:32+00:00",
-      "url": "https://www.youtube.com/shorts/3hrENQhuZzs",
-      "thumbnail": "https://i.ytimg.com/vi/3hrENQhuZzs/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "y3JJJi4_5xA",
-      "title": "🎶 Vinyl Cutting 🎶 | #Shorts",
-      "published": "2026-12-17T23:30:47+00:00",
-      "url": "https://www.youtube.com/shorts/y3JJJi4_5xA",
-      "thumbnail": "https://i.ytimg.com/vi/y3JJJi4_5xA/hqdefault.jpg",
       "is_short": true
     }
   ]
