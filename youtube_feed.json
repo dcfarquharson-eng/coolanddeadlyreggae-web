@@ -1,8 +1,32 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-20T18:05:09.132645-05:00",
+  "updated_at": "2026-12-21T08:05:07.033902-05:00",
   "videos": [
+    {
+      "id": "12vcZiZBcQI",
+      "title": "Hunt’s ‘Eddie Seaga the Father of Reggae’ dilemma | #Shorts",
+      "published": "2026-12-21T13:01:09+00:00",
+      "url": "https://www.youtube.com/shorts/12vcZiZBcQI",
+      "thumbnail": "https://i.ytimg.com/vi/12vcZiZBcQI/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "a3iHbLF1_0w",
+      "title": "Part 1: Augustus Pablo & The Far East Sound: Rockers International & Studio 17 #Shorts",
+      "published": "2026-12-21T00:10:29+00:00",
+      "url": "https://www.youtube.com/shorts/a3iHbLF1_0w",
+      "thumbnail": "https://i.ytimg.com/vi/a3iHbLF1_0w/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "UJMMvty5DIE",
+      "title": "🎶 Free Reggae Streaming 🎶 | #Shorts",
+      "published": "2026-12-20T23:30:45+00:00",
+      "url": "https://www.youtube.com/shorts/UJMMvty5DIE",
+      "thumbnail": "https://i.ytimg.com/vi/UJMMvty5DIE/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "m_DjPJATVNE",
       "title": "Vybz Kartel Releases ‘Zelle Her’ Featuring Fixaveli | #Shorts",
@@ -97,30 +121,6 @@
       "published": "2026-12-19T00:10:26+00:00",
       "url": "https://www.youtube.com/shorts/3ZhPLNi90rQ",
       "thumbnail": "https://i.ytimg.com/vi/3ZhPLNi90rQ/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "NPGPp8CRicA",
-      "title": "🎶 Word: Posse 🎶 | #Shorts",
-      "published": "2026-12-18T23:30:47+00:00",
-      "url": "https://www.youtube.com/shorts/NPGPp8CRicA",
-      "thumbnail": "https://i.ytimg.com/vi/NPGPp8CRicA/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "BhnBQtVlPmI",
-      "title": "Rad Dixon eager to reconnect with Manchester fans | #Shorts",
-      "published": "2026-12-18T23:01:22+00:00",
-      "url": "https://www.youtube.com/shorts/BhnBQtVlPmI",
-      "thumbnail": "https://i.ytimg.com/vi/BhnBQtVlPmI/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "sk7n08vuXJc",
-      "title": "🎶 Greensleeves Records 🎶 | #Shorts",
-      "published": "2026-12-18T19:00:49+00:00",
-      "url": "https://www.youtube.com/shorts/sk7n08vuXJc",
-      "thumbnail": "https://i.ytimg.com/vi/sk7n08vuXJc/hqdefault.jpg",
       "is_short": true
     }
   ]
