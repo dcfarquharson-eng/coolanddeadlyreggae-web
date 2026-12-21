@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-21T08:05:07.033902-05:00",
+  "updated_at": "2026-12-21T13:05:05.279820-05:00",
   "videos": [
+    {
+      "id": "5c6Ur_CbkT0",
+      "title": "Chronixx Signs Up Fans for Live Return in 2027 | #Shorts",
+      "published": "2026-12-21T18:01:08+00:00",
+      "url": "https://www.youtube.com/shorts/5c6Ur_CbkT0",
+      "thumbnail": "https://i.ytimg.com/vi/5c6Ur_CbkT0/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "12vcZiZBcQI",
       "title": "Hunt’s ‘Eddie Seaga the Father of Reggae’ dilemma | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-19T13:01:04+00:00",
       "url": "https://www.youtube.com/shorts/rTAbb6R8qrI",
       "thumbnail": "https://i.ytimg.com/vi/rTAbb6R8qrI/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "3ZhPLNi90rQ",
-      "title": "Part 6: Dynamic Sounds & Federal Records: Jamaica's Engineering Temples #Shorts",
-      "published": "2026-12-19T00:10:26+00:00",
-      "url": "https://www.youtube.com/shorts/3ZhPLNi90rQ",
-      "thumbnail": "https://i.ytimg.com/vi/3ZhPLNi90rQ/hqdefault.jpg",
       "is_short": true
     }
   ]
