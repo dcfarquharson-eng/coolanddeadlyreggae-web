@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-22T08:05:09.837853-05:00",
+  "updated_at": "2026-12-22T13:08:56.419829-05:00",
   "videos": [
+    {
+      "id": "feE1oJWOSI4",
+      "title": "Morgan Heritage Celebrate Inaugural Ghana Jam Fest, Tease 2027 Return | #Shorts",
+      "published": "2026-12-22T18:00:59+00:00",
+      "url": "https://www.youtube.com/shorts/feE1oJWOSI4",
+      "thumbnail": "https://i.ytimg.com/vi/feE1oJWOSI4/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "PEdbUM-rOtc",
       "title": "Gramps Morgan Drops Official Video for ‘Wash the Tears,’ and Morgan Heritage Is Sprea | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-20T13:01:10+00:00",
       "url": "https://www.youtube.com/shorts/t2jLvv2LMbU",
       "thumbnail": "https://i.ytimg.com/vi/t2jLvv2LMbU/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "mOXblY7lu-Q",
-      "title": "Part 7: Dynamic Sounds & Federal Records: Jamaica's Engineering Temples #Shorts",
-      "published": "2026-12-20T00:10:38+00:00",
-      "url": "https://www.youtube.com/shorts/mOXblY7lu-Q",
-      "thumbnail": "https://i.ytimg.com/vi/mOXblY7lu-Q/hqdefault.jpg",
       "is_short": true
     }
   ]

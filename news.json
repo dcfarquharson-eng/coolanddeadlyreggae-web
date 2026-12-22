@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-22T08:05:06.457840-05:00",
+  "updated_at": "2026-12-22T13:05:11.137490-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261222_130044-morgan-heritage-celebrate-inaugural-ghana",
+      "type": "news",
+      "title": "Morgan Heritage Celebrate Inaugural Ghana Jam Fest, Tease 2027 Return",
+      "body": "The reggae royalty, Morgan Heritage, just wrapped up the inaugural Ghana Jam Fest with an undeniable declaration: \"2027 is loading!\" This isn't just another tour stop; it's a powerful \"initiative\" they've \"started something beautiful\" with, as they shared on X. Their heartfelt thanks to Ghana, all performing friends, the production team, and @BSEGhana underscore a deep commitment to nurturing this cultural bridge, promising \"Greatness on the horizon!\"\n\nThis move by the Grammy-winning group signifies more than just a successful festival; it's a testament to reggae's enduring global reach and the strengthening ties between the motherland and the diaspora. Morgan Heritage is not just performing; they're building, investing in the future of reggae and dancehall culture on the African continent, ensuring the irie vibes and conscious messages continue to resonate far and wide.",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/22/news/morgan-heritage-celebrate-inaugural-ghana-jam-fest-tease-2027-return.html",
+      "publish_at": "2026-12-22T13:00:44.979127-05:00",
+      "date_key": "2026-12-22",
+      "image": "assets/news/20261222_130044_morgan-heritage-celebrate-inaugural-ghana.jpg",
+      "youtube_id": "feE1oJWOSI4",
+      "facebook_post_id": "1257426107463774_122128485927494932"
+    },
     {
       "id": "news-20261222_080047-gramps-morgan-drops-official-video-for-was",
       "type": "news",
