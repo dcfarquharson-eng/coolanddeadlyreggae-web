@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-22T13:08:56.419829-05:00",
+  "updated_at": "2026-12-22T18:05:04.717452-05:00",
   "videos": [
+    {
+      "id": "HGgexJPStok",
+      "title": "Gratitude, music take centre stage at Masicka’s Forever 1NE Festival | #Shorts",
+      "published": "2026-12-22T23:01:01+00:00",
+      "url": "https://www.youtube.com/shorts/HGgexJPStok",
+      "thumbnail": "https://i.ytimg.com/vi/HGgexJPStok/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "B0pPkcBtQ80",
+      "title": "🎶 Bunny Lee 🎶 | #Shorts",
+      "published": "2026-12-22T19:00:47+00:00",
+      "url": "https://www.youtube.com/shorts/B0pPkcBtQ80",
+      "thumbnail": "https://i.ytimg.com/vi/B0pPkcBtQ80/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "feE1oJWOSI4",
       "title": "Morgan Heritage Celebrate Inaugural Ghana Jam Fest, Tease 2027 Return | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-12-20T18:01:06+00:00",
       "url": "https://www.youtube.com/shorts/p7tduLihVd8",
       "thumbnail": "https://i.ytimg.com/vi/p7tduLihVd8/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "z9L4O89DVjw",
-      "title": "Augustus Pablo & The Far East Sound: Rockers International & Studio 17 | Cool & Deadly Reggae",
-      "published": "2026-12-20T15:31:51+00:00",
-      "url": "https://www.youtube.com/watch?v=z9L4O89DVjw",
-      "thumbnail": "https://i.ytimg.com/vi/z9L4O89DVjw/hqdefault.jpg",
-      "is_short": false
-    },
-    {
-      "id": "t2jLvv2LMbU",
-      "title": "Damian & Stephen Marley to Headline Reggae Rise Up Arizona 2027 Alongside Rebelution  | #Shorts",
-      "published": "2026-12-20T13:01:10+00:00",
-      "url": "https://www.youtube.com/shorts/t2jLvv2LMbU",
-      "thumbnail": "https://i.ytimg.com/vi/t2jLvv2LMbU/hqdefault.jpg",
       "is_short": true
     }
   ]
