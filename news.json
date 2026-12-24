@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-23T18:05:02.966235-05:00",
+  "updated_at": "2026-12-24T08:05:03.781178-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261224_080050-one-wurl-sound-makes-room-for-reggae",
+      "type": "news",
+      "title": "One Wurl Sound makes room for reggae",
+      "body": "Massive news hitting the airwaves, bredda and sistren! The Jamaica Gleaner just dropped a crucial report: One Wurl Sound is officially making dedicated room for reggae! This ain't just a headline; it's a powerful affirmation for the culture, signalling a fresh commitment to the foundational rhythms that move us all.\n\nIn a world where authentic sounds sometimes struggle for space, One Wurl Sound stepping up to champion reggae is a monumental move. It means more platforms, more exposure, and more opportunities for the conscious message and irie vibes to reach new ears and hearts. This development strengthens the very fabric of our musical heritage and ensures the roots continue to grow deep and wide!",
+      "source_name": "Jamaica Gleaner",
+      "source_url": "http://jamaica-gleaner.com/article/entertainment/20261224/one-wurl-sound-makes-room-reggae",
+      "publish_at": "2026-12-24T08:00:50.218633-05:00",
+      "date_key": "2026-12-24",
+      "image": "assets/news/20261224_080050_one-wurl-sound-makes-room-for-reggae.jpg",
+      "youtube_id": "-ouq0Ket8L8",
+      "facebook_post_id": "1257426107463774_122128943721494932"
+    },
     {
       "id": "news-20261223_180051-beenie-man-wants-the-christmas-anthem-of-2",
       "type": "news",
@@ -235,45 +248,6 @@
       "image": "assets/news/20261218_080046_5-questions-with-cen-c-love.jpg",
       "youtube_id": "9LZIqWXbR0g",
       "facebook_post_id": "1257426107463774_122127585003494932"
-    },
-    {
-      "id": "news-20261217_180052-van-cleef-part-two-tops-2026-picks-as-skil",
-      "type": "news",
-      "title": "Van Cleef Part Two Tops 2026 Picks as Skillibeng, Shenseea Track Named Worst Song",
-      "body": "🏆 MALIE DONN'S VAN CLEEF PART TWO DOMINATES 2026 DANCEHALL! SKILLIBENG & SHENSEEA'S COLLAB NAMED 'WORST SONG' AMIDST HIGH EXPECTATIONS!\n\nMassive respect due to Malie Donn! His undeniable anthem, 'Van Cleef Part Two,' has officially claimed the coveted title of Dancehall's Song of 2026 in a major year-end review. This triumph solidifies Malie Donn's rising impact, proving his unique sound is deeply connecting with the streets and the global audience, setting a high bar for musical excellence and cultural resonance in the year to come.\n\nHowever, 2026 also brought a surprising verdict for one of the year's most anticipated collaborations. The much-hyped pairing of Skillibeng and Shenseea found their joint effort named the 'Worst Song of the Year' by the panel – a new, albeit harsh, category. This wasn't a slight on their individual talent, but rather a reflection of the immense expectations placed on two 'feature killers' whose combined force was anticipated to be unstoppable. The panel's consensus points to the anticlimactic nature of the release, underscoring the pressure that comes with being at the pinnacle of the genre.",
-      "source_name": "DancehallMag",
-      "source_url": "https://www.dancehallmag.com/2026/12/17/features/van-cleef-part-two-tops-2026-picks-as-skillibeng-shenseea-track-named-worst-song.html",
-      "publish_at": "2026-12-17T18:00:52.710286-05:00",
-      "date_key": "2026-12-17",
-      "image": "assets/news/20261217_180052_van-cleef-part-two-tops-2026-picks-as-skil.jpg",
-      "youtube_id": "pxaPT-4fNZU",
-      "facebook_post_id": "1257426107463774_122127482511494932"
-    },
-    {
-      "id": "news-20261217_130046-shenseea-named-caribbean-artist-of-the-yea",
-      "type": "news",
-      "title": "Shenseea Named Caribbean Artist of the Year at 2026 Urban Music Awards",
-      "body": "Massive respect due to Shenseea, who just blazed a trail at the 2026 Urban Music Awards, snatching the coveted Caribbean Artist of the Year title! But that's not all – she also locked down Best Viral Breakthrough Song for \"Talk To Me Nuh\" alongside the Teacha, Vybz Kartel. This powerful collaboration brings her journey full circle, echoing their 2016 hit \"Loodi\" that first propelled her to stardom. A decade later, seeing them collect international hardware together is a testament to enduring talent and a rare symmetry in dancehall history.\n\nThis double win isn't just about trophies; it's a monumental nod to Shenseea's unwavering consistency and global impact. Her music has been resonating from the Caribbean to North America, Africa, and beyond, solidifying her status as a true international force. This recognition at such a prestigious event elevates not only Shenseea but also shines a brighter light on the vibrant, ever-evolving landscape of reggae and dancehall culture worldwide. Forward ever!",
-      "source_name": "DancehallMag",
-      "source_url": "https://www.dancehallmag.com/2026/12/17/news/shenseea-named-caribbean-artist-of-the-year-at-2026-urban-music-awards.html",
-      "publish_at": "2026-12-17T13:00:46.147049-05:00",
-      "date_key": "2026-12-17",
-      "image": "assets/news/20261217_130046_shenseea-named-caribbean-artist-of-the-yea.jpg",
-      "youtube_id": "hAoSTe6e1Js",
-      "facebook_post_id": "1257426107463774_122127444087494932"
-    },
-    {
-      "id": "news-20261217_080053-danny-ocean-links-up-with-julian-marley-as",
-      "type": "news",
-      "title": "Danny Ocean Links Up With Julian Marley as Caracas Meets Kingston on “Give to Life (Remix)”",
-      "body": "Big up the crucial link-up that just dropped! Venezuelan hitmaker Danny Ocean, fresh off his biggest year yet, has joined forces with Grammy-winning roots ambassador Julian Marley for the \"Give to Life (Remix),\" out now on all platforms! This isn't just a song; it's a vibrant cultural exchange, bringing the soulful depths of Kingston's reggae roots straight to the tropical pop sheen of Caracas. With Marley laying down that authentic foundation and Ocean adding his global, bilingual flair, this remix is pure fire, moving seamlessly between English and Spanish and expanding the reach of our beloved sound!\n\nThis collaboration is a powerful forward movement for reggae and dancehall culture, showcasing the genre's universal appeal and ability to unite diverse musical worlds. Julian Marley’s original \"Give to Life,\" produced by Crawba Genius and DJ Mac, already resonated with its message of everyday life and chasing dreams. Now, with Danny Ocean's touch, that message is amplified, reaching new ears and hearts worldwide. It’s a testament to reggae’s enduring power to inspire and connect, proving that the irie vibes know no borders!",
-      "source_name": "DancehallMag",
-      "source_url": "https://www.dancehallmag.com/2026/12/17/music/danny-ocean-links-up-with-julian-marley-as-caracas-meets-kingston-on-give-to-life-remix.html",
-      "publish_at": "2026-12-17T08:00:53.423574-05:00",
-      "date_key": "2026-12-17",
-      "image": "assets/news/20261217_080053_danny-ocean-links-up-with-julian-marley-as.jpg",
-      "youtube_id": "Rb3ZtDMlVM8",
-      "facebook_post_id": "1257426107463774_122127397887494932"
     }
   ]
 }
