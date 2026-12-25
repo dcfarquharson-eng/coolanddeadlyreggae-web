@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-24T18:05:04.706888-05:00",
+  "updated_at": "2026-12-25T08:05:03.989009-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261225_080112-bring-forward-the-community-vybz-show-for",
+      "type": "news",
+      "title": "‘Bring Forward the Community Vybz’ show for December 26th to support $750,000 school bathroom improvements at Gregory Park Primary",
+      "body": "🎵 ‘Bring Forward the Community Vybz’ show for December 26th to support $750,000 school bathroom improvements at Gregory Park Primary\n\nAn overseas-based daughter of Gregory Park is turning up the music to get the water flowing at her former school, with a $750,000 fundraising target to help restore running water and improve bathroom facilities at Gregory Park Primary. The event, Bring Forward the Community Vybz, will be held on December 26 in Hamilton Gardens, Gregory Park, Portmore, with performances slated from 1Lyrikal, Ghandi...",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/24/news/bring-forward-the-community-vybz-show-for-december-26th-to-support-750000-school-bathroom-improvements-at-gregory-park-primary.html",
+      "publish_at": "2026-12-25T08:01:12.730535-05:00",
+      "date_key": "2026-12-25",
+      "image": "assets/news/20261225_080112_bring-forward-the-community-vybz-show-for.jpg",
+      "youtube_id": "gns-xsSRLsM",
+      "facebook_post_id": "1257426107463774_122129163735494932"
+    },
     {
       "id": "news-20261224_180050-skillibeng-surprises-fans-with-31-track-al",
       "type": "news",
@@ -235,45 +248,6 @@
       "image": "assets/news/20261219_080048_konshens-wraps-soundcheck-tells-nairobi-to.jpg",
       "youtube_id": "rTAbb6R8qrI",
       "facebook_post_id": "1257426107463774_122127788319494932"
-    },
-    {
-      "id": "news-20261218_180057-rad-dixon-eager-to-reconnect-with-manchest",
-      "type": "news",
-      "title": "Rad Dixon eager to reconnect with Manchester fans",
-      "body": "Big news for the reggae faithful! Veteran artiste Rad Dixon is set to ignite his home parish of Manchester, headlining the \"Rad Dixon and Friends\" concert at Mandeville Primary School on Saturday, December 19. This isn't just another show; it's a heartfelt homecoming for Dixon, who's bringing an all-star lineup including Everton Blender, Josie Wales, Turbulence, Hope Vocals, and Utan Green. His deep connection to his roots and appreciation for the people of Manchester are the driving force behind this highly anticipated event, promising a night of authentic reggae vibrations.\n\nDixon’s last performance in the parish, the \"Give Thanks for Life\" concert in 2024, saw fans brave four hours of continuous rain, a testament to the unwavering loyalty and spirit of the reggae community. \"It is always a great feeling. It brings back many memories of my youth, and I always get a lot of love from my fans, family and friends,\" Dixon shared, highlighting the special bond he shares with his people. This upcoming reunion is a powerful statement on the enduring power of reggae to unite and uplift, celebrating not just music, but the unbreakable ties between an artist and his foundation. Get ready for a truly special night!",
-      "source_name": "DancehallMag",
-      "source_url": "https://www.dancehallmag.com/2026/12/18/news/rad-dixon-eager-to-reconnect-with-manchester-fans.html",
-      "publish_at": "2026-12-18T18:00:57.262380-05:00",
-      "date_key": "2026-12-18",
-      "image": "assets/news/20261218_180057_rad-dixon-eager-to-reconnect-with-manchest.jpg",
-      "youtube_id": "BhnBQtVlPmI",
-      "facebook_post_id": "1257426107463774_122127691809494932"
-    },
-    {
-      "id": "news-20261218_130047-yung-ras-takes-on-toxic-love-with-an-unexp",
-      "type": "news",
-      "title": "Yung Ras Takes on ‘Toxic’ Love With an Unexpected Single",
-      "body": "💥 YUNG RAS'S 'TOXIC' TAKES OVER, DESPITE ARTIST'S INITIAL DOUBTS!\nBig up to Yung Ras, the forward-thinking artiste known as Ambassa Beckford, who's got the whole Dancehall scene buzzing with his latest single, \"Toxic\"! What's truly captivating, bredrin, is that this powerful tune, which is now receiving massive love from the masses, almost didn't see the light of day. Yung Ras himself confessed he wasn't particularly keen on recording it, a true testament to how the music sometimes chooses the artiste, not the other way around.\n\nDespite his initial reservations, born from a suggestion by a friend of his manager, the feedback for \"Toxic\" has been nothing short of phenomenal. \"The feedback is greater than I expected,\" he shared, a welcome surprise that proves the people dem know good music when they hear it! This unexpected hit highlights Yung Ras's versatility and willingness to step outside his comfort zone, solidifying his place as a dynamic force in our vibrant reggae and dancehall culture. It's a reminder that sometimes, the greatest blessings come from the most unexpected assignments.",
-      "source_name": "DancehallMag",
-      "source_url": "https://www.dancehallmag.com/2026/12/18/news/yung-ras-takes-on-toxic-love-with-an-unexpected-single.html",
-      "publish_at": "2026-12-18T13:00:47.599633-05:00",
-      "date_key": "2026-12-18",
-      "image": "assets/news/20261218_130047_yung-ras-takes-on-toxic-love-with-an-unexp.jpg",
-      "youtube_id": "TUJSp2c5C5k",
-      "facebook_post_id": "1257426107463774_122127651435494932"
-    },
-    {
-      "id": "news-20261218_080046-5-questions-with-cen-c-love",
-      "type": "news",
-      "title": "5 Questions With Cen’C Love",
-      "body": "Big up to the one and only Cen’C Love! This phenomenal artist continues to hold a vital space in the reggae landscape, consistently delivering authentic vibes that resonate deeply with the culture. Her unique voice and unwavering dedication make her a true gem, pushing boundaries while staying true to the roots.\n\nThe Jamaica Gleaner just dropped a must-read feature, giving us an exclusive look into the mind of this powerful talent. Get ready to dive deep into her journey, inspirations, and what this development means for the future of roots and culture music. Don't miss out on these essential insights!",
-      "source_name": "Jamaica Gleaner",
-      "source_url": "http://jamaica-gleaner.com/article/entertainment/20261218/5-questions-cenc-love",
-      "publish_at": "2026-12-18T08:00:46.668767-05:00",
-      "date_key": "2026-12-18",
-      "image": "assets/news/20261218_080046_5-questions-with-cen-c-love.jpg",
-      "youtube_id": "9LZIqWXbR0g",
-      "facebook_post_id": "1257426107463774_122127585003494932"
     }
   ]
 }
