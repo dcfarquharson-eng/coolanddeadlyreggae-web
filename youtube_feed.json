@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-25T13:05:04.457021-05:00",
+  "updated_at": "2026-12-25T18:05:04.759987-05:00",
   "videos": [
+    {
+      "id": "cRt2w3C1V-Y",
+      "title": "Lauryn Hill Brings Out Tiwa Savage and Her Sons at Detty December Fest in Lagos | #Shorts",
+      "published": "2026-12-25T23:01:29+00:00",
+      "url": "https://www.youtube.com/shorts/cRt2w3C1V-Y",
+      "thumbnail": "https://i.ytimg.com/vi/cRt2w3C1V-Y/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "LV0zfV-oK0o",
+      "title": "🎶 Christmas In Jamaica 🎶 | #Shorts",
+      "published": "2026-12-25T19:00:53+00:00",
+      "url": "https://www.youtube.com/shorts/LV0zfV-oK0o",
+      "thumbnail": "https://i.ytimg.com/vi/LV0zfV-oK0o/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "0bJNV2DagnE",
       "title": "Masicka Holds Four Apple Music Jamaica Top 10 Spots as ‘Forever Reign (Deluxe)’ Hits  | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-12-23T18:01:08+00:00",
       "url": "https://www.youtube.com/shorts/qxh1gVcS6Ek",
       "thumbnail": "https://i.ytimg.com/vi/qxh1gVcS6Ek/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "BZSgiSvRbZA",
-      "title": "5 times dancehall turned Christmas melodies into war anthems | #Shorts",
-      "published": "2026-12-23T13:01:09+00:00",
-      "url": "https://www.youtube.com/shorts/BZSgiSvRbZA",
-      "thumbnail": "https://i.ytimg.com/vi/BZSgiSvRbZA/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "jAyIPEui944",
-      "title": "Part 3: Augustus Pablo & The Far East Sound: Rockers International & Studio 17 #Shorts",
-      "published": "2026-12-23T00:10:37+00:00",
-      "url": "https://www.youtube.com/shorts/jAyIPEui944",
-      "thumbnail": "https://i.ytimg.com/vi/jAyIPEui944/hqdefault.jpg",
       "is_short": true
     }
   ]

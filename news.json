@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-25T13:05:03.319497-05:00",
+  "updated_at": "2026-12-25T18:05:03.286772-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261225_180111-lauryn-hill-brings-out-tiwa-savage-and-her",
+      "type": "news",
+      "title": "Lauryn Hill Brings Out Tiwa Savage and Her Sons at Detty December Fest in Lagos",
+      "body": "Lauryn Hill turned her first Lagos headline set into a family reunion. On Monday night, December 21, the Fugees star pulled her sons Zion and YG Marley onto the Detty December Fest stage at Ilubirin, Ikoyi, then topped it off with a surprise appearance from Tiwa Savage. The crowd was a real mix. Lagos locals stood shoulder to shoulder with Nigerians home from abroad and international visitors, and...",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/25/news/lauryn-hill-brings-out-tiwa-savage-and-her-sons-at-detty-december-fest-in-lagos.html",
+      "publish_at": "2026-12-25T18:01:11.921420-05:00",
+      "date_key": "2026-12-25",
+      "image": "assets/news/20261225_180111_lauryn-hill-brings-out-tiwa-savage-and-her.jpg",
+      "youtube_id": "cRt2w3C1V-Y",
+      "facebook_post_id": "1257426107463774_122129250873494932"
+    },
     {
       "id": "news-20261225_130111-masicka-holds-four-apple-music-jamaica-top",
       "type": "news",
