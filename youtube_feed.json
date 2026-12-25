@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-25T08:05:05.189250-05:00",
+  "updated_at": "2026-12-25T13:05:04.457021-05:00",
   "videos": [
+    {
+      "id": "0bJNV2DagnE",
+      "title": "Masicka Holds Four Apple Music Jamaica Top 10 Spots as ‘Forever Reign (Deluxe)’ Hits  | #Shorts",
+      "published": "2026-12-25T18:01:33+00:00",
+      "url": "https://www.youtube.com/shorts/0bJNV2DagnE",
+      "thumbnail": "https://i.ytimg.com/vi/0bJNV2DagnE/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "gns-xsSRLsM",
       "title": "‘Bring Forward the Community Vybz’ show for December 26th to support $750,000 school  | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-23T00:10:37+00:00",
       "url": "https://www.youtube.com/shorts/jAyIPEui944",
       "thumbnail": "https://i.ytimg.com/vi/jAyIPEui944/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "7k76qP1k7Uk",
-      "title": "🎶 Rewind & Reload 🎶 | #Shorts",
-      "published": "2026-12-22T23:30:49+00:00",
-      "url": "https://www.youtube.com/shorts/7k76qP1k7Uk",
-      "thumbnail": "https://i.ytimg.com/vi/7k76qP1k7Uk/hqdefault.jpg",
       "is_short": true
     }
   ]
