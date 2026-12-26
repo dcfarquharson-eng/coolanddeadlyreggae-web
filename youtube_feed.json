@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-26T13:05:05.122296-05:00",
+  "updated_at": "2026-12-26T18:05:05.354364-05:00",
   "videos": [
+    {
+      "id": "0srLZoxlht0",
+      "title": "Beenie Man Gifts Fans Festive New Single ‘Beenie Christmas’ | #Shorts",
+      "published": "2026-12-26T23:01:28+00:00",
+      "url": "https://www.youtube.com/shorts/0srLZoxlht0",
+      "thumbnail": "https://i.ytimg.com/vi/0srLZoxlht0/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "e9ca9kIx8r0",
+      "title": "🎶 Boxing Day Dances 🎶 | #Shorts",
+      "published": "2026-12-26T19:01:04+00:00",
+      "url": "https://www.youtube.com/shorts/e9ca9kIx8r0",
+      "thumbnail": "https://i.ytimg.com/vi/e9ca9kIx8r0/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "r11crO859h8",
       "title": "Popcaan’s Suriname Concert Cancelled Over Poor Ticket Sales Days Before Historic U.S. | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-12-24T18:01:04+00:00",
       "url": "https://www.youtube.com/shorts/mbJeTvYKO6E",
       "thumbnail": "https://i.ytimg.com/vi/mbJeTvYKO6E/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "-ouq0Ket8L8",
-      "title": "One Wurl Sound makes room for reggae | #Shorts",
-      "published": "2026-12-24T13:01:06+00:00",
-      "url": "https://www.youtube.com/shorts/-ouq0Ket8L8",
-      "thumbnail": "https://i.ytimg.com/vi/-ouq0Ket8L8/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "Qjfu25f52wM",
-      "title": "Part 4: Augustus Pablo & The Far East Sound: Rockers International & Studio 17 #Shorts",
-      "published": "2026-12-24T00:10:33+00:00",
-      "url": "https://www.youtube.com/shorts/Qjfu25f52wM",
-      "thumbnail": "https://i.ytimg.com/vi/Qjfu25f52wM/hqdefault.jpg",
       "is_short": true
     }
   ]

@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-26T13:05:03.614089-05:00",
+  "updated_at": "2026-12-26T18:05:03.803158-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261226_180110-beenie-man-gifts-fans-festive-new-single-b",
+      "type": "news",
+      "title": "Beenie Man Gifts Fans Festive New Single ‘Beenie Christmas’",
+      "body": "Beenie Man has one simple instruction for Jamaica this holiday season: drink some sorrel. The dancehall veteran just dropped Beenie Christmas, a festive single he&#8217;s calling his personal present to listeners after what he admits has been a rough year. The track is out now through Beenie Man Music, and it leans into gratitude and togetherness rather than flashy holiday excess. The message is a...",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/26/news/beenie-man-gifts-fans-festive-new-single-beenie-christmas.html",
+      "publish_at": "2026-12-26T18:01:10.667991-05:00",
+      "date_key": "2026-12-26",
+      "image": "assets/news/20261226_180110_beenie-man-gifts-fans-festive-new-single-b.jpg",
+      "youtube_id": "0srLZoxlht0",
+      "facebook_post_id": "1257426107463774_122129459625494932"
+    },
     {
       "id": "news-20261226_130114-popcaan-s-suriname-concert-cancelled-over",
       "type": "news",
