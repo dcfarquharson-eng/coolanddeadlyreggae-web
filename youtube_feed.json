@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-26T08:05:05.006974-05:00",
+  "updated_at": "2026-12-26T13:05:05.122296-05:00",
   "videos": [
+    {
+      "id": "r11crO859h8",
+      "title": "Popcaan’s Suriname Concert Cancelled Over Poor Ticket Sales Days Before Historic U.S. | #Shorts",
+      "published": "2026-12-26T18:01:43+00:00",
+      "url": "https://www.youtube.com/shorts/r11crO859h8",
+      "thumbnail": "https://i.ytimg.com/vi/r11crO859h8/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "QTnQ97HF5Io",
       "title": "Ras-I comes full circle on Wyclef Jean’s ‘Nuclear’ | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-24T00:10:33+00:00",
       "url": "https://www.youtube.com/shorts/Qjfu25f52wM",
       "thumbnail": "https://i.ytimg.com/vi/Qjfu25f52wM/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "igIh4jQGlco",
-      "title": "🎶 Word: Nyah 🎶 | #Shorts",
-      "published": "2026-12-23T23:30:50+00:00",
-      "url": "https://www.youtube.com/shorts/igIh4jQGlco",
-      "thumbnail": "https://i.ytimg.com/vi/igIh4jQGlco/hqdefault.jpg",
       "is_short": true
     }
   ]
