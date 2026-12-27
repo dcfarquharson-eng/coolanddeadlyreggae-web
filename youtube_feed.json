@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-27T09:46:24.613959-05:00",
+  "updated_at": "2026-12-27T13:05:05.087462-05:00",
   "videos": [
+    {
+      "id": "Mf2mIgpw5uo",
+      "title": "Masicka’s Forever 1NE Festival Draws 11,000 as Dancehall Fuels Jamaica’s Rebuild Afte | #Shorts",
+      "published": "2026-12-27T18:01:33+00:00",
+      "url": "https://www.youtube.com/shorts/Mf2mIgpw5uo",
+      "thumbnail": "https://i.ytimg.com/vi/Mf2mIgpw5uo/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "kYaB4AOHxew",
+      "title": "King Jammy & The Sleng Teng Explosion (1985): The Birth of Digital Dancehall | Cool & Deadly Reggae",
+      "published": "2026-12-27T17:20:49+00:00",
+      "url": "https://www.youtube.com/watch?v=kYaB4AOHxew",
+      "thumbnail": "https://i.ytimg.com/vi/kYaB4AOHxew/hqdefault.jpg",
+      "is_short": false
+    },
     {
       "id": "ajyyMNjYCU0",
       "title": "Steely & Clevie, the Architects of Digital Dancehall, Finally Crack the DancehallMag  | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-12-25T13:01:30+00:00",
       "url": "https://www.youtube.com/shorts/gns-xsSRLsM",
       "thumbnail": "https://i.ytimg.com/vi/gns-xsSRLsM/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "wgEQq_5fSk4",
-      "title": "Part 5: Augustus Pablo & The Far East Sound: Rockers International & Studio 17 #Shorts",
-      "published": "2026-12-25T00:10:36+00:00",
-      "url": "https://www.youtube.com/shorts/wgEQq_5fSk4",
-      "thumbnail": "https://i.ytimg.com/vi/wgEQq_5fSk4/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "UTtxSaWaxx0",
-      "title": "🎶 Peace & One Love 🎶 | #Shorts",
-      "published": "2026-12-24T23:30:49+00:00",
-      "url": "https://www.youtube.com/shorts/UTtxSaWaxx0",
-      "thumbnail": "https://i.ytimg.com/vi/UTtxSaWaxx0/hqdefault.jpg",
       "is_short": true
     }
   ]

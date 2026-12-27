@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-27T09:46:23.371091-05:00",
+  "updated_at": "2026-12-27T13:05:03.265129-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261227_130112-masicka-s-forever-1ne-festival-draws-11-00",
+      "type": "news",
+      "title": "Masicka’s Forever 1NE Festival Draws 11,000 as Dancehall Fuels Jamaica’s Rebuild After Melissa",
+      "body": "A horse racing track in Portmore just became one of the biggest bets on Jamaica&#8217;s recovery. On December 19, more than 11,000 people packed Caymanas Park for the first ever Forever 1NE Music Festival, the brainchild of dancehall star Masicka. The timing is hard to ignore. More than a year after Hurricane Melissa caused an estimated 8.8 billion dollars in physical damage across the island, a h...",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/27/news/masickas-forever-1ne-festival-draws-11000-as-dancehall-fuels-jamaicas-rebuild-after-melissa.html",
+      "publish_at": "2026-12-27T13:01:12.843328-05:00",
+      "date_key": "2026-12-27",
+      "image": "assets/news/20261227_130112_masicka-s-forever-1ne-festival-draws-11-00.jpg",
+      "youtube_id": "Mf2mIgpw5uo",
+      "facebook_post_id": "1257426107463774_122129627805494932"
+    },
     {
       "id": "news-20261227_080111-steely-clevie-the-architects-of-digital-da",
       "type": "news",
