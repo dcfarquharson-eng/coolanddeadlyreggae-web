@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-27T13:05:03.265129-05:00",
+  "updated_at": "2026-12-27T18:05:03.382821-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261227_180111-mr-easy-celebrates-his-birthday-and-25-yea",
+      "type": "news",
+      "title": "Mr Easy Celebrates His Birthday and 25 Years of ‘Drive Me Crazy’",
+      "body": "International recording artist Mr Easy is celebrating his birthday and the 25th anniversary of “Drive Me Crazy,” the signature hit that helped define early 2000s Dancehall and continues to inspire partygoers around the world. Produced by Tony “CD” Kelly on the Buy Out riddim, “Drive Me Crazy” has thrived as a dance-floor staple. Its infectious hook and unmistakable rhythm have made it a go-to for ...",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/27/news/mr-easy-celebrates-his-birthday-and-25-years-of-drive-me-crazy.html",
+      "publish_at": "2026-12-27T18:01:11.446944-05:00",
+      "date_key": "2026-12-27",
+      "image": "assets/news/20261227_180111_mr-easy-celebrates-his-birthday-and-25-yea.jpg",
+      "youtube_id": "1vGKd3tSsgk",
+      "facebook_post_id": "1257426107463774_122129667399494932"
+    },
     {
       "id": "news-20261227_130112-masicka-s-forever-1ne-festival-draws-11-00",
       "type": "news",

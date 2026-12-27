@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-27T13:05:05.087462-05:00",
+  "updated_at": "2026-12-27T18:05:04.915139-05:00",
   "videos": [
+    {
+      "id": "1vGKd3tSsgk",
+      "title": "Mr Easy Celebrates His Birthday and 25 Years of ‘Drive Me Crazy’ | #Shorts",
+      "published": "2026-12-27T23:01:31+00:00",
+      "url": "https://www.youtube.com/shorts/1vGKd3tSsgk",
+      "thumbnail": "https://i.ytimg.com/vi/1vGKd3tSsgk/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "6vLVBwI8_98",
+      "title": "🎶 Harmony & Heritage 🎶 | #Shorts",
+      "published": "2026-12-27T19:00:49+00:00",
+      "url": "https://www.youtube.com/shorts/6vLVBwI8_98",
+      "thumbnail": "https://i.ytimg.com/vi/6vLVBwI8_98/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "Mf2mIgpw5uo",
       "title": "Masicka’s Forever 1NE Festival Draws 11,000 as Dancehall Fuels Jamaica’s Rebuild Afte | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-12-25T19:00:53+00:00",
       "url": "https://www.youtube.com/shorts/LV0zfV-oK0o",
       "thumbnail": "https://i.ytimg.com/vi/LV0zfV-oK0o/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "0bJNV2DagnE",
-      "title": "Masicka Holds Four Apple Music Jamaica Top 10 Spots as ‘Forever Reign (Deluxe)’ Hits  | #Shorts",
-      "published": "2026-12-25T18:01:33+00:00",
-      "url": "https://www.youtube.com/shorts/0bJNV2DagnE",
-      "thumbnail": "https://i.ytimg.com/vi/0bJNV2DagnE/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "gns-xsSRLsM",
-      "title": "‘Bring Forward the Community Vybz’ show for December 26th to support $750,000 school  | #Shorts",
-      "published": "2026-12-25T13:01:30+00:00",
-      "url": "https://www.youtube.com/shorts/gns-xsSRLsM",
-      "thumbnail": "https://i.ytimg.com/vi/gns-xsSRLsM/hqdefault.jpg",
       "is_short": true
     }
   ]
