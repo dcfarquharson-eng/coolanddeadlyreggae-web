@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-28T15:02:28.141115-05:00",
+  "updated_at": "2026-12-28T18:05:04.390577-05:00",
   "videos": [
+    {
+      "id": "TaVQKZrVNMw",
+      "title": "Beenie Man Blends Dancehall and Bajan Soca on New Christmas Party Anthem | #Shorts",
+      "published": "2026-12-28T23:01:29+00:00",
+      "url": "https://www.youtube.com/shorts/TaVQKZrVNMw",
+      "thumbnail": "https://i.ytimg.com/vi/TaVQKZrVNMw/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "ewNuac70HSU",
       "title": "🎶 Horace Andy 🎶 | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-26T19:01:04+00:00",
       "url": "https://www.youtube.com/shorts/e9ca9kIx8r0",
       "thumbnail": "https://i.ytimg.com/vi/e9ca9kIx8r0/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "r11crO859h8",
-      "title": "Popcaan’s Suriname Concert Cancelled Over Poor Ticket Sales Days Before Historic U.S. | #Shorts",
-      "published": "2026-12-26T18:01:43+00:00",
-      "url": "https://www.youtube.com/shorts/r11crO859h8",
-      "thumbnail": "https://i.ytimg.com/vi/r11crO859h8/hqdefault.jpg",
       "is_short": true
     }
   ]

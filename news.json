@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-28T15:02:25.408786-05:00",
+  "updated_at": "2026-12-28T18:05:03.259115-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261228_180111-beenie-man-blends-dancehall-and-bajan-soca",
+      "type": "news",
+      "title": "Beenie Man Blends Dancehall and Bajan Soca on New Christmas Party Anthem",
+      "body": "Beenie Man has noticed something missing from the holiday playlist this year, and he&#8217;s taking it personally. Asked about the lack of dancehall Christmas music this season, the Jamaican star didn&#8217;t hesitate. &#8220;That&#8217;s why I am the King. So I got to do what a King got to do!&#8221; His answer is a new Christmas song that pairs Jamaican dancehall with a fast, high energy Bajan s...",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/28/news/beenie-man-blends-dancehall-and-bajan-soca-on-new-christmas-party-anthem.html",
+      "publish_at": "2026-12-28T18:01:11.779213-05:00",
+      "date_key": "2026-12-28",
+      "image": "assets/news/20261228_180111_beenie-man-blends-dancehall-and-bajan-soca.jpg",
+      "youtube_id": "TaVQKZrVNMw",
+      "facebook_post_id": "1257426107463774_122129883015494932"
+    },
     {
       "id": "news-20261228_130111-no-grammy-no-problem-masicka-credits-bount",
       "type": "news",
