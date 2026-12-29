@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-29T13:05:04.329078-05:00",
+  "updated_at": "2026-12-29T18:05:03.988735-05:00",
   "videos": [
+    {
+      "id": "kBm5WOD3bTg",
+      "title": "Addicted – Pkulcha (Music Video) | #Shorts",
+      "published": "2026-12-29T23:01:38+00:00",
+      "url": "https://www.youtube.com/shorts/kBm5WOD3bTg",
+      "thumbnail": "https://i.ytimg.com/vi/kBm5WOD3bTg/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "Ww3nkKWqiBQ",
+      "title": "🎶 Jacob Miller 🎶 | #Shorts",
+      "published": "2026-12-29T19:00:54+00:00",
+      "url": "https://www.youtube.com/shorts/Ww3nkKWqiBQ",
+      "thumbnail": "https://i.ytimg.com/vi/Ww3nkKWqiBQ/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "Ys2XuhH7zqE",
       "title": "Shaggy and Rayvon Recreate ‘Angel’ Video 25 Years Later at On The Radar | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-12-27T18:01:33+00:00",
       "url": "https://www.youtube.com/shorts/Mf2mIgpw5uo",
       "thumbnail": "https://i.ytimg.com/vi/Mf2mIgpw5uo/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "kYaB4AOHxew",
-      "title": "King Jammy & The Sleng Teng Explosion (1985): The Birth of Digital Dancehall | Cool & Deadly Reggae",
-      "published": "2026-12-27T17:20:49+00:00",
-      "url": "https://www.youtube.com/watch?v=kYaB4AOHxew",
-      "thumbnail": "https://i.ytimg.com/vi/kYaB4AOHxew/hqdefault.jpg",
-      "is_short": false
-    },
-    {
-      "id": "ajyyMNjYCU0",
-      "title": "Steely & Clevie, the Architects of Digital Dancehall, Finally Crack the DancehallMag  | #Shorts",
-      "published": "2026-12-27T13:01:33+00:00",
-      "url": "https://www.youtube.com/shorts/ajyyMNjYCU0",
-      "thumbnail": "https://i.ytimg.com/vi/ajyyMNjYCU0/hqdefault.jpg",
       "is_short": true
     }
   ]
