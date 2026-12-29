@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-29T08:05:03.283785-05:00",
+  "updated_at": "2026-12-29T13:05:03.206311-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261229_130111-shaggy-and-rayvon-recreate-angel-video-25",
+      "type": "news",
+      "title": "Shaggy and Rayvon Recreate ‘Angel’ Video 25 Years Later at On The Radar",
+      "body": "Twenty-five years after the cameras first rolled on &#8220;Angel,&#8221; Shaggy and Rayvon are back in front of the lens doing it all over again. Shaggy shared the moment on Instagram with a caption that says everything it needs to: &#8220;2001 we shot the video. 2026 we did it again at On The Radar.&#8221; He tagged his longtime collaborator @1rayvon and called him &#8220;my brother.&#8221; For t...",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/29/news/shaggy-and-rayvon-recreate-angel-video-25-years-later-at-on-the-radar.html",
+      "publish_at": "2026-12-29T13:01:11.697733-05:00",
+      "date_key": "2026-12-29",
+      "image": "assets/news/20261229_130111_shaggy-and-rayvon-recreate-angel-video-25.jpg",
+      "youtube_id": "Ys2XuhH7zqE",
+      "facebook_post_id": "1257426107463774_122130111423494932"
+    },
     {
       "id": "news-20261229_080113-sample-king-taps-bounty-killer-wayne-marsh",
       "type": "news",
