@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-30T08:05:03.376034-05:00",
+  "updated_at": "2026-12-30T13:05:02.737905-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261230_130113-popcaan-announces-new-album-at-second-barc",
+      "type": "news",
+      "title": "Popcaan Announces New Album at Second Barclays Center Show, Brings Out YG Marley and Dre Island",
+      "body": "Popcaan saved the biggest news for the final stretch of his second night at Barclays Center. Before he left the Brooklyn stage, the Unruly Boss told the crowd a brand-new album is on the way. He kept the title and release date to himself, so fans now have a promise and plenty of questions. The announcement capped a run that already had people talking. Popcaan&#8217;s first night in Brooklyn was a ...",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/30/news/popcaan-announces-new-album-at-second-barclays-center-show-brings-out-yg-marley-and-dre-island.html",
+      "publish_at": "2026-12-30T13:01:13.570650-05:00",
+      "date_key": "2026-12-30",
+      "image": "assets/news/20261230_130113_popcaan-announces-new-album-at-second-barc.jpg",
+      "youtube_id": "pI8kWX_etZg",
+      "facebook_post_id": "1257426107463774_122130322797494932"
+    },
     {
       "id": "news-20261230_080113-cham-urges-jamaicans-to-put-country-before",
       "type": "news",

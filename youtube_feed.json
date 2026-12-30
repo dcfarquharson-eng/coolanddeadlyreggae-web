@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-30T08:05:04.410112-05:00",
+  "updated_at": "2026-12-30T13:05:04.264535-05:00",
   "videos": [
+    {
+      "id": "pI8kWX_etZg",
+      "title": "Popcaan Announces New Album at Second Barclays Center Show, Brings Out YG Marley and  | #Shorts",
+      "published": "2026-12-30T18:01:31+00:00",
+      "url": "https://www.youtube.com/shorts/pI8kWX_etZg",
+      "thumbnail": "https://i.ytimg.com/vi/pI8kWX_etZg/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "fUNejRfmPvs",
       "title": "Cham urges Jamaicans to put country before party politics | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-28T00:10:31+00:00",
       "url": "https://www.youtube.com/shorts/8Kpue8drSPo",
       "thumbnail": "https://i.ytimg.com/vi/8Kpue8drSPo/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "5IxhiPNn1r8",
-      "title": "🎶 Sunday Roots Recharge 🎶 | #Shorts",
-      "published": "2026-12-27T23:30:49+00:00",
-      "url": "https://www.youtube.com/shorts/5IxhiPNn1r8",
-      "thumbnail": "https://i.ytimg.com/vi/5IxhiPNn1r8/hqdefault.jpg",
       "is_short": true
     }
   ]
