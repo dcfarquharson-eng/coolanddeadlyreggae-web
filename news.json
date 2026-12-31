@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-31T13:05:02.855051-05:00",
+  "updated_at": "2026-12-31T18:05:04.588190-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261231_180111-popcaan-calls-for-panama-performance-ban-t",
+      "type": "news",
+      "title": "Popcaan Calls for Panama Performance Ban to Be Lifted: ‘Free Popcaan!’",
+      "body": "Popcaan took a victory lap backstage and turned it into a public plea to a foreign government. While celebrating with fans after what was described as a successful U.S. debut, the Unruly Boss shouted, &#8220;Free Popcaan! Dem ban me from Panama.&#8221; He didn&#8217;t stop there. Speaking directly to a fan, he added, &#8220;Tell Panama Government to free up Popcaan, dem ban me from Panama.&#8221; ...",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/31/news/popcaan-calls-for-panama-performance-ban-to-be-lifted-free-popcaan.html",
+      "publish_at": "2026-12-31T18:01:11.239278-05:00",
+      "date_key": "2026-12-31",
+      "image": "assets/news/20261231_180111_popcaan-calls-for-panama-performance-ban-t.jpg",
+      "youtube_id": "z7Ei3HVXON0",
+      "facebook_post_id": "1257426107463774_122130568749494932"
+    },
     {
       "id": "news-20261231_130110-masicka-s-def-jam-ties-remain-visible-amid",
       "type": "news",
