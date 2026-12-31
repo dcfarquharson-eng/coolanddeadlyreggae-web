@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2026-12-31T08:05:04.734877-05:00",
+  "updated_at": "2026-12-31T13:05:03.874249-05:00",
   "videos": [
+    {
+      "id": "IEU3mMIXtD8",
+      "title": "Masicka’s Def Jam ties remain visible amid label shake-up | #Shorts",
+      "published": "2026-12-31T18:01:30+00:00",
+      "url": "https://www.youtube.com/shorts/IEU3mMIXtD8",
+      "thumbnail": "https://i.ytimg.com/vi/IEU3mMIXtD8/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "ExNEoMi6EEA",
       "title": "Vybz Kartel’s ‘The Sun’ Debuts at No. 8 on Billboard Reggae Albums, Earning His 13th  | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-29T00:10:25+00:00",
       "url": "https://www.youtube.com/shorts/E89z6ZoPIIU",
       "thumbnail": "https://i.ytimg.com/vi/E89z6ZoPIIU/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "_nDXvP5rkIM",
-      "title": "🎶 Word: Tune In 🎶 | #Shorts",
-      "published": "2026-12-28T23:30:49+00:00",
-      "url": "https://www.youtube.com/shorts/_nDXvP5rkIM",
-      "thumbnail": "https://i.ytimg.com/vi/_nDXvP5rkIM/hqdefault.jpg",
       "is_short": true
     }
   ]

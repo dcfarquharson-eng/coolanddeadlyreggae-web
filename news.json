@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-31T08:05:03.378705-05:00",
+  "updated_at": "2026-12-31T13:05:02.855051-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20261231_130110-masicka-s-def-jam-ties-remain-visible-amid",
+      "type": "news",
+      "title": "Masicka’s Def Jam ties remain visible amid label shake-up",
+      "body": "Def Jam’s executive offices are changing, but Masicka’s name remains attached to the label through his latest releases — with no verified announcement of a split identified in the public sources reviewed. The dancehall artiste’s Forever Reign (Deluxe), released on December 4, carries a 2026 Def Jam Recordings copyright credit on Apple Music. The label’s official merchandise store also continues to...",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2026/12/31/news/masickas-def-jam-ties-remain-visible-amid-label-shake-up.html",
+      "publish_at": "2026-12-31T13:01:10.290430-05:00",
+      "date_key": "2026-12-31",
+      "image": "assets/news/20261231_130110_masicka-s-def-jam-ties-remain-visible-amid.jpg",
+      "youtube_id": "IEU3mMIXtD8",
+      "facebook_post_id": "1257426107463774_122130526443494932"
+    },
     {
       "id": "news-20261231_080113-vybz-kartel-s-the-sun-debuts-at-no-8-on-bi",
       "type": "news",
