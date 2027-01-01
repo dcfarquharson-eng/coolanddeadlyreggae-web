@@ -1,7 +1,20 @@
 {
-  "updated_at": "2027-01-01T13:05:02.696459-05:00",
+  "updated_at": "2027-01-01T18:05:03.007542-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20270101_180111-love-note-strikes-the-right-chord",
+      "type": "news",
+      "title": "‘Love Note’ strikes the right chord",
+      "body": "eGleaner\n\nClassifieds\n\nMobile Apps\n\n...",
+      "source_name": "Jamaica Gleaner",
+      "source_url": "http://jamaica-gleaner.com/index%2Ephp/article/entertainment/20261229/love-note-strikes-right-chord",
+      "publish_at": "2027-01-01T18:01:11.896942-05:00",
+      "date_key": "2027-01-01",
+      "image": "assets/news/20270101_180111_love-note-strikes-the-right-chord.jpg",
+      "youtube_id": "W8yW_p6xBLM",
+      "facebook_post_id": "1257426107463774_122130760479494932"
+    },
     {
       "id": "news-20270101_130111-promoter-og-mateo-on-dancehall-s-growing-u",
       "type": "news",

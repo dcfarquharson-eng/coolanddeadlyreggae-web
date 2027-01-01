@@ -1,8 +1,24 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2027-01-01T13:05:04.334788-05:00",
+  "updated_at": "2027-01-01T18:05:03.942226-05:00",
   "videos": [
+    {
+      "id": "W8yW_p6xBLM",
+      "title": "‘Love Note’ strikes the right chord | #Shorts",
+      "published": "2027-01-01T23:01:25+00:00",
+      "url": "https://www.youtube.com/shorts/W8yW_p6xBLM",
+      "thumbnail": "https://i.ytimg.com/vi/W8yW_p6xBLM/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "HUuGSDbxPlM",
+      "title": "🎶 Orange Street Beat 🎶 | #Shorts",
+      "published": "2027-01-01T19:01:06+00:00",
+      "url": "https://www.youtube.com/shorts/HUuGSDbxPlM",
+      "thumbnail": "https://i.ytimg.com/vi/HUuGSDbxPlM/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "jvA54ZEoyEw",
       "title": "Promoter OG Mateo on Dancehall’s Growing U.S. Footprint, From Vybz Kartel to Popcaan  | #Shorts",
@@ -105,22 +121,6 @@
       "published": "2026-12-30T18:01:31+00:00",
       "url": "https://www.youtube.com/shorts/pI8kWX_etZg",
       "thumbnail": "https://i.ytimg.com/vi/pI8kWX_etZg/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "fUNejRfmPvs",
-      "title": "Cham urges Jamaicans to put country before party politics | #Shorts",
-      "published": "2026-12-30T13:01:33+00:00",
-      "url": "https://www.youtube.com/shorts/fUNejRfmPvs",
-      "thumbnail": "https://i.ytimg.com/vi/fUNejRfmPvs/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "kjiUyLZD0X8",
-      "title": "Part 3: King Jammy & The Sleng Teng Explosion (1985): The Birth of Digital Dancehall #Shorts",
-      "published": "2026-12-30T00:10:26+00:00",
-      "url": "https://www.youtube.com/shorts/kjiUyLZD0X8",
-      "thumbnail": "https://i.ytimg.com/vi/kjiUyLZD0X8/hqdefault.jpg",
       "is_short": true
     }
   ]
