@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2027-01-01T08:05:04.064863-05:00",
+  "updated_at": "2027-01-01T13:05:04.334788-05:00",
   "videos": [
+    {
+      "id": "jvA54ZEoyEw",
+      "title": "Promoter OG Mateo on Dancehall’s Growing U.S. Footprint, From Vybz Kartel to Popcaan  | #Shorts",
+      "published": "2027-01-01T18:01:29+00:00",
+      "url": "https://www.youtube.com/shorts/jvA54ZEoyEw",
+      "thumbnail": "https://i.ytimg.com/vi/jvA54ZEoyEw/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "UDX1Q-WoCAE",
       "title": "5 Questions With Cham | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-30T00:10:26+00:00",
       "url": "https://www.youtube.com/shorts/kjiUyLZD0X8",
       "thumbnail": "https://i.ytimg.com/vi/kjiUyLZD0X8/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "0L7Jyiubb2E",
-      "title": "🎶 The 7-Inch Single 🎶 | #Shorts",
-      "published": "2026-12-29T23:30:54+00:00",
-      "url": "https://www.youtube.com/shorts/0L7Jyiubb2E",
-      "thumbnail": "https://i.ytimg.com/vi/0L7Jyiubb2E/hqdefault.jpg",
       "is_short": true
     }
   ]

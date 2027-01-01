@@ -1,7 +1,20 @@
 {
-  "updated_at": "2027-01-01T08:05:03.042456-05:00",
+  "updated_at": "2027-01-01T13:05:02.696459-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20270101_130111-promoter-og-mateo-on-dancehall-s-growing-u",
+      "type": "news",
+      "title": "Promoter OG Mateo on Dancehall’s Growing U.S. Footprint, From Vybz Kartel to Popcaan and Malie Donn",
+      "body": "Popcaan is finally getting a US stage, and it took years of paperwork to make it happen. Veteran promoter OG Mateo is bringing the Unruly boss to the Amerant Bank Arena in South Florida on New Year&#8217;s Eve. He told Kaboom Magazine the show marks Popcaan&#8217;s first time performing in the States. &#8220;It was exciting for him to get the visa and to secure the show,&#8221; Mateo said. &#8220;...",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2027/01/01/news/promoter-og-mateo-on-dancehalls-growing-u-s-footprint-from-vybz-kartel-to-popcaan-and-malie-donn.html",
+      "publish_at": "2027-01-01T13:01:11.589695-05:00",
+      "date_key": "2027-01-01",
+      "image": "assets/news/20270101_130111_promoter-og-mateo-on-dancehall-s-growing-u.jpg",
+      "youtube_id": "jvA54ZEoyEw",
+      "facebook_post_id": "1257426107463774_122130726087494932"
+    },
     {
       "id": "news-20270101_080112-5-questions-with-cham",
       "type": "news",
