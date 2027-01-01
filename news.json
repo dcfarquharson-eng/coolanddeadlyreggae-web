@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-31T18:05:04.588190-05:00",
+  "updated_at": "2027-01-01T08:05:03.042456-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20270101_080112-5-questions-with-cham",
+      "type": "news",
+      "title": "5 Questions With Cham",
+      "body": "eGleaner\n\nClassifieds\n\nMobile Apps\n\n...",
+      "source_name": "Jamaica Gleaner",
+      "source_url": "http://jamaica-gleaner.com/article/entertainment/20270101/5-questions-cham",
+      "publish_at": "2027-01-01T08:01:12.271223-05:00",
+      "date_key": "2027-01-01",
+      "image": "assets/news/20270101_080112_5-questions-with-cham.jpg",
+      "youtube_id": "UDX1Q-WoCAE",
+      "facebook_post_id": "1257426107463774_122130680601494932"
+    },
     {
       "id": "news-20261231_180111-popcaan-calls-for-panama-performance-ban-t",
       "type": "news",
@@ -235,45 +248,6 @@
       "image": "assets/news/20261226_080111_ras-i-comes-full-circle-on-wyclef-jean-s-n.jpg",
       "youtube_id": "QTnQ97HF5Io",
       "facebook_post_id": "1257426107463774_122129364153494932"
-    },
-    {
-      "id": "news-20261225_180111-lauryn-hill-brings-out-tiwa-savage-and-her",
-      "type": "news",
-      "title": "Lauryn Hill Brings Out Tiwa Savage and Her Sons at Detty December Fest in Lagos",
-      "body": "Lauryn Hill turned her first Lagos headline set into a family reunion. On Monday night, December 21, the Fugees star pulled her sons Zion and YG Marley onto the Detty December Fest stage at Ilubirin, Ikoyi, then topped it off with a surprise appearance from Tiwa Savage. The crowd was a real mix. Lagos locals stood shoulder to shoulder with Nigerians home from abroad and international visitors, and...",
-      "source_name": "DancehallMag",
-      "source_url": "https://www.dancehallmag.com/2026/12/25/news/lauryn-hill-brings-out-tiwa-savage-and-her-sons-at-detty-december-fest-in-lagos.html",
-      "publish_at": "2026-12-25T18:01:11.921420-05:00",
-      "date_key": "2026-12-25",
-      "image": "assets/news/20261225_180111_lauryn-hill-brings-out-tiwa-savage-and-her.jpg",
-      "youtube_id": "cRt2w3C1V-Y",
-      "facebook_post_id": "1257426107463774_122129250873494932"
-    },
-    {
-      "id": "news-20261225_130111-masicka-holds-four-apple-music-jamaica-top",
-      "type": "news",
-      "title": "Masicka Holds Four Apple Music Jamaica Top 10 Spots as ‘Forever Reign (Deluxe)’ Hits 21 Straight Days at No. 1",
-      "body": "Masicka&#8217;s biggest competition on the Jamaican charts right now might be Masicka. As Christmas arrives, four of his albums sit inside the Apple Music Jamaica Top 10, and the one holding the top spot only got there by pushing out another one of his own. Forever Reign (Deluxe) has now spent 21 consecutive days at No. 1. The 25 track project has led every daily chart update since it dropped on D...",
-      "source_name": "DancehallMag",
-      "source_url": "https://www.dancehallmag.com/2026/12/25/news/masicka-holds-four-apple-music-jamaica-top-10-spots-as-forever-reign-deluxe-hits-21-straight-days-at-no-1.html",
-      "publish_at": "2026-12-25T13:01:11.173842-05:00",
-      "date_key": "2026-12-25",
-      "image": "assets/news/20261225_130111_masicka-holds-four-apple-music-jamaica-top.jpg",
-      "youtube_id": "0bJNV2DagnE",
-      "facebook_post_id": "1257426107463774_122129214501494932"
-    },
-    {
-      "id": "news-20261225_080112-bring-forward-the-community-vybz-show-for",
-      "type": "news",
-      "title": "‘Bring Forward the Community Vybz’ show for December 26th to support $750,000 school bathroom improvements at Gregory Park Primary",
-      "body": "🎵 ‘Bring Forward the Community Vybz’ show for December 26th to support $750,000 school bathroom improvements at Gregory Park Primary\n\nAn overseas-based daughter of Gregory Park is turning up the music to get the water flowing at her former school, with a $750,000 fundraising target to help restore running water and improve bathroom facilities at Gregory Park Primary. The event, Bring Forward the Community Vybz, will be held on December 26 in Hamilton Gardens, Gregory Park, Portmore, with performances slated from 1Lyrikal, Ghandi...",
-      "source_name": "DancehallMag",
-      "source_url": "https://www.dancehallmag.com/2026/12/24/news/bring-forward-the-community-vybz-show-for-december-26th-to-support-750000-school-bathroom-improvements-at-gregory-park-primary.html",
-      "publish_at": "2026-12-25T08:01:12.730535-05:00",
-      "date_key": "2026-12-25",
-      "image": "assets/news/20261225_080112_bring-forward-the-community-vybz-show-for.jpg",
-      "youtube_id": "gns-xsSRLsM",
-      "facebook_post_id": "1257426107463774_122129163735494932"
     }
   ]
 }
