@@ -1,8 +1,32 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2027-01-01T18:05:03.942226-05:00",
+  "updated_at": "2027-01-02T08:32:01.460760-05:00",
   "videos": [
+    {
+      "id": "dnFdI9I7050",
+      "title": "Black Uhuru goes ‘dubbing’ with new album | #Shorts",
+      "published": "2027-01-02T13:01:33+00:00",
+      "url": "https://www.youtube.com/shorts/dnFdI9I7050",
+      "thumbnail": "https://i.ytimg.com/vi/dnFdI9I7050/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "YmOTlc_aw3I",
+      "title": "Part 6: King Jammy & The Sleng Teng Explosion (1985): The Birth of Digital Dancehall #Shorts",
+      "published": "2027-01-02T00:10:39+00:00",
+      "url": "https://www.youtube.com/shorts/YmOTlc_aw3I",
+      "thumbnail": "https://i.ytimg.com/vi/YmOTlc_aw3I/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "id": "B4WE9JcuJXw",
+      "title": "🎶 The Clavinet Bite 🎶 | #Shorts",
+      "published": "2027-01-01T23:30:43+00:00",
+      "url": "https://www.youtube.com/shorts/B4WE9JcuJXw",
+      "thumbnail": "https://i.ytimg.com/vi/B4WE9JcuJXw/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "W8yW_p6xBLM",
       "title": "‘Love Note’ strikes the right chord | #Shorts",
@@ -97,30 +121,6 @@
       "published": "2026-12-30T23:30:50+00:00",
       "url": "https://www.youtube.com/shorts/Z2alQzSt7bA",
       "thumbnail": "https://i.ytimg.com/vi/Z2alQzSt7bA/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "yt9BgDD5E84",
-      "title": "Kaylyn spreads her wings with new single and management | #Shorts",
-      "published": "2026-12-30T23:01:26+00:00",
-      "url": "https://www.youtube.com/shorts/yt9BgDD5E84",
-      "thumbnail": "https://i.ytimg.com/vi/yt9BgDD5E84/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "6xkPiuPF9xM",
-      "title": "🎶 A Global Culture 🎶 | #Shorts",
-      "published": "2026-12-30T19:00:52+00:00",
-      "url": "https://www.youtube.com/shorts/6xkPiuPF9xM",
-      "thumbnail": "https://i.ytimg.com/vi/6xkPiuPF9xM/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "pI8kWX_etZg",
-      "title": "Popcaan Announces New Album at Second Barclays Center Show, Brings Out YG Marley and  | #Shorts",
-      "published": "2026-12-30T18:01:31+00:00",
-      "url": "https://www.youtube.com/shorts/pI8kWX_etZg",
-      "thumbnail": "https://i.ytimg.com/vi/pI8kWX_etZg/hqdefault.jpg",
       "is_short": true
     }
   ]

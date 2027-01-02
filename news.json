@@ -1,7 +1,20 @@
 {
-  "updated_at": "2027-01-01T18:05:03.007542-05:00",
+  "updated_at": "2027-01-02T08:32:00.094991-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20270102_080116-black-uhuru-goes-dubbing-with-new-album",
+      "type": "news",
+      "title": "Black Uhuru goes ‘dubbing’ with new album",
+      "body": "eGleaner\n\nClassifieds\n\nMobile Apps\n\n...",
+      "source_name": "Jamaica Gleaner",
+      "source_url": "http://jamaica-gleaner.com/index%2Ephp/article/entertainment/20261228/black-uhuru-goes-dubbing-new-album",
+      "publish_at": "2027-01-02T08:01:16.487849-05:00",
+      "date_key": "2027-01-02",
+      "image": "assets/news/20270102_080116_black-uhuru-goes-dubbing-with-new-album.jpg",
+      "youtube_id": "dnFdI9I7050",
+      "facebook_post_id": "1257426107463774_122130877269494932"
+    },
     {
       "id": "news-20270101_180111-love-note-strikes-the-right-chord",
       "type": "news",
@@ -235,45 +248,6 @@
       "image": "assets/news/20261227_080111_steely-clevie-the-architects-of-digital-da.jpg",
       "youtube_id": "ajyyMNjYCU0",
       "facebook_post_id": "1257426107463774_122129572605494932"
-    },
-    {
-      "id": "news-20261226_180110-beenie-man-gifts-fans-festive-new-single-b",
-      "type": "news",
-      "title": "Beenie Man Gifts Fans Festive New Single ‘Beenie Christmas’",
-      "body": "Beenie Man has one simple instruction for Jamaica this holiday season: drink some sorrel. The dancehall veteran just dropped Beenie Christmas, a festive single he&#8217;s calling his personal present to listeners after what he admits has been a rough year. The track is out now through Beenie Man Music, and it leans into gratitude and togetherness rather than flashy holiday excess. The message is a...",
-      "source_name": "DancehallMag",
-      "source_url": "https://www.dancehallmag.com/2026/12/26/news/beenie-man-gifts-fans-festive-new-single-beenie-christmas.html",
-      "publish_at": "2026-12-26T18:01:10.667991-05:00",
-      "date_key": "2026-12-26",
-      "image": "assets/news/20261226_180110_beenie-man-gifts-fans-festive-new-single-b.jpg",
-      "youtube_id": "0srLZoxlht0",
-      "facebook_post_id": "1257426107463774_122129459625494932"
-    },
-    {
-      "id": "news-20261226_130114-popcaan-s-suriname-concert-cancelled-over",
-      "type": "news",
-      "title": "Popcaan’s Suriname Concert Cancelled Over Poor Ticket Sales Days Before Historic U.S. Debut",
-      "body": "Resale tickets for Popcaan&#8217;s three upcoming American shows have reportedly cleared more than US$1 million. Meanwhile, his first concert in Suriname in roughly eight years has just been pulled because not enough people bought tickets. Extravaganza White Christmas Splash 2026 was set for Wednesday, December 23, at the André Kamperveen Stadium in Paramaribo. On Sunday, December 20, organizers B...",
-      "source_name": "DancehallMag",
-      "source_url": "https://www.dancehallmag.com/2026/12/26/news/popcaans-suriname-concert-cancelled-over-poor-ticket-sales-days-before-historic-u-s-debut.html",
-      "publish_at": "2026-12-26T13:01:14.522615-05:00",
-      "date_key": "2026-12-26",
-      "image": "assets/news/20261226_130114_popcaan-s-suriname-concert-cancelled-over.jpg",
-      "youtube_id": "r11crO859h8",
-      "facebook_post_id": "1257426107463774_122129412393494932"
-    },
-    {
-      "id": "news-20261226_080111-ras-i-comes-full-circle-on-wyclef-jean-s-n",
-      "type": "news",
-      "title": "Ras-I comes full circle on Wyclef Jean’s ‘Nuclear’",
-      "body": "eGleaner\n\nClassifieds\n\nMobile Apps\n\n...",
-      "source_name": "Jamaica Gleaner",
-      "source_url": "http://jamaica-gleaner.com/article/entertainment/20261226/ras-i-comes-full-circle-wyclef-jeans-nuclear",
-      "publish_at": "2026-12-26T08:01:11.783361-05:00",
-      "date_key": "2026-12-26",
-      "image": "assets/news/20261226_080111_ras-i-comes-full-circle-on-wyclef-jean-s-n.jpg",
-      "youtube_id": "QTnQ97HF5Io",
-      "facebook_post_id": "1257426107463774_122129364153494932"
     }
   ]
 }
