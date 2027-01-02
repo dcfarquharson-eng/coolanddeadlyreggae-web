@@ -1,8 +1,16 @@
 {
   "channel_id": "UCWtmlOTTFrYL85ARKxdEdTw",
   "channel_url": "https://www.youtube.com/@coolanddeadlyreggae",
-  "updated_at": "2027-01-02T08:32:01.460760-05:00",
+  "updated_at": "2027-01-02T13:05:04.519748-05:00",
   "videos": [
+    {
+      "id": "SX8UEwgmUzs",
+      "title": "Jahvillani, Skillibeng and Pablo YG Open 2027 Together on ‘Only Life’ | #Shorts",
+      "published": "2027-01-02T18:01:32+00:00",
+      "url": "https://www.youtube.com/shorts/SX8UEwgmUzs",
+      "thumbnail": "https://i.ytimg.com/vi/SX8UEwgmUzs/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "id": "dnFdI9I7050",
       "title": "Black Uhuru goes ‘dubbing’ with new album | #Shorts",
@@ -113,14 +121,6 @@
       "published": "2026-12-31T00:10:28+00:00",
       "url": "https://www.youtube.com/shorts/G_LEsqbWaWs",
       "thumbnail": "https://i.ytimg.com/vi/G_LEsqbWaWs/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "id": "Z2alQzSt7bA",
-      "title": "🎶 Word: Livity 🎶 | #Shorts",
-      "published": "2026-12-30T23:30:50+00:00",
-      "url": "https://www.youtube.com/shorts/Z2alQzSt7bA",
-      "thumbnail": "https://i.ytimg.com/vi/Z2alQzSt7bA/hqdefault.jpg",
       "is_short": true
     }
   ]

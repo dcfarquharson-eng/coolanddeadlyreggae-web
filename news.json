@@ -1,7 +1,20 @@
 {
-  "updated_at": "2027-01-02T08:32:00.094991-05:00",
+  "updated_at": "2027-01-02T13:05:03.461574-05:00",
   "window_days": 7,
   "items": [
+    {
+      "id": "news-20270102_130112-jahvillani-skillibeng-and-pablo-yg-open-20",
+      "type": "news",
+      "title": "Jahvillani, Skillibeng and Pablo YG Open 2027 Together on ‘Only Life’",
+      "body": "Dancehall isn&#8217;t wasting any time getting 2027 moving. &#8220;Only Life,&#8221; a new link up between Jahvillani, Skillibeng and Pablo YG, is listed for digital release on January 1, 2027, which puts it among the very first records of the year. The credits tell their own story. The single arrives through three imprints at once, YGF Records, Scotty&#8217;s Muzik and Black State, which is an un...",
+      "source_name": "DancehallMag",
+      "source_url": "https://www.dancehallmag.com/2027/01/02/news/jahvillani-skillibeng-and-pablo-yg-open-2027-together-on-only-life.html",
+      "publish_at": "2027-01-02T13:01:12.781080-05:00",
+      "date_key": "2027-01-02",
+      "image": "assets/news/20270102_130112_jahvillani-skillibeng-and-pablo-yg-open-20.jpg",
+      "youtube_id": "SX8UEwgmUzs",
+      "facebook_post_id": "1257426107463774_122130924333494932"
+    },
     {
       "id": "news-20270102_080116-black-uhuru-goes-dubbing-with-new-album",
       "type": "news",
